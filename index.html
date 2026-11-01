@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="GO:OD AM · The First Ten. A 30-day morning journal. One verse. One prayer. One step. The world can wait ten minutes. Give God the first." />
+<title>GO:OD AM · The First Ten | Give God the First</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --night:#0C0A06; --night-2:#12100A; --panel:#1A1610; --panel-2:#211C13;
+  --cream:#FAF4E8; --sand:#EADCC4; --paper:#FFFDF6; --ink:#1B1B1B;
+  --body-dark:#3A352B;
+  --gold:#D4A144; --gold-bright:#EDBE66; --gold-deep:#A97B24;
+  --olive:#556040; --olive-light:#B3C096;
+  --line-d:rgba(234,220,196,.18); --line-l:#D9C9A4;
+  --muted:rgba(250,244,232,.72); --faint:rgba(250,244,232,.5);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--night);color:var(--cream);font-family:"Montserrat",system-ui,sans-serif;font-size:16.5px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.14;margin:0;color:var(--cream)}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.narrow{width:min(780px,calc(100% - 40px));margin-inline:auto}
+section{padding:clamp(4.2rem,9vw,6.5rem) 0;position:relative}
+section[id]{scroll-margin-top:92px}
+.kicker{font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.kicker.center{text-align:center}
+.sec-head{max-width:700px;margin:0 auto 2.6rem;text-align:center}
+.sec-head h2{font-size:clamp(2rem,5.4vw,3.1rem);font-weight:700;text-transform:uppercase}
+.sec-head p{margin-top:1rem;color:var(--muted);font-size:1.03rem}
+.reveal{opacity:1}
+.reveal.in{animation:rise .7s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){ .reveal.in{animation:none} }
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-family:"Montserrat",sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;padding:0 1.8rem;min-height:54px;border-radius:3px;border:1.5px solid transparent;cursor:pointer;text-decoration:none;text-align:center;transition:background .25s,color .25s,border-color .25s}
+.btn-gold{background:var(--gold);color:#171307;border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold-bright)}
+.btn-quiet{background:transparent;color:var(--cream);border-color:rgba(250,244,232,.45)}
+.btn-quiet:hover{border-color:var(--gold);color:var(--gold-bright)}
+.btn-cream{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.btn-cream:hover{background:var(--sand);border-color:var(--sand);color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.btn-sm{min-height:48px;padding:0 1.3rem;font-size:.72rem}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem clamp(1rem,4vw,2.2rem);background:rgba(12,10,6,.96);border-bottom:1px solid var(--line-d)}
+.nav-brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;flex:none}
+.nav-brand-mark{height:34px;width:auto}
+.nav-brand-text{display:flex;flex-direction:column;line-height:1}
+.nav-wordmark{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:22px;letter-spacing:.1em;color:var(--cream);white-space:nowrap}
+.nav-wordmark .colon{color:var(--gold)}
+.nav-subline{margin-top:.3rem;font-size:9px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+@media (max-width:480px){
+  .nav{gap:.6rem}
+  .nav-brand{gap:.5rem}
+  .nav-brand-mark{height:29px}
+  .nav-wordmark{font-size:18.5px;letter-spacing:.07em}
+  .nav-subline{font-size:8px;letter-spacing:.34em;margin-top:.22rem}
+}
+.nav-links{display:none;gap:2rem;align-items:center}
+.nav-links a{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--cream)}
+.nav-links a:hover{color:var(--gold-bright)}
+@media (min-width:860px){ .nav-links{display:flex} .nav .btn-quiet{display:none} }
+
+/* HERO — SINGLE SCREEN */
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;margin-top:1.6rem}
+.hero{padding:0;position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;background-image:url("assets/valley-scene.jpg");background-size:cover;background-position:center 36%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,10,6,.88) 0%,rgba(12,10,6,.72) 24%,rgba(12,10,6,.22) 44%,rgba(12,10,6,.14) 58%,rgba(12,10,6,.42) 80%,rgba(12,10,6,.78) 100%);z-index:0}
+.hero-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%;max-width:1120px;padding:5.35rem 1rem 2rem;margin:0 auto}
+.hero-in h1{font-size:clamp(2.55rem,8.6vw,5.5rem);font-weight:800;text-transform:uppercase;line-height:1.02;letter-spacing:.01em;max-width:1100px;text-shadow:0 2px 18px rgba(12,10,6,.45)}
+.hero-in h1 .l{display:block}
+.hero-give{display:block;margin-top:.8rem;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;text-transform:none;font-size:clamp(1.45rem,4.9vw,2.3rem);color:var(--gold-bright);line-height:1.2;text-shadow:0 1px 12px rgba(12,10,6,.5)}
+.hero-tracked{margin-top:.95rem;font-size:.7rem;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--sand);padding:.45rem 1.3rem;background:radial-gradient(62% 140% at 50% 50%,rgba(12,10,6,.52),rgba(12,10,6,0) 78%);text-shadow:0 1px 10px rgba(12,10,6,.65)}
+.hero-books{position:relative;display:flex;gap:clamp(.8rem,3vw,1.7rem);justify-content:center;margin-top:1.3rem;z-index:1}
+.hero-books::before{content:"";position:absolute;inset:-14% -22%;background:radial-gradient(50% 52% at 50% 56%,rgba(237,190,102,.44),rgba(212,161,68,0) 70%);z-index:-1}
+.hero-books img{height:clamp(205px,33vh,340px);height:clamp(205px,33svh,340px);width:auto;border-radius:2px;box-shadow:0 30px 60px rgba(0,0,0,.62)}
+.hero-ctas-row{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center;margin-top:1.55rem}
+@media (min-width:641px){ .hero-ctas-row .btn{flex:1 1 0;max-width:330px} }
+.hero-price-line{margin-top:1.05rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;color:var(--cream);padding:.4rem 1rem;background:radial-gradient(62% 140% at 50% 50%,rgba(12,10,6,.55),rgba(12,10,6,0) 78%);text-shadow:0 1px 10px rgba(12,10,6,.65)}
+.hero-price-line b{color:var(--gold-bright);font-weight:800}
+.hero-quiet{margin-top:1.15rem;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(1.15rem,3.6vw,1.38rem);line-height:1.5;color:var(--cream);padding:.6rem 1.4rem;background:radial-gradient(62% 140% at 50% 50%,rgba(12,10,6,.74),rgba(12,10,6,0) 78%);text-shadow:0 1px 12px rgba(12,10,6,.72)}
+.hero-quiet::before{content:"";display:block;width:46px;height:2px;background:var(--gold);margin:0 auto .9rem;opacity:.95}
+.hero-quiet .hq-q{color:var(--gold-bright)}
+.hero-quiet a{color:var(--gold-bright);font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;white-space:nowrap;transition:color .25s}
+.hero-quiet a:hover{color:var(--gold)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:.85rem;max-width:640px}
+.chip{border:1px solid rgba(250,244,232,.45);border-radius:999px;padding:.42rem .95rem;font-size:.72rem;font-weight:600;letter-spacing:.05em;color:var(--cream);background:rgba(12,10,6,.38)}
+@media (max-width:760px){
+  .hero{background-image:url("assets/valley-portrait.jpg");background-position:center center}
+  .hero-in{padding:4.55rem .9rem 1.15rem}
+  .hero-in h1{font-size:clamp(2.3rem,10vw,3.1rem)}
+  .hero-give{margin-top:.6rem}
+  .hero-tracked{margin-top:.7rem}
+  .hero-books{margin-top:.95rem}
+  .hero-books img{height:clamp(148px,23vh,205px);height:clamp(148px,23svh,205px)}
+  .hero-ctas-row{margin-top:1.05rem;gap:.65rem}
+  .hero-price-line{margin-top:.8rem;font-size:.78rem;padding:.35rem .7rem}
+  .hero-chips{margin-top:.65rem;gap:.45rem}
+  .hero-chips .chip{font-size:.68rem;padding:.36rem .8rem}
+}
+
+/* PROMISE */
+.promise{background:var(--night-2)}
+.promise-grid{display:grid;gap:2.4rem;max-width:760px;margin:0 auto}
+.promise h2{font-size:clamp(2.1rem,6vw,3.3rem);font-weight:700;text-transform:uppercase}
+.promise .accent{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:clamp(1.2rem,3.2vw,1.5rem);color:var(--gold-bright);margin:1rem 0 1.2rem}
+.promise p{color:var(--muted);font-size:1.06rem}
+.promise p+p{margin-top:1.05rem}
+.promise .core{margin-top:2.2rem;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:1.6rem .4rem;text-align:center}
+.promise .core b{display:block;font-family:"Playfair Display",serif;font-size:clamp(1.4rem,4vw,1.9rem);font-weight:700;color:var(--cream);line-height:1.35}
+.promise .core span{display:block;margin-top:.6rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.15rem;color:var(--gold-bright)}
+.rhythm{display:grid;gap:1.8rem;margin-top:2.8rem}
+@media (min-width:820px){ .rhythm{grid-template-columns:repeat(3,1fr)} }
+.rhythm .step{background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:1.7rem 1.5rem}
+.rhythm .step b{display:block;font-family:"Playfair Display",serif;font-size:1.4rem;color:var(--cream);margin-bottom:.45rem}
+.rhythm .step b span{color:var(--gold);font-size:.85rem;letter-spacing:.18em;font-family:"Montserrat",sans-serif;font-weight:800;margin-right:.5rem}
+.rhythm .step p{font-size:.96rem;color:var(--muted)}
+
+/* OUTCOMES — WHAT THE THIRTY MORNINGS TEACH */
+.outcomes{background:var(--night)}
+.outcomes-list{list-style:none;margin:0 auto;padding:0;max-width:920px;display:grid;gap:0}
+@media (min-width:820px){ .outcomes-list{grid-template-columns:1fr 1fr;column-gap:3.2rem} }
+.outcomes-list li{display:flex;gap:1.15rem;align-items:baseline;padding:1.05rem .2rem;border-bottom:1px solid var(--line-d)}
+.outcomes-list .n{font-family:"Playfair Display",serif;font-weight:800;font-size:1.5rem;color:var(--gold);line-height:1;min-width:2.1rem;flex:none;text-align:right}
+.outcomes-list .t{font-size:1.02rem;color:var(--cream);line-height:1.55}
+
+/* A MORNING — the cream page */
+.morning{background:var(--night)}
+.page-card{background:var(--paper);color:var(--ink);border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.55);max-width:880px;margin:0 auto;padding:clamp(1.8rem,5vw,3.2rem)}
+.page-folio{display:flex;justify-content:space-between;gap:1rem;font-size:.62rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:#6B6046;border-bottom:1px solid var(--line-l);padding-bottom:.8rem}
+.page-folio .fm{font-family:"Playfair Display",serif;font-size:.85rem;letter-spacing:.06em;text-transform:none;color:var(--ink)}
+.page-folio .fm i{font-style:normal;color:var(--gold-deep)}
+.day-label{margin-top:1.8rem;font-size:.68rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--olive)}
+.page-card h3{color:var(--ink);font-size:clamp(2rem,6vw,3rem);font-weight:800;text-transform:uppercase;margin-top:.5rem}
+.page-tag{font-family:"Playfair Display",serif;font-style:italic;font-size:1.12rem;color:var(--body-dark);margin-top:.5rem}
+.verse-panel{margin:1.8rem 0;background:#F1E6CB;border-left:4px solid var(--gold);padding:1.5rem 1.5rem 1.3rem}
+.verse-panel blockquote{margin:0;font-family:"Playfair Display",serif;font-size:clamp(1.2rem,3vw,1.45rem);line-height:1.55;color:var(--ink)}
+.verse-panel cite{display:block;margin-top:.9rem;font-family:"Montserrat",sans-serif;font-style:normal;font-size:.66rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--olive)}
+.page-block{margin-top:1.8rem}
+.page-block h4{font-family:"Montserrat",sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 .6rem}
+.page-block p{color:var(--body-dark);font-size:1.02rem}
+.page-block .prayer{font-family:"Playfair Display",serif;font-style:italic;font-size:1.14rem;line-height:1.6;color:var(--ink)}
+.facing{margin-top:1.8rem;font-size:.92rem;color:#6B6046;font-style:italic;font-family:"Playfair Display",serif}
+.step-panel{margin-top:1rem;background:#F1E6CB;border-left:4px solid var(--gold);padding:1.3rem 1.5rem}
+.step-panel .sp-label{font-size:.66rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep)}
+.step-panel p{margin-top:.4rem;font-size:1.05rem;color:var(--ink);font-weight:600}
+.reflect-q{margin-top:1.6rem;border-top:1px solid var(--line-l);padding-top:1.4rem}
+.reflect-q p{font-family:"Playfair Display",serif;font-style:italic;font-size:1.08rem;color:var(--ink)}
+.morning-note{max-width:880px;margin:1.6rem auto 0;text-align:center;color:var(--muted);font-size:.95rem}
+.morning-note a{color:var(--gold-bright);font-weight:600}
+
+/* INSIDE */
+.inside{background:var(--night-2)}
+.gallery{display:grid;gap:1.2rem;align-items:start}
+@media (min-width:820px){ .gallery{grid-template-columns:1fr 1fr} }
+.g-item{background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:1rem;cursor:pointer;text-align:left;font:inherit;color:var(--cream);width:100%}
+.g-item figure{display:flex;flex-direction:column;height:100%}
+.g-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:2px}
+.g-item.wide img{aspect-ratio:4/3}
+@media (max-width:819px){ .g-item:not(.wide) img{width:75%;margin-inline:auto} }
+.g-item.wide{grid-column:1/-1}
+.g-item figcaption{padding:.9rem .3rem .2rem;font-size:.9rem;color:var(--muted)}
+.g-item figcaption b{display:block;font-family:"Playfair Display",serif;font-size:1.1rem;color:var(--cream)}
+.inside-list{list-style:none;margin:2.6rem auto 0;padding:0;max-width:880px;border-top:1px solid var(--line-d)}
+.inside-list li{display:flex;gap:1.1rem;padding:1.05rem .2rem;border-bottom:1px solid var(--line-d);align-items:baseline}
+.inside-list .t{font-family:"Playfair Display",serif;font-weight:700;font-size:1.02rem;color:var(--cream);min-width:170px;flex:none}
+.inside-list .d{color:var(--muted);font-size:.97rem}
+@media (max-width:640px){ .inside-list li{flex-direction:column;gap:.15rem} .inside-list .t{min-width:0} }
+.inside-actions{text-align:center;margin-top:2.2rem}
+.inside-actions .btn{margin:.35rem}
+
+/* THE QUIET PILL — after The Promise: a small, clean product row */
+.quiet-buy{display:flex;align-items:center;gap:1.4rem;max-width:560px;margin:2.8rem auto 0;padding-top:1.9rem;border-top:1px solid var(--line-d)}
+.quiet-buy .qb-text{flex:1;min-width:0}
+.quiet-buy .qb-name{display:block;font-size:.78rem;font-weight:800;letter-spacing:.26em;color:var(--cream)}
+.quiet-buy .qb-sub{display:block;margin-top:.2rem;font-size:.88rem;color:var(--muted)}
+.quiet-buy .qb-price{font-family:"Playfair Display",serif;font-size:1.25rem;font-weight:700;color:var(--cream);white-space:nowrap}
+.quiet-buy .qb-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#171307;border-radius:999px;padding:.55rem 1.5rem;min-height:40px;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:background .25s}
+.quiet-buy .qb-btn:hover{background:var(--gold-bright)}
+@media (max-width:480px){ .quiet-buy{gap:.9rem} .quiet-buy .qb-price{font-size:1.1rem} }
+
+/* THE GIFT PAIR — after the Ten Outcomes: a wide dark band, both covers, one pair button */
+.gift-pair{max-width:820px;margin:3rem auto 0;background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:clamp(1.5rem,4vw,2.2rem);display:flex;align-items:center;gap:clamp(1.2rem,4vw,2.2rem)}
+.gift-pair .gp-covers{display:flex;gap:.55rem;flex:none}
+.gift-pair .gp-covers img{height:104px;width:auto;border-radius:2px;box-shadow:0 14px 28px rgba(0,0,0,.5)}
+.gift-pair .gp-text{flex:1;min-width:0}
+.gift-pair .gp-line{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:clamp(1.3rem,3.4vw,1.6rem);color:var(--cream);line-height:1.3}
+.gift-pair .gp-sub{margin-top:.35rem;font-size:.9rem;color:var(--muted)}
+.gift-pair .btn{flex:none}
+@media (max-width:640px){ .gift-pair{flex-direction:column;text-align:center} .gift-pair .gp-covers img{height:92px} .gift-pair .btn{width:100%} }
+
+/* THE NIGHTSTAND ROW — leads the actions inside Look Inside */
+.nightstand-row{display:flex;align-items:center;gap:1.1rem;max-width:720px;margin:0 auto 1.1rem;background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:.85rem 1.1rem;text-align:left}
+.nightstand-row img{width:40px;height:58px;object-fit:cover;object-position:top center;border-radius:2px;flex:none}
+.nightstand-row .ns-text{flex:1;min-width:0}
+.nightstand-row .ns-line{font-family:"Playfair Display",serif;font-style:italic;font-size:1.08rem;color:var(--cream);line-height:1.35}
+.nightstand-row .ns-meta{margin-top:.15rem;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.nightstand-row .btn{flex:none;border-radius:999px}
+@media (max-width:560px){ .nightstand-row{flex-wrap:wrap} .nightstand-row .btn{width:100%} }
+
+.free-done-buy{margin-top:1.5rem;border-top:1px solid var(--line-d);padding-top:1.25rem}
+.free-done-buy p{color:var(--muted);font-size:.95rem;margin-bottom:.2rem}
+.free-done-again{margin-top:1.5rem;border-top:1px solid var(--line-d);padding-top:1.25rem}
+.free-done-again .free-done-preview{font-family:"Playfair Display",serif;font-style:italic;font-size:1.02rem;color:var(--gold-bright);margin-bottom:.55rem}
+.free-done-link{display:inline-block;margin-top:.5rem;font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);text-decoration:underline;text-underline-offset:4px;transition:color .25s}
+.free-done-link:hover{color:var(--gold-bright)}
+
+/* THE OPEN PAGES — signature split button, used once before the Closing */
+.open-pages-wrap{background:var(--night);padding:0 clamp(1rem,4vw,2rem) clamp(3.5rem,7vw,5rem)}
+.open-pages{display:flex;max-width:820px;margin:0 auto;text-decoration:none;border-radius:4px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.45);position:relative}
+.open-pages::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);transform:translateX(-50%)}
+.open-pages .op-half{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.45rem;padding:clamp(1.4rem,4vw,2.2rem) clamp(1.1rem,4vw,2rem);transition:background .25s}
+.open-pages .op-left{background:var(--cream);color:var(--ink);text-align:right;align-items:flex-end}
+.open-pages .op-right{background:var(--ink);color:var(--cream);text-align:left;align-items:flex-start}
+.open-pages .op-cap{font-size:.64rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase}
+.open-pages .op-left .op-cap{color:var(--gold-deep)}
+.open-pages .op-right .op-cap{color:var(--gold)}
+.open-pages .op-serif{font-family:"Playfair Display",serif;font-size:clamp(1.15rem,3.4vw,1.55rem);font-weight:700;line-height:1.25}
+.open-pages:hover .op-left{background:var(--sand)}
+.open-pages:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* EDITIONS */
+.editions{background:var(--night)}
+.stage{background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:clamp(1.2rem,4vw,2.4rem);max-width:920px;margin:0 auto}
+.stage-img{display:flex;justify-content:center;align-items:center;gap:.9rem;height:clamp(224px,60vw,320px)}
+.stage-img img{height:100%;width:auto;max-width:100%;border-radius:2px;box-shadow:0 26px 50px rgba(0,0,0,.5)}
+.stage-img.duo img{height:100%;width:auto;max-width:calc(50% - .45rem);object-fit:contain}
+.stage-img img.photo{width:100%;height:100%;object-fit:contain;box-shadow:none}
+.stage-img img[hidden]{display:none}
+.pair-cta-row .btn{width:min(440px,100%)}
+.stage-cap{text-align:center;margin-top:1.2rem;font-family:"Playfair Display",serif;font-style:italic;font-size:1.12rem;color:var(--gold-bright)}
+.view-row{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.3rem}
+.view-btn{font-family:"Montserrat",sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border:1.5px solid rgba(250,244,232,.4);background:transparent;color:var(--cream);border-radius:3px;padding:.7rem 1.15rem;min-height:48px;cursor:pointer}
+.view-btn[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#171307}
+.edition-cards{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;max-width:920px;margin:1.4rem auto 0}
+@media (min-width:900px){ .edition-cards{grid-template-columns:repeat(4,1fr)} .ed-card-pair{grid-column:auto} .edition-cards .ed-card img{width:38px;height:56px} .edition-cards .ed-thumbs{gap:4px} .edition-cards .ed-thumbs img{width:30px;height:44px} }
+@media (max-width:520px){ .edition-cards{grid-template-columns:1fr;gap:.6rem} }
+.ed-card{display:flex;align-items:center;gap:.85rem;background:var(--panel);border:1.5px solid var(--line-d);border-radius:4px;padding:.65rem .8rem;cursor:pointer;text-align:left;font:inherit;color:var(--cream);width:100%}
+.ed-card img{width:44px;height:64px;flex:none;object-fit:cover;object-position:top center;border-radius:2px}
+.ed-body{display:block;padding:0}
+.ed-body b{display:block;font-family:"Playfair Display",serif;font-size:1.08rem;font-weight:700;line-height:1.25}
+.ed-tag{display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:.88rem;color:var(--gold-bright);margin-top:.1rem}
+.ed-price{display:block;margin-top:.25rem;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--olive-light)}
+.ed-card[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1.5px var(--gold)}
+.editions-note{max-width:920px;margin:1.4rem auto 0;text-align:center;color:var(--muted);font-size:.95rem}
+.editions-specs{max-width:920px;margin:.55rem auto 0;text-align:center;color:var(--faint);font-size:.85rem;font-weight:600;letter-spacing:.06em}
+.stage-free-line{text-align:center;margin-top:.75rem;font-size:.88rem;color:var(--faint)}
+.entice{max-width:560px;margin:1.15rem auto 0;padding-top:1.05rem;border-top:1px solid var(--line-d);text-align:center}
+.entice[hidden]{display:none}
+.entice p{margin:0;padding:.18rem 0;font-size:.93rem;line-height:1.5;color:var(--muted)}
+.entice p:first-child{color:var(--sand)}
+.ed-thumbs{display:flex;gap:6px;flex:none}
+.ed-thumbs img{width:44px;height:64px;object-fit:cover;object-position:top center;border-radius:2px}
+.ed-card-pair{grid-column:auto}
+
+/* RECEIPT — YOUR ORDER */
+.receipt{max-width:760px;margin:0 auto;background:var(--panel-2);border:1px solid rgba(212,161,68,.4);border-radius:6px;padding:clamp(1.5rem,4.5vw,2.4rem);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.receipt.pulse{animation:receiptPulse 1.4s ease}
+@keyframes receiptPulse{0%{box-shadow:0 0 0 0 rgba(212,161,68,0)}25%{box-shadow:0 0 0 3px var(--gold),0 0 34px rgba(212,161,68,.4)}100%{box-shadow:0 24px 50px rgba(0,0,0,.35)}}
+@media (prefers-reduced-motion:reduce){ .receipt.pulse{animation:none} }
+.receipt-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid rgba(212,161,68,.55);padding-bottom:1rem}
+.receipt-title{font-family:"Montserrat",sans-serif;font-size:.82rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--cream)}
+.receipt-change{font-size:.85rem;font-weight:700;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;flex:none}
+.r-row{display:flex;gap:1rem;align-items:center;padding:1.05rem 0;border-bottom:1px dashed var(--line-d)}
+.r-thumb{width:44px;height:64px;flex:none;object-fit:cover;object-position:top center;border-radius:2px}
+.r-thumb-digital{width:44px;height:64px;flex:none;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--gold);border-radius:2px;color:var(--gold-bright);font-size:.6rem;font-weight:800;letter-spacing:.14em;background:rgba(212,161,68,.08)}
+.r-thumb-last{width:44px;height:64px;flex:none;display:flex;align-items:center;justify-content:center;text-align:center;border:1.5px solid var(--line-d);border-radius:2px;color:var(--sand);font-size:.55rem;font-weight:800;letter-spacing:.1em;line-height:1.5;background:rgba(250,244,232,.03)}
+.r-main{flex:1;min-width:0}
+.r-main b{display:block;font-family:"Playfair Display",serif;font-size:1.02rem;font-weight:700;line-height:1.3;color:var(--cream)}
+.r-sub{display:block;font-size:.84rem;color:var(--muted);margin-top:.15rem}
+.r-price{font-weight:700;color:var(--cream);white-space:nowrap;text-align:right}
+.included-free{display:block;color:var(--gold-bright);font-weight:800;font-size:.86rem;text-align:right;white-space:nowrap}
+.zero{display:block;color:var(--faint);font-size:.8rem;text-align:right}
+.receipt .pair-panel{background:rgba(12,10,6,.35);margin-top:1.2rem}
+.receipt .bump{background:rgba(12,10,6,.35);margin-top:1.2rem}
+.receipt-switch-row{margin-top:1.1rem}
+.switch-link{background:none;border:0;padding:.4rem 0;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:.92rem;font-weight:600;text-align:left}
+.receipt-total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1.5rem;border-top:1px solid var(--line-d);padding-top:1.1rem;font-family:"Playfair Display",serif;font-size:1.45rem;font-weight:800;color:var(--cream)}
+.receipt-total span:first-child{font-family:"Montserrat",sans-serif;font-size:.74rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--sand)}
+.receipt-actions{display:flex;flex-direction:column;gap:.7rem;margin-top:1.4rem}
+@media (min-width:640px){ .receipt-actions{flex-direction:row} .receipt-actions .btn{flex:1} }
+.receipt-honesty{margin-top:1rem;font-size:.88rem;color:var(--muted);text-align:center}
+
+/* OWN IT */
+.own{background:var(--night-2)}
+.order{max-width:920px;margin:0 auto;background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:clamp(1.5rem,4.5vw,2.6rem)}
+.step-head{display:flex;align-items:center;gap:.95rem;margin-bottom:1.3rem}
+.step-badge{font-size:.64rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#171307;background:var(--gold);padding:.5rem .8rem;border-radius:3px;flex:none}
+.step-head h3{font-size:1.45rem;font-weight:700}
+.step-head::after{content:"";flex:1;height:1px;background:var(--line-d)}
+.fmt-grid{display:grid;gap:.9rem}
+@media (min-width:820px){ .fmt-grid{grid-template-columns:1fr 1fr} }
+@media (min-width:1080px){ .fmt-grid{grid-template-columns:repeat(3,1fr)} }
+.pair-cta-row{text-align:center;margin-top:1.2rem}
+.pair-panel{background:var(--panel-2);border:1.5px solid var(--line-d);border-radius:4px;padding:1.25rem 1.35rem}
+.pair-grid{display:grid;gap:1.1rem}
+@media (min-width:640px){ .pair-grid{grid-template-columns:1fr 1fr} }
+.fmt-card{background:var(--panel-2);border:1.5px solid var(--line-d);border-radius:4px;padding:1.25rem 1.35rem;cursor:pointer;text-align:left;width:100%;font:inherit;color:var(--cream)}
+.fmt-card[aria-pressed="true"]{border-color:var(--gold);box-shadow:0 0 0 1.5px var(--gold)}
+.fmt-card .fmt{font-size:.64rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.fmt-card .price{font-family:"Playfair Display",serif;font-size:2.1rem;font-weight:800;margin:.35rem 0 .2rem}
+.fmt-card p{font-size:.92rem;color:var(--muted)}
+.fmt-card ul{list-style:none;margin:.8rem 0 0;padding:0}
+.fmt-card li{padding:.28rem 0 .28rem 1.4rem;position:relative;font-size:.9rem;color:var(--muted)}
+.fmt-card li::before{content:"•";position:absolute;left:0;color:var(--gold);font-weight:800}
+.ed-toggle-row{margin-top:1.3rem}
+.mini-label{display:block;font-size:.68rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-bottom:.55rem}
+.toggle{display:inline-flex;background:var(--night);border:1.5px solid rgba(250,244,232,.35);border-radius:3px;padding:4px;gap:4px;flex-wrap:wrap}
+.toggle button{font-family:"Montserrat",sans-serif;font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;border:0;background:transparent;color:var(--cream);padding:.65rem 1.15rem;border-radius:2px;cursor:pointer;min-height:48px}
+.toggle button[aria-pressed="true"]{background:var(--gold);color:#171307}
+.order-step2{margin-top:2.6rem}
+.bump{border:1.5px dashed var(--gold);background:var(--panel-2);border-radius:4px;padding:1.25rem 1.35rem}
+.bump-row{display:flex;gap:.85rem;align-items:flex-start;cursor:pointer;min-height:48px}
+.bump-row input{width:24px;height:24px;margin-top:2px;accent-color:var(--gold);flex:none;cursor:pointer}
+.bump-row b{display:block;font-size:.98rem;color:var(--cream)}
+.bump-desc{display:block;font-size:.9rem;color:var(--muted);line-height:1.6;margin-top:.2rem}
+.bump-extras{margin-top:1.15rem;border-top:1px solid var(--line-d);padding-top:1.15rem}
+.gift-note{margin-top:1.1rem}
+.gift-note label{display:block;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:.45rem;color:var(--cream)}
+.gift-note label span{color:var(--gold)}
+.gift-note textarea{width:100%;border:1.5px solid var(--line-d);border-radius:3px;background:var(--night);color:var(--cream);font-family:"Playfair Display",serif;font-size:1.02rem;line-height:1.6;padding:.9rem 1rem;resize:vertical;min-height:76px}
+.gift-note textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fine{font-size:.79rem;color:var(--faint);margin-top:.5rem}
+.summary{margin-top:1.6rem;border-top:1px solid var(--line-d);padding-top:1.5rem;display:grid;gap:1.3rem}
+@media (min-width:820px){ .summary{grid-template-columns:1fr auto;align-items:start} }
+.summary h3{font-size:1.45rem;font-weight:700;margin-bottom:.4rem}
+.summary p{color:var(--muted);font-size:.95rem}
+.summary-lines{margin-top:.6rem;line-height:1.75}
+.summary-lines b{color:var(--cream)}
+.summary-total{font-family:"Playfair Display",serif;font-size:1.5rem;font-weight:800;color:var(--cream);margin-top:.7rem;border-top:1px solid var(--line-d);padding-top:.7rem}
+.summary-actions{display:flex;flex-direction:column;gap:.7rem;min-width:min(280px,100%)}
+
+/* FREE */
+.free{background:var(--night)}
+.free-grid{display:grid;gap:2.6rem}
+@media (min-width:920px){ .free-grid{grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:start} }
+.free-cover{background:transparent;text-align:center}
+.free-cover-frame{position:relative;display:block;width:60%;max-width:330px;margin:0 auto}
+.free-cover-frame::before{content:"";position:absolute;inset:-26px -30px;background:radial-gradient(58% 54% at 50% 46%,rgba(212,161,68,.13),rgba(12,10,6,0) 72%);pointer-events:none}
+.free-cover-frame::after{content:"";position:absolute;inset:0;border-radius:3px;box-shadow:inset 0 0 13px 4px var(--night);pointer-events:none}
+.free-cover img{width:100%;height:auto;border-radius:3px;box-shadow:0 22px 55px rgba(0,0,0,.5)}
+.free-tenth{margin:1.55rem auto 0;max-width:330px;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:1.13rem;line-height:1.55;color:var(--gold-bright);text-align:center}
+@media (max-width:480px){ .free-cover-frame{width:62%} .free-tenth{font-size:1.08rem} }
+.free h2{font-size:clamp(2rem,5.6vw,3.2rem);font-weight:700;text-transform:uppercase}
+.free .lede{margin-top:1rem;color:var(--muted);font-size:1.03rem}
+.free-days{list-style:none;margin:1.8rem 0 0;padding:0}
+.free-days li{display:flex;gap:1.1rem;padding:1rem 0;border-top:1px solid var(--line-d);align-items:flex-start}
+.free-days .dn{font-family:"Playfair Display",serif;font-size:1.4rem;font-weight:700;color:var(--gold);line-height:1.15;min-width:74px;flex:none}
+.free-days b{display:block;color:var(--cream);font-size:.97rem}
+.free-days span{font-size:.92rem;color:var(--muted)}
+.free-form{margin-top:2rem;background:var(--panel);border:1px solid var(--line-d);border-top:4px solid var(--gold);border-radius:4px;padding:clamp(1.5rem,4vw,2.3rem)}
+.free-form h3{font-size:1.5rem;font-weight:700;margin-bottom:.4rem}
+.free-form>p{color:var(--muted);font-size:.94rem}
+.field{margin-top:1.1rem}
+.field label{display:block;font-size:.68rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.45rem;color:var(--sand)}
+.field input{width:100%;padding:.95rem 1.05rem;border:1.5px solid var(--line-d);border-radius:3px;font:inherit;font-size:1rem;background:var(--night);color:var(--cream);min-height:54px}
+.field input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.form-err{display:none;margin-top:.9rem;color:#F0927E;font-size:.9rem;font-weight:600}
+.form-err.show{display:block}
+.free-form .btn{width:100%;margin-top:1.3rem}
+.form-fine{font-size:.78rem;color:var(--faint);margin-top:.9rem;text-align:center}
+.free-done{display:none;margin-top:1.5rem;border-top:1.5px dashed var(--gold);padding-top:1.4rem}
+.free-done.show{display:block}
+.free-done h4{font-family:"Playfair Display",serif;font-size:1.3rem;margin:.4rem 0 .5rem;color:var(--cream)}
+.free-done p{color:var(--muted);font-size:.95rem}
+.free-done .btn{width:auto;margin-top:1rem}
+.badge{display:inline-block;background:var(--olive);color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:.42rem .75rem;border-radius:3px}
+
+/* CLOSING */
+.closing{background:#060504;text-align:center}
+.closing h2{font-size:clamp(2.3rem,7vw,4rem);font-weight:800;text-transform:uppercase;text-wrap:balance}
+.closing .sub{margin-top:1.1rem;color:var(--muted);font-size:1.05rem}
+.price-pair{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.6rem}
+.price-box{background:var(--panel);border:1px solid var(--line-d);border-radius:4px;padding:1.6rem 2.2rem;min-width:min(240px,100%)}
+a.price-box{text-decoration:none;color:inherit;cursor:pointer;transition:border-color .25s,box-shadow .25s,transform .25s}
+a.price-box:hover{border-color:var(--gold);box-shadow:0 10px 30px rgba(212,161,68,.18);transform:translateY(-2px)}
+a.price-box:active{transform:translateY(0)}
+a.price-box:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){ a.price-box{transition:none} a.price-box:hover{transform:none} }
+.price-box .fmt{font-size:.66rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.price-box .amt{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:800;margin-top:.3rem}
+.price-box p{font-size:.88rem;color:var(--muted);margin-top:.2rem}
+.closing .same{margin-top:1.6rem;font-size:.95rem;color:var(--sand)}
+.closing .return-line{margin-top:2.2rem;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(1.3rem,3.6vw,1.7rem);color:var(--gold-bright)}
+.closing .mercies{margin-top:.5rem;font-size:.72rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--faint)}
+.closing .hero-ctas{margin-top:2.4rem}
+/* FROM THE FOUNDERS — a wide, short band just before the Closing */
+.founders{background:var(--night-2);text-align:center;padding:clamp(3.2rem,6.5vw,4.6rem) 0}
+.founders .fn-in{max-width:920px;margin:0 auto}
+.founders h2{font-size:clamp(1.65rem,4.4vw,2.55rem);font-weight:600;line-height:1.32;text-wrap:balance}
+.founders .fn-body{margin:1.35rem auto 0;max-width:700px;color:var(--sand);font-size:1.03rem}
+.founders .fn-closer{margin-top:1.35rem;font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:clamp(1.28rem,3.4vw,1.6rem);color:var(--cream)}
+.founders .fn-rule{width:56px;height:2px;background:var(--gold);margin:1.8rem auto 1.15rem}
+.founders .fn-sign{font-size:.72rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);line-height:1.9}
+
+/* FOOTER */
+footer{background:#060504;color:var(--faint);padding:2.6rem 0;font-size:.84rem;border-top:1px solid var(--line-d)}
+footer .frow{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center}
+footer nav{display:flex;gap:1.6rem;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:600}
+footer a:hover{color:var(--gold-bright)}
+footer .fineprint{margin-top:1.4rem;font-size:.76rem}
+
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(6,5,4,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:1.2rem}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:82svh;width:auto;border-radius:3px}
+.lightbox p{margin-top:1rem;color:var(--sand);font-size:.95rem;text-align:center;max-width:560px}
+.lb-close{position:absolute;top:1rem;right:1rem;width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(250,244,232,.5);background:transparent;color:var(--cream);font-size:1.4rem;cursor:pointer;line-height:1}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){
+  .hero-ctas .btn{width:100%;max-width:420px}
+  .hero-ctas-row{flex-direction:column;align-items:stretch;width:min(420px,100%)}
+  .hero-ctas-row .btn{width:100%}
+  .hero-tracked{font-size:.68rem;letter-spacing:.2em}
+  /* Mobile sizing pass: hero books about 13% smaller, spacing around
+     them tightened, single-edition stage about 10% smaller. The pair
+     photo keeps its original stage height. Desktop is untouched. */
+  .hero-in{padding-top:4.3rem;padding-bottom:1rem}
+  .hero-give{margin-top:.5rem}
+  .hero-tracked{margin-top:.6rem}
+  .hero-books{margin-top:.8rem}
+  .hero-books img{height:clamp(128px,20vh,178px);height:clamp(128px,20svh,178px)}
+  .hero-ctas-row{margin-top:.9rem}
+  .stage-img{height:clamp(202px,54vw,288px)}
+  .stage-img:has(img.photo:not([hidden])){height:clamp(224px,60vw,320px)}
+  .founders{padding:2.7rem 0}
+  .founders h2{font-size:1.5rem}
+  .founders .fn-body{margin-top:1.1rem}
+  .founders .fn-closer{margin-top:1.1rem}
+  .founders .fn-rule{margin:1.4rem auto 1rem}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav-brand" href="#top" aria-label="GO:OD AM · The First Ten, back to top">
+    <img class="nav-brand-mark" src="assets/mountain-mark-gold.png" alt="" aria-hidden="true" />
+    <span class="nav-brand-text">
+      <span class="nav-wordmark">GO<span class="colon">:</span>OD AM</span>
+      <span class="nav-subline">The First Ten</span>
+    </span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#free">Free 3 Days</a>
+    <a href="#journal">Journal</a>
+    <a href="#own">Get Yours</a>
+  </nav>
+  <a class="btn btn-gold btn-sm" href="#free">Start Free</a>
+</header>
+
+<!-- 1 · HERO -->
+<section class="hero" id="top" aria-label="GO:OD AM · The First Ten">
+  <div class="hero-in reveal">
+    <h1><span class="l">The world can wait</span><span class="l">Ten minutes.</span></h1>
+    <span class="hero-give">Give God the first.</span>
+    <p class="hero-tracked">The First Ten &middot; 30-Day Morning Journal</p>
+    <div class="hero-books">
+      <img src="assets/cover-black-flat.jpg" alt="GO:OD AM · The First Ten, Black edition front cover" />
+      <img src="assets/cover-cream.jpg" alt="GO:OD AM · The First Ten, White / Cream edition front cover" />
+    </div>
+    <div class="hero-ctas-row">
+      <a class="btn btn-gold" href="#free">Start 3 Mornings Free</a>
+      <a class="btn btn-cream" href="#editions">Get the Journal</a>
+    </div>
+    <p class="hero-price-line">Paperback + digital <b>$19.99</b> &middot; Digital <b>$9.99</b> &middot; Get yours today.</p>
+    <p class="hero-quiet"><span class="hq-q">Not sure what to pray?</span> <a href="#free">Start here</a>. The words are already on the page.</p>
+    <div class="hero-chips">
+      <span class="chip">Thirty mornings</span>
+      <span class="chip">One verse, one prayer, one step</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · THE PROMISE -->
+<section class="promise" id="promise">
+  <div class="wrap">
+    <div class="promise-grid reveal">
+      <div>
+        <p class="kicker">The Journal</p>
+        <h2>Give God the first.</h2>
+        <p class="accent">Before the world gets your attention, give God yours.</p>
+        <p>GO:OD AM · The First Ten is a 30-day morning journal built on one simple rhythm: one verse, one prayer, one step. Everything you need is already on the page: the Scripture printed in full, a plain-language explanation, a prayer to begin, and room to make it yours.</p>
+        <p>Before the messages, the demands, and the day you have not figured out yet, there is room to begin with God. Open the journal, take ten unhurried minutes, and carry one faithful step into your day.</p>
+        <div class="core">
+          <b>Thirty completed mornings.<br />Not thirty in a row.</b>
+          <span>Missed a morning? Return today.</span>
+        </div>
+      </div>
+      <div class="rhythm">
+        <div class="step"><b><span>01</span>Read</b><p>One short verse, printed in full on the page, with a short reflection on what it meant, and what it means for your actual life.</p></div>
+        <div class="step"><b><span>02</span>Pray</b><p>One honest prayer. Begin with the prayer printed for the day, borrow words from the prayer libraries, or speak in your own.</p></div>
+        <div class="step"><b><span>03</span>Live</b><p>One faithful step. Not a life overhaul. A single, specific action you can carry into today, written down on the facing page.</p></div>
+      </div>
+    </div>
+    <div class="quiet-buy reveal">
+      <div class="qb-text">
+        <span class="qb-name">THE FIRST TEN</span>
+        <span class="qb-sub">Paperback + digital included</span>
+      </div>
+      <span class="qb-price">$19.99</span>
+      <a class="qb-btn buy-jump" href="#own">Buy</a>
+    </div>
+  </div>
+</section>
+
+<!-- 2b · THE TEN OUTCOMES -->
+<section class="outcomes" id="outcomes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker center">What It Teaches</p>
+      <h2>What the thirty mornings will teach you</h2>
+      <p>Ten things thirty mornings with God first will build into you, one quiet morning at a time.</p>
+    </div>
+    <ol class="outcomes-list reveal">
+      <li><span class="n">1</span><span class="t">Give God your first attention, before the phone.</span></li>
+      <li><span class="n">2</span><span class="t">Put first things first, and let everything else find its place.</span></li>
+      <li><span class="n">3</span><span class="t">Be still on purpose, even when your mind is loud.</span></li>
+      <li><span class="n">4</span><span class="t">Ask for wisdom before you demand certainty.</span></li>
+      <li><span class="n">5</span><span class="t">Take the one faithful step you can see today.</span></li>
+      <li><span class="n">6</span><span class="t">Guard what gets your attention. It is shaping you.</span></li>
+      <li><span class="n">7</span><span class="t">Pray honest prayers for the season you are in.</span></li>
+      <li><span class="n">8</span><span class="t">Work with excellence, without worshipping the work.</span></li>
+      <li><span class="n">9</span><span class="t">Return after a miss, without shame and without delay.</span></li>
+      <li><span class="n">10</span><span class="t">Know how to return, for the rest of your life.</span></li>
+    </ol>
+    <div class="gift-pair reveal">
+      <div class="gp-covers">
+        <img src="assets/cover-black-flat.jpg" alt="GO:OD AM · The First Ten, Black edition front cover" loading="lazy" />
+        <img src="assets/cover-cream.jpg" alt="GO:OD AM · The First Ten, White / Cream edition front cover" loading="lazy" />
+      </div>
+      <div class="gp-text">
+        <p class="gp-line">One for you. One for them.</p>
+        <p class="gp-sub">The His &amp; Hers pair. Both paperbacks, digital included free.</p>
+      </div>
+      <a class="btn btn-gold" id="giftPairBtn" href="#own">Get the Pair &middot; $39.98</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · INSIDE THE JOURNAL -->
+<section class="inside" id="journal">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker center">Inside the Journal</p>
+      <h2>Look inside</h2>
+      <p>Real pages from the journal itself. Tap any page to see it large.</p>
+    </div>
+    <div class="gallery reveal">
+      <button class="g-item wide" type="button" data-full="assets/day1-spread.jpg" data-cap="Day One: Your First Attention (left) and its Make It Yours page (right), exactly as printed.">
+        <figure style="margin:0"><img src="assets/day1-spread.jpg" alt="The Day One spread of GO:OD AM: Your First Attention on the left page, Make It Yours on the right" loading="lazy" />
+        <figcaption><b>Day One spread</b>Read on the left. Pray, reflect, and live on the right.</figcaption></figure>
+      </button>
+      <button class="g-item" type="button" data-full="assets/prayer-08.jpg" data-cap="Prayer library, Peace + Surrender: words for when your thoughts will not slow down, when you are anxious about tomorrow, and when you want to control everything.">
+        <figure style="margin:0"><img src="assets/prayer-08.jpg" alt="A prayer library page from the journal: Peace and Surrender prayers" loading="lazy" />
+        <figcaption><b>Prayer libraries</b>Words for where you are, woven through the thirty mornings.</figcaption></figure>
+      </button>
+      <button class="g-item" type="button" data-full="assets/lookback-32.jpg" data-cap="Look Back, after ten completed mornings: pause, notice what is real, and choose what to carry forward.">
+        <figure style="margin:0"><img src="assets/lookback-32.jpg" alt="The Look Back page after ten completed mornings in the journal" loading="lazy" />
+        <figcaption><b>Look Back pages</b>After mornings 10, 20, and 30, pause and notice what has changed.</figcaption></figure>
+      </button>
+      <button class="g-item wide" type="button" data-full="assets/book-open-spread-3d.png" data-cap="The journal open: every morning follows the same calm rhythm across two pages.">
+        <figure style="margin:0"><img src="assets/book-open-spread-3d.png" alt="GO:OD AM · The First Ten, open to a morning spread" loading="lazy" />
+        <figcaption><b>Open, in your hands</b>Two calm pages each morning. Nothing else needed.</figcaption></figure>
+      </button>
+    </div>
+    <ul class="inside-list reveal">
+      <li><span class="t">30 guided mornings</span><span class="d">Each with a verse in full, an Understand reflection, a prayer to begin, and one faithful step.</span></li>
+      <li><span class="t">Prayer libraries</span><span class="d">Words for where you are: clarity, peace, relationships, work, money, waiting, courage, rest, and more.</span></li>
+      <li><span class="t">Look Back pages</span><span class="d">After mornings 10, 20, and 30, pause and notice what has changed in your attention, prayers, and choices.</span></li>
+      <li><span class="t">A closing word</span><span class="d">&ldquo;You know how to return.&rdquo; Never miss twice. Begin again with new prayers for the season you are in, and give one away.</span></li>
+      <li><span class="t">The Last Ten</span><span class="d">The book&rsquo;s final page: ten lines to carry into every morning after this book, the whole thirty days distilled into what you can do tomorrow.</span></li>
+      <li><span class="t">Same interior</span><span class="d">Both editions, Black and White / Cream, carry the identical interior. Only the cover differs.</span></li>
+    </ul>
+    <div class="inside-actions reveal">
+      <div class="nightstand-row">
+        <img src="assets/cover-black-flat.jpg" alt="GO:OD AM · The First Ten, Black edition cover" loading="lazy" />
+        <div class="ns-text">
+          <p class="ns-line">Put it on your nightstand.</p>
+          <p class="ns-meta">The First Ten &middot; Paperback + digital &middot; $19.99</p>
+        </div>
+        <a class="btn btn-cream btn-sm buy-jump" href="#own">Get the Journal</a>
+      </div>
+      <a class="btn btn-quiet" href="assets/free-first-three-mornings.pdf" download>Download the Free Sample (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · EDITIONS -->
+<section class="editions" id="editions">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker center">Editions</p>
+      <h2>Choose your cover</h2>
+      <p>Begin with digital, or hold the book in your hands. Tap to make it yours. Your choice carries into Your Order below.</p>
+    </div>
+    <div class="stage reveal">
+      <div class="stage-img duo" id="stageImgWrap"><img id="stageImg" src="assets/cover-black-flat.jpg" alt="GO:OD AM · The First Ten, Black edition front cover" /><img id="stageImgBack" src="assets/cover-black-back.jpg" alt="GO:OD AM · The First Ten, Black edition back cover" /></div>
+      <p class="stage-cap" id="stageCap">Black. Bold. Grounded. Refined.</p>
+      <div class="view-row" role="group" aria-label="Stage views">
+        <button class="view-btn" type="button" id="viewDigital" aria-pressed="false">Digital</button>
+        <button class="view-btn" type="button" id="viewBlack" aria-pressed="true">Black</button>
+        <button class="view-btn" type="button" id="viewCream" aria-pressed="false">White / Cream</button>
+        <button class="view-btn" type="button" id="viewPair" aria-pressed="false">His &amp; Hers Pair</button>
+      </div>
+      <div class="pair-cta-row"><a class="btn btn-gold" id="stageCta" href="#own">Get the Journal · Black · $19.99</a><p class="stage-free-line" id="stageFreeLine">Paperback. The digital edition is included, free.</p></div>
+      <div class="entice" id="enticeBlock">
+        <p>A real book on the nightstand, not another app.</p>
+        <p>Room to write every morning, in your own hand.</p>
+        <p>The digital edition is included, free, for mornings away from home.</p>
+      </div>
+    </div>
+    <div class="edition-cards reveal">
+      <button class="ed-card" type="button" id="cardDigital" aria-pressed="false">
+        <img src="assets/cover-black-flat.jpg" alt="Digital edition cover" loading="lazy" />
+        <span class="ed-body"><b>Digital</b><span class="ed-tag">All 30 mornings, on any device.</span><span class="ed-price">Digital Edition · $9.99</span></span>
+      </button>
+      <button class="ed-card" type="button" id="cardBlack" aria-pressed="true">
+        <img src="assets/cover-black-flat.jpg" alt="Black edition cover" loading="lazy" />
+        <span class="ed-body"><b>Black</b><span class="ed-tag">Bold. Grounded. Refined.</span><span class="ed-price">Paperback · $19.99 · Digital included, free</span></span>
+      </button>
+      <button class="ed-card" type="button" id="cardCream" aria-pressed="false">
+        <img src="assets/cover-cream.jpg" alt="White / Cream edition cover" loading="lazy" />
+        <span class="ed-body"><b>White / Cream</b><span class="ed-tag">Brighter Days Ahead.</span><span class="ed-price">Paperback · $19.99 · Digital included, free</span></span>
+      </button>
+      <button class="ed-card ed-card-pair" type="button" id="cardPair" aria-pressed="false">
+        <span class="ed-thumbs"><img src="assets/cover-black-flat.jpg" alt="Black edition cover" loading="lazy" /><img src="assets/cover-cream.jpg" alt="White / Cream edition cover" loading="lazy" /></span>
+        <span class="ed-body"><b>His &amp; Hers</b><span class="ed-tag">One of each, together.</span><span class="ed-price">Two Paperbacks + Digital · $39.98</span></span>
+      </button>
+    </div>
+    <p class="editions-note reveal">Every paperback includes the digital edition, free.</p>
+    <p class="editions-specs reveal">Paperback &middot; 6 &times; 9 in &middot; 84 pages</p>
+  </div>
+</section>
+
+<!-- 5 · OWN IT -->
+<section class="own" id="own">
+  <div class="wrap">
+    <div class="receipt reveal" id="receiptPanel">
+      <div class="receipt-head">
+        <h2 class="receipt-title">Your Order</h2>
+        <a class="receipt-change" href="#editions">Change</a>
+      </div>
+      <div id="receiptItems"></div>
+
+      <div class="pair-panel" id="pairPanel" hidden>
+        <div class="pair-grid">
+          <div>
+            <span class="mini-label">His edition</span>
+            <div class="toggle" role="group" aria-label="Choose his edition">
+              <button type="button" id="hisBlack" aria-pressed="true">Black</button>
+              <button type="button" id="hisCream" aria-pressed="false">White / Cream</button>
+            </div>
+          </div>
+          <div>
+            <span class="mini-label">Hers edition</span>
+            <div class="toggle" role="group" aria-label="Choose her edition">
+              <button type="button" id="hersBlack" aria-pressed="false">Black</button>
+              <button type="button" id="hersCream" aria-pressed="true">White / Cream</button>
+            </div>
+          </div>
+        </div>
+        <div class="gift-note">
+          <label for="pairNote">Add a note for them <span>(optional)</span></label>
+          <textarea id="pairNote" rows="3" placeholder="For the mornings ahead. I'm thinking of you, and I'm praying for you."></textarea>
+          <p class="fine">Your note is printed on a card and tucked inside one of the copies.</p>
+        </div>
+      </div>
+
+      <p class="receipt-switch-row"><button class="switch-link" id="formatSwitch" type="button">Prefer digital only? Switch to Digital · $9.99</button></p>
+
+      <div class="bump" id="bumpPanel">
+        <label class="bump-row" for="giftBump">
+          <input type="checkbox" id="giftBump" />
+          <span><b id="bumpLabel">Add a second copy to give away · $19.99</b>
+          <span class="bump-desc" id="bumpDesc">A second paperback of the same 30 mornings, for someone who needs their mornings back.</span></span>
+        </label>
+        <div class="bump-extras" id="bumpExtras" hidden>
+          <span class="mini-label">Their edition</span>
+          <div class="toggle" role="group" aria-label="Choose the gift copy edition">
+            <button type="button" id="giftBlack" aria-pressed="false">Black</button>
+            <button type="button" id="giftCream" aria-pressed="true">White / Cream</button>
+          </div>
+          <div class="gift-note">
+            <label for="giftNote">Add a note for them <span>(optional)</span></label>
+            <textarea id="giftNote" rows="3" placeholder="For the mornings ahead. I'm thinking of you, and I'm praying for you."></textarea>
+            <p class="fine">Your note is printed on a card and tucked inside their copy.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="receipt-total"><span>Total</span><span id="receiptTotal">$19.99</span></div>
+
+      <div class="receipt-actions">
+        <button class="btn btn-gold" id="checkoutBtn" type="button">Get My Journal</button>
+        <a class="btn btn-quiet" href="#free">Start 3 Days Free</a>
+      </div>
+      <p class="receipt-honesty">Every paperback includes the digital edition, free. Start the free 3 days today, or make the journal yours now.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · FREE FIRST THREE MORNINGS -->
+<section class="free" id="free">
+  <div class="wrap">
+    <div class="free-grid">
+      <div class="free-cover reveal">
+        <div class="free-cover-frame">
+          <img src="assets/cover-black-flat.jpg" alt="GO:OD AM · The First Ten, Black edition front cover" loading="lazy" />
+        </div>
+        <p class="free-tenth">The first tenth, given freely. Three of the thirty mornings are yours to start.</p>
+      </div>
+      <div class="reveal">
+        <p class="kicker">Free</p>
+        <h2>Your first three mornings</h2>
+        <p class="lede">The journal&rsquo;s real first three mornings, complete, nothing held back. Begin tomorrow before the world wakes up, and see what ten quiet minutes can hold.</p>
+        <ul class="free-days">
+          <li><span class="dn">Day 1</span><div><b>Your First Attention · Matthew 6:33</b><span>Opens immediately, right here, the moment you sign up.</span></div></li>
+          <li><span class="dn">Day 2</span><div><b>First Fruits · Proverbs 3:9</b><span>The first is a statement of what matters.</span></div></li>
+          <li><span class="dn">Day 3</span><div><b>Be Still · Psalm 46:10</b><span>Not every anxious thought deserves an immediate response.</span></div></li>
+        </ul>
+        <form class="free-form" id="freeForm" novalidate>
+          <h3>Turn to Day One</h3>
+          <p>Day One opens the moment you submit. The first page of the book, turned for you. Try one real morning before you decide anything.</p>
+          <div class="field">
+            <label for="ffName">First name</label>
+            <input type="text" id="ffName" name="first_name" autocomplete="given-name" placeholder="Your first name" />
+          </div>
+          <div class="field">
+            <label for="ffEmail">Email</label>
+            <input type="email" id="ffEmail" name="email" autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <p class="form-err" id="ffErr" role="alert"></p>
+          <button class="btn btn-gold" type="submit">Open Day One &rarr;</button>
+          <p class="form-fine">No password. No credit card. No perfect words needed. Day One opens the moment you submit.</p>
+          <div class="free-done" id="freeDone">
+            <span class="badge">Day One is open</span>
+            <h4 id="freeDoneTitle">Welcome to your first morning.</h4>
+            <p>Your first three mornings are ready: the same pages you saw inside the journal above, all three days in one file.</p>
+            <a class="btn btn-gold" href="assets/free-first-three-mornings.pdf" download>Download the First Three Mornings (PDF)</a>
+            <div class="free-done-buy">
+              <p>Day One is the first of thirty. When you are ready for all of them, the journal is waiting.</p>
+              <a class="btn btn-cream buy-jump" href="#own">Get the Full Journal &middot; $19.99</a>
+            </div>
+            <div class="free-done-again">
+              <p class="free-done-preview">Day Two: First Fruits. Put first things first, and let everything else find its place.</p>
+              <p>Day One is the first of thirty. When you are ready for all of them, the journal is waiting.</p>
+              <a class="free-done-link buy-jump" href="#own">Get the Full Journal &middot; $19.99</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6b · FROM THE FOUNDERS -->
+<section class="founders" id="founders">
+  <div class="wrap">
+    <div class="fn-in reveal">
+      <p class="kicker center">From the Founders</p>
+      <h2>I did not create this journal because I had my mornings figured out. I created it because I did not.</h2>
+      <p class="fn-body">My phone got my first attention for a long time. The idea for this journal began with Gabby, and the practice is simple: ten honest minutes with God, first.</p>
+      <p class="fn-closer">Start tomorrow. We will be starting too.</p>
+      <div class="fn-rule" aria-hidden="true"></div>
+      <p class="fn-sign">Ulysses Rull &middot; Founder &middot; Gabriella Souzima &middot; Co-Founder</p>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN PAGES — the signature buy moment, used once, just before the Closing -->
+<div class="open-pages-wrap">
+  <a class="open-pages buy-jump reveal" href="#own" aria-label="Get the journal: thirty mornings, paperback plus digital, $19.99">
+    <span class="op-half op-left">
+      <span class="op-cap">Thirty Mornings</span>
+      <span class="op-serif">One verse. One prayer.</span>
+    </span>
+    <span class="op-half op-right">
+      <span class="op-cap">Paperback + Digital</span>
+      <span class="op-serif">Get yours &middot; $19.99</span>
+    </span>
+  </a>
+</div>
+
+<!-- 7 · CLOSING -->
+<section class="closing" id="closing">
+  <div class="narrow reveal">
+    <img src="assets/mountain-mark-gold.png" alt="" aria-hidden="true" style="width:92px;margin:0 auto 1.4rem" />
+    <h2>Your first morning is waiting.</h2>
+    <p class="sub">Thirty mornings, one verse, one prayer, one step at a time. And when you miss, never miss twice.</p>
+    <div class="price-pair">
+      <a class="price-box" id="closingDigital" href="#own"><div class="fmt">Digital</div><div class="amt">$9.99</div><p>The complete journal, as a PDF.</p></a>
+      <a class="price-box" id="closingPaperback" href="#own"><div class="fmt">Paperback + Digital</div><div class="amt">$19.99</div><p>The printed journal, digital included.</p></a>
+    </div>
+    <p class="same">White / Cream or Black. Same journal inside.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#own">Get the Journal</a>
+      <a class="btn btn-quiet" href="#free">Start 3 Mornings Free</a>
+    </div>
+    <p class="return-line">Missed a morning? Return today.</p>
+    <p class="mercies">New mercies every morning</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <span>GO:OD AM · The First Ten · Give God the First.</span>
+      <nav aria-label="Footer">
+        <a href="#promise">The Promise</a>
+        <a href="#journal">Inside</a>
+        <a href="#own">Get Yours</a>
+        <a href="#free">Free 3 Days</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <p class="fineprint">&copy; 2026 GO:OD AM · The First Ten. Scripture quotations are from the King James Version, public domain in the United States. Paperback + digital $19.99 &middot; Digital $9.99. Start the free 3 days today.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Page enlarged">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close">&times;</button>
+  <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==" alt="" />
+  <p id="lbCap"></p>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* Reveal on scroll — the only motion. Content is fully visible by
+     default; the .in class only plays a one-time fade-rise animation
+     as each block arrives, so nothing is ever hidden waiting for JS. */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold:.08});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Hero — single screen in normal document flow; its content group
+     uses the .reveal fade-rise above. */
+
+  /* Lightbox */
+  var lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
+  document.querySelectorAll(".g-item").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var img = btn.querySelector("img");
+      lbImg.src = btn.getAttribute("data-full");
+      lbImg.alt = img ? img.alt : "";
+      lbCap.textContent = btn.getAttribute("data-cap") || "";
+      lb.classList.add("open");
+      document.getElementById("lbClose").focus();
+    });
+  });
+  function closeLb(){ lb.classList.remove("open"); lbImg.src = ""; }
+  document.getElementById("lbClose").addEventListener("click", closeLb);
+  lb.addEventListener("click", function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeLb(); });
+
+  /* Editions + order state */
+  var state = { format:"physical", edition:"black", bump:false, giftEdition:"cream", giftTouched:false, his:"black", hers:"cream" };
+  var stageImg = document.getElementById("stageImg"), stageCap = document.getElementById("stageCap");
+  var stageImgBack = document.getElementById("stageImgBack"), stageImgWrap = document.getElementById("stageImgWrap");
+  var stageCta = document.getElementById("stageCta");
+  var stageFreeLine = document.getElementById("stageFreeLine");
+  var currentView = "black";
+  var CTA_LABELS = {
+    digital:"Get the Journal · Digital · $9.99",
+    black:"Get the Journal · Black · $19.99",
+    cream:"Get the Journal · White / Cream · $19.99",
+    pair:"Get the Pair · $39.98"
+  };
+  var FREE_LINES = {
+    digital:"Begin tonight. The same thirty mornings, delivered digitally.",
+    single:"Paperback. The digital edition is included, free.",
+    pair:"Both paperbacks. Digital editions included, free."
+  };
+  var VIEWS = {
+    digital:{src:"assets/cover-black-flat.jpg", alt:"GO:OD AM · The First Ten, Digital edition front cover", cap:"The full journal, everywhere you are."},
+    black:{src:"assets/cover-black-flat.jpg", alt:"GO:OD AM · The First Ten, Black edition front cover", backSrc:"assets/cover-black-back.jpg", backAlt:"GO:OD AM · The First Ten, Black edition back cover", cap:"Black. Bold. Grounded. Refined."},
+    cream:{src:"assets/cover-cream.jpg", alt:"GO:OD AM · The First Ten, White / Cream edition front cover", backSrc:"assets/cover-cream-back.jpg", backAlt:"GO:OD AM · The First Ten, White / Cream edition back cover", cap:"White / Cream. Brighter Days Ahead."},
+    pair:{src:"assets/pair-nightstand-photo.jpg", alt:"GO:OD AM · The First Ten, the Black and White / Cream editions standing together", cap:"His & Hers. One of each, $39.98 for both paperbacks.", photo:true}
+  };
+  var viewBtns = { digital:document.getElementById("viewDigital"), black:document.getElementById("viewBlack"), cream:document.getElementById("viewCream"), pair:document.getElementById("viewPair") };
+  var cardDigital = document.getElementById("cardDigital");
+  var cardBlack = document.getElementById("cardBlack"), cardCream = document.getElementById("cardCream"), cardPair = document.getElementById("cardPair");
+  var enticeBlock = document.getElementById("enticeBlock");
+  function syncCards(){
+    cardDigital.setAttribute("aria-pressed", state.format === "digital" ? "true" : "false");
+    cardBlack.setAttribute("aria-pressed", state.format === "physical" && state.edition === "black" ? "true" : "false");
+    cardCream.setAttribute("aria-pressed", state.format === "physical" && state.edition === "cream" ? "true" : "false");
+    cardPair.setAttribute("aria-pressed", state.format === "pair" ? "true" : "false");
+  }
+  function setView(name){
+    var v = VIEWS[name]; if (!v) return;
+    currentView = name;
+    stageImg.src = v.src; stageImg.alt = v.alt;
+    stageImg.classList.toggle("photo", !!v.photo);
+    if (v.backSrc) {
+      stageImgBack.src = v.backSrc; stageImgBack.alt = v.backAlt; stageImgBack.hidden = false;
+      stageImgWrap.classList.add("duo");
+    } else {
+      stageImgBack.hidden = true;
+      stageImgWrap.classList.remove("duo");
+    }
+    stageCap.textContent = v.cap;
+    Object.keys(viewBtns).forEach(function(k){ viewBtns[k].setAttribute("aria-pressed", k === name ? "true" : "false"); });
+    stageCta.textContent = CTA_LABELS[name];
+    if (stageFreeLine) stageFreeLine.textContent = name === "pair" ? FREE_LINES.pair : name === "digital" ? FREE_LINES.digital : FREE_LINES.single;
+    if (enticeBlock) enticeBlock.hidden = name === "digital";
+  }
+  function pulseReceipt(){
+    var panel = document.getElementById("receiptPanel"); if (!panel) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    panel.classList.remove("pulse"); void panel.offsetWidth; panel.classList.add("pulse");
+    setTimeout(function(){ panel.classList.remove("pulse"); }, 1500);
+  }
+  Object.keys(viewBtns).forEach(function(k){ viewBtns[k].addEventListener("click", function(){
+    setView(k);
+    if (k === "pair") { setFormat("pair"); }
+    else if (k === "digital") { setFormat("digital"); }
+    else { if (state.format !== "physical") setFormat("physical"); setEdition(k, false); }
+  }); });
+  /* Editions stage CTA — syncs the selection into Your Order as before,
+     then departs directly to the Stripe checkout for the edition on
+     screen (Digital, Black, White / Cream, or the Pair). */
+  stageCta.addEventListener("click", function(e){
+    e.preventDefault();
+    if (currentView === "pair") { setFormat("pair"); }
+    else if (currentView === "digital") { setFormat("digital"); }
+    else { setFormat("physical"); setEdition(currentView, false); }
+    window.location.href = STRIPE_LINKS[currentView];
+  });
+  /* Quiet buy buttons throughout the page — they only carry the reader
+     to Your Order and pulse it on arrival. */
+  document.querySelectorAll(".buy-jump").forEach(function(a){
+    a.addEventListener("click", function(){ pulseReceipt(); });
+  });
+  /* Gift Pair band — selects the His & Hers pair in Editions and Your
+     Order as before, then departs directly to the Pair checkout. */
+  document.getElementById("giftPairBtn").addEventListener("click", function(e){
+    e.preventDefault();
+    setFormat("pair");
+    setView("pair");
+    window.location.href = STRIPE_LINKS.pair;
+  });
+
+  var giftBlack = document.getElementById("giftBlack"), giftCream = document.getElementById("giftCream");
+  function edName(e){ return e === "black" ? "Black" : "White / Cream"; }
+  function coverSrc(e){ return e === "black" ? "assets/cover-black-flat.jpg" : "assets/cover-cream.jpg"; }
+  function setEdition(ed, moveStage){
+    state.edition = ed;
+    if (!state.giftTouched) setGiftEdition(ed === "black" ? "cream" : "black");
+    if (moveStage) setView(ed);
+    renderOrder();
+  }
+  function setGiftEdition(ed){
+    state.giftEdition = ed;
+    giftBlack.setAttribute("aria-pressed", ed === "black" ? "true" : "false");
+    giftCream.setAttribute("aria-pressed", ed === "cream" ? "true" : "false");
+    renderOrder();
+  }
+  cardDigital.addEventListener("click", function(){ setFormat("digital"); setView("digital"); });
+  cardBlack.addEventListener("click", function(){ if (state.format !== "physical") setFormat("physical"); setEdition("black", true); });
+  cardCream.addEventListener("click", function(){ if (state.format !== "physical") setFormat("physical"); setEdition("cream", true); });
+  cardPair.addEventListener("click", function(){ setFormat("pair"); setView("pair"); });
+  giftBlack.addEventListener("click", function(){ state.giftTouched = true; setGiftEdition("black"); });
+  giftCream.addEventListener("click", function(){ state.giftTouched = true; setGiftEdition("cream"); });
+
+  /* Format + bump + receipt */
+  var bumpPanel = document.getElementById("bumpPanel"), pairPanel = document.getElementById("pairPanel");
+  var hisBlack = document.getElementById("hisBlack"), hisCream = document.getElementById("hisCream");
+  var hersBlack = document.getElementById("hersBlack"), hersCream = document.getElementById("hersCream");
+  function setHis(ed){
+    state.his = ed;
+    hisBlack.setAttribute("aria-pressed", ed === "black" ? "true" : "false");
+    hisCream.setAttribute("aria-pressed", ed === "cream" ? "true" : "false");
+    renderOrder();
+  }
+  function setHers(ed){
+    state.hers = ed;
+    hersBlack.setAttribute("aria-pressed", ed === "black" ? "true" : "false");
+    hersCream.setAttribute("aria-pressed", ed === "cream" ? "true" : "false");
+    renderOrder();
+  }
+  hisBlack.addEventListener("click", function(){ setHis("black"); });
+  hisCream.addEventListener("click", function(){ setHis("cream"); });
+  hersBlack.addEventListener("click", function(){ setHers("black"); });
+  hersCream.addEventListener("click", function(){ setHers("cream"); });
+  var giftBump = document.getElementById("giftBump"), bumpExtras = document.getElementById("bumpExtras");
+  var bumpLabel = document.getElementById("bumpLabel"), bumpDesc = document.getElementById("bumpDesc");
+  var formatSwitch = document.getElementById("formatSwitch");
+  var receiptItems = document.getElementById("receiptItems"), receiptTotal = document.getElementById("receiptTotal");
+  function money(n){ return "$" + n.toFixed(2); }
+  function setFormat(f){
+    if (state.format !== f) {
+      state.bump = false; giftBump.checked = false; bumpExtras.hidden = true;
+    }
+    state.format = f;
+    pairPanel.hidden = f !== "pair";
+    bumpPanel.style.display = f === "pair" ? "none" : "";
+    if (f === "pair") setView("pair");
+    renderOrder();
+  }
+  formatSwitch.addEventListener("click", function(){
+    if (state.format === "digital") { setFormat("physical"); setView(state.edition); }
+    else { setFormat("digital"); setView("digital"); }
+  });
+  /* Closing price cards — update the selection state as before, then
+     depart directly to checkout: Digital to the Digital link; the
+     Paperback card to the link for the paperback edition currently
+     selected (the last paperback chosen when Digital is showing,
+     defaulting to Black). */
+  document.getElementById("closingDigital").addEventListener("click", function(e){
+    e.preventDefault();
+    setFormat("digital");
+    setView("digital");
+    window.location.href = STRIPE_LINKS.digital;
+  });
+  document.getElementById("closingPaperback").addEventListener("click", function(e){
+    e.preventDefault();
+    setFormat("physical");
+    setView(state.edition);
+    window.location.href = STRIPE_LINKS[state.edition];
+  });
+  giftBump.addEventListener("change", function(){
+    state.bump = giftBump.checked;
+    bumpExtras.hidden = !state.bump;
+    renderOrder();
+  });
+  function rowHtml(thumbHtml, title, sub, priceHtml){
+    return '<div class="r-row">' + thumbHtml + '<div class="r-main"><b>' + title + '</b><span class="r-sub">' + sub + '</span></div><div class="r-price">' + priceHtml + '</div></div>';
+  }
+  function coverThumb(ed, label){
+    return '<img class="r-thumb" src="' + coverSrc(ed) + '" alt="' + label + '" loading="lazy" />';
+  }
+  var DIGITAL_THUMB = '<span class="r-thumb-digital" aria-hidden="true">PDF</span>';
+  var LAST_TEN_THUMB = '<span class="r-thumb-last" aria-hidden="true">LAST<br />TEN</span>';
+  var FREE_PRICE = '<span class="included-free">Included free</span><span class="zero">$0.00</span>';
+  var INCLUDED_PRICE = '<span class="included-free">Included</span>';
+  function renderOrder(){
+    syncCards();
+    formatSwitch.textContent = state.format === "digital"
+      ? "Prefer the paperback? $19.99, digital included free."
+      : "Prefer digital only? Switch to Digital · $9.99";
+    bumpLabel.textContent = state.format === "digital"
+      ? "Add a paperback copy to give away · $19.99"
+      : "Add a second copy to give away · $19.99";
+    bumpDesc.textContent = state.format === "digital"
+      ? "A paperback copy for someone who needs their mornings back. Its digital edition is included, free."
+      : "A second paperback of the same 30 mornings, for someone who needs their mornings back.";
+    var rows = "", total = 0;
+    if (state.format === "digital") {
+      rows += rowHtml(DIGITAL_THUMB, "THE FIRST TEN · Digital edition", "The complete journal as a PDF", money(9.99)); total += 9.99;
+      rows += rowHtml(LAST_TEN_THUMB, "The Last Ten", "Included, inside the book", INCLUDED_PRICE);
+      if (state.bump) {
+        rows += rowHtml(coverThumb(state.giftEdition, edName(state.giftEdition) + " edition cover"), "Gift copy · Paperback (" + edName(state.giftEdition) + ")", "A paperback copy to give away. Digital included, free", money(19.99)); total += 19.99;
+      }
+    } else if (state.format === "pair") {
+      rows += rowHtml(coverThumb(state.his, edName(state.his) + " edition cover"), "His · THE FIRST TEN · Paperback (" + edName(state.his) + ")", "6 × 9 paperback · Thirty mornings", money(19.99)); total += 19.99;
+      rows += rowHtml(coverThumb(state.hers, edName(state.hers) + " edition cover"), "Hers · THE FIRST TEN · Paperback (" + edName(state.hers) + ")", "6 × 9 paperback · Thirty mornings", money(19.99)); total += 19.99;
+      rows += rowHtml(DIGITAL_THUMB, "Digital editions", "Included with both paperbacks", FREE_PRICE);
+      rows += rowHtml(LAST_TEN_THUMB, "The Last Ten", "Included, inside the book", INCLUDED_PRICE);
+    } else {
+      rows += rowHtml(coverThumb(state.edition, edName(state.edition) + " edition cover"), "THE FIRST TEN · Paperback (" + edName(state.edition) + ")", "6 × 9 paperback · Thirty mornings", money(19.99)); total += 19.99;
+      rows += rowHtml(DIGITAL_THUMB, "Digital edition", "Included with your paperback", FREE_PRICE);
+      rows += rowHtml(LAST_TEN_THUMB, "The Last Ten", "Included, inside the book", INCLUDED_PRICE);
+      if (state.bump) {
+        rows += rowHtml(coverThumb(state.giftEdition, edName(state.giftEdition) + " edition cover"), "Gift copy · Paperback (" + edName(state.giftEdition) + ")", "Second copy to give away", money(19.99)); total += 19.99;
+      }
+    }
+    receiptItems.innerHTML = rows;
+    receiptTotal.textContent = money(total);
+  }
+  renderOrder();
+
+  /* Checkout — the GET MY JOURNAL button resolves the live Stripe
+     payment link from the visitor's current selection at click time
+     and departs to Stripe checkout in the same tab. */
+  var STRIPE_LINKS = {
+    digital:"https://buy.stripe.com/eVq5kw0NY3MfaSO8DY00000",
+    black:"https://buy.stripe.com/bJe6oA8gq0A31ie4nI00001",
+    cream:"https://buy.stripe.com/dRmdR2dAKgz15yug6q00002",
+    pair:"https://buy.stripe.com/8x2aEQfISciLaSO2fA00003"
+  };
+  function checkoutUrl(){
+    if (state.format === "pair") return STRIPE_LINKS.pair;
+    if (state.bump) {
+      /* Single paperback + gift copy ($39.98) checks out through the
+         Pair link, where both editions are chosen in its His and Hers
+         fields. Digital + a gift paperback ($29.98) checks out through
+         that paperback's edition link; the digital edition is included
+         free with the paperback, so everything selected is received. */
+      if (state.format === "digital") return STRIPE_LINKS[state.giftEdition];
+      return STRIPE_LINKS.pair;
+    }
+    if (state.format === "digital") return STRIPE_LINKS.digital;
+    return STRIPE_LINKS[state.edition];
+  }
+  document.getElementById("checkoutBtn").addEventListener("click", function(){
+    window.location.href = checkoutUrl();
+  });
+
+  /* Free form — Day One opens on submit, no server promised */
+  var form = document.getElementById("freeForm"), err = document.getElementById("ffErr"), done = document.getElementById("freeDone");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("ffName").value.trim();
+    var email = document.getElementById("ffEmail").value.trim();
+    err.classList.remove("show");
+    if (!name) { err.textContent = "Add your first name. Day One is personalized with it."; err.classList.add("show"); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = "Add a valid email so your three mornings can find you."; err.classList.add("show"); return; }
+    document.getElementById("freeDoneTitle").textContent = "Welcome to your first morning, " + name + ".";
+    done.classList.add("show");
+    form.querySelector("button[type=submit]").textContent = "Day One is open ↓";
+    done.scrollIntoView({behavior:"smooth", block:"nearest"});
+  });
+})();
+</script>
+</body>
+</html>
