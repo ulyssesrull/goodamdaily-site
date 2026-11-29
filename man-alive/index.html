@@ -39,9 +39,12 @@ nav a.on{color:var(--ink)}
 .eyebrow b,.eyebrow i{white-space:nowrap}
 @media(max-width:420px){.eyebrow{letter-spacing:.24em;font-size:10.5px;gap:9px}.eyebrow span{width:18px}.how div{padding:22px 18px}.how p{font-size:20px}}
 .kick{color:var(--gold);font-weight:600;font-size:14px;margin:0}
-.stage{--w:min(58vw,290px);--h:calc(var(--w)*1.5);--t:calc(var(--w)*.11);perspective:1600px;width:var(--w);height:var(--h);margin:10px 0 0;position:relative}
-.book{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(4deg);transition:transform .3s ease-out;animation:land 1.6s cubic-bezier(.2,.9,.2,1) both}
-@keyframes land{from{opacity:0;transform:translateY(50px) rotateY(-55deg) rotateX(10deg)}}
+.stage{--w:min(58vw,290px);--h:calc(var(--w)*1.5);--t:calc(var(--w)*.11);perspective:1800px;isolation:isolate;width:var(--w);height:var(--h);margin:10px 0 0;position:relative}
+.book{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-15deg) rotateX(1.5deg);animation:land 2s cubic-bezier(.22,1,.36,1) .15s both}
+@keyframes land{from{opacity:0;transform:translateY(22px) rotateY(-15deg) rotateX(1.5deg)}}
+.face::before{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,240,205,.16) 48%,rgba(255,240,205,.05) 54%,transparent 64%) no-repeat;background-size:250% 100%;background-position:120% 0;animation:sheen 2.6s cubic-bezier(.45,0,.2,1) 1.6s forwards}
+@keyframes sheen{to{background-position:-60% 0}}
+.stage::after{content:"";position:absolute;left:50%;top:46%;width:150%;height:80%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(ellipse at center,rgba(242,194,102,.18),transparent 65%);pointer-events:none}
 .book>div{position:absolute;backface-visibility:hidden}
 .face{inset:0;border-radius:2px 4px 4px 2px;background:url(cover.jpg) center/cover;transform:translateZ(calc(var(--t)/2))}
 .face::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(100deg,rgba(255,255,255,.14),transparent 30%,transparent 65%,rgba(0,0,0,.28)),linear-gradient(90deg,rgba(0,0,0,.5) 0,rgba(0,0,0,0) 4%)}
@@ -50,7 +53,7 @@ nav a.on{color:var(--ink)}
 .spine{top:0;bottom:0;width:var(--t);left:calc(50% - var(--t)/2);background:linear-gradient(90deg,#0b0907,#221b14 50%,#0b0907);transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
 .topedge{left:0;right:0;height:var(--t);top:calc(50% - var(--t)/2);background:#e9dfc8;transform:rotateX(90deg) translateZ(calc(var(--h)/2))}
 .horizon{position:absolute;left:-60%;right:-60%;bottom:-6px;height:2px;background:linear-gradient(90deg,transparent,#D4A144 25%,#FFE7B0 50%,#D4A144 75%,transparent)}
-.shadow{position:absolute;left:8%;right:-6%;bottom:-18px;height:26px;background:radial-gradient(ellipse at center,rgba(0,0,0,.75),transparent 70%);filter:blur(5px)}
+.shadow{position:absolute;left:4%;right:-2%;bottom:-22px;height:30px;background:radial-gradient(ellipse at center,rgba(0,0,0,.85),transparent 70%);filter:blur(8px)}
 h1{font:400 clamp(38px,5.4vw,64px)/.95 "Bebas Neue",sans-serif;letter-spacing:.02em;margin:18px 0 0;max-width:20ch}
 .sub{margin-left:auto!important;margin-right:auto!important;font:italic 400 clamp(18px,2.2vw,22px)/1.4 "Playfair Display",serif;color:var(--soft);margin:0;text-wrap:balance}
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
@@ -101,7 +104,7 @@ input{flex:1 1 220px;min-height:52px;padding:0 18px;border-radius:999px;border:1
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:28px max(5vw,18px);font:500 11px Montserrat;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);border-top:1px solid rgba(212,161,68,.15)}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
 .reveal.in-view{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.book{animation:none;transition:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.book,.face::before{animation:none;transition:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(max-width:560px){nav a.l:not(.on){display:none}}
 .title{margin:6px 0 0;font:400 clamp(64px,10vw,120px)/.9 "Bebas Neue",sans-serif;letter-spacing:.03em;background:linear-gradient(180deg,#FFF8EA 30%,#E9C98A);-webkit-background-clip:text;background-clip:text;color:transparent}
 .tsub{margin:0;font:500 12px/1 Montserrat;letter-spacing:.38em;text-transform:uppercase;color:#F4EEE3;padding-left:.38em}.tsub b{color:var(--gold);font-weight:600}
@@ -183,10 +186,6 @@ ml('account', '2795481');
 
 <script>
 {
-const book=document.getElementById('book'),stage=document.getElementById('stage');
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function tilt(x,y){const r=stage.getBoundingClientRect();const dx=(x-(r.left+r.width/2))/r.width,dy=(y-(r.top+r.height/2))/r.height;book.style.transform=`rotateY(${-28+dx*30}deg) rotateX(${4-dy*12}deg)`;}
-if(!still){addEventListener('pointermove',e=>tilt(e.clientX,e.clientY));stage.addEventListener('pointerleave',()=>book.style.transform='');}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in-view')}),{threshold:.25});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const mb=document.getElementById('mb'),more=document.getElementById('more');
