@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Man Alive | GO:OD AM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: short, epic, simple. One idea per screen.
+   IDEA: a morning that rises as you scroll, with the book as the one object you can touch
+   PICTURE: a real hardcover of Man Alive, tilting toward you in dawn light
+   COLOUR and TYPE: GO:OD AM near-black into gold into cream; Bebas, Playfair, Montserrat
+   LAYOUT: five full screens: book, belief, tables, first page, updates */
+:root{color-scheme:dark;--bg:#0E0B08;--ink:#F3EBDD;--soft:#bfb39d;--gold:#D4A144;--cream:#FAF4E8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+
+nav{position:fixed;inset:0 0 auto;z-index:9;display:flex;gap:22px;align-items:center;padding:16px max(5vw,18px);background:rgba(14,11,8,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(212,161,68,.18)}
+.logo{font:700 19px/1 "Playfair Display",serif;letter-spacing:.04em;text-decoration:none;margin-right:auto}
+.logo b{color:var(--gold)}
+nav a.l{font:500 11px Montserrat;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--soft)}
+nav a.on{color:var(--gold)!important}
+nav a.on{color:var(--ink)}
+.screen{min-height:100svh;display:grid;place-items:center;padding:96px max(6vw,20px) 64px;text-align:center;position:relative}
+.screen:not(.hero){min-height:0;padding:clamp(64px,9vw,112px) max(6vw,20px)}
+.hero{background:radial-gradient(ellipse 55% 45% at 50% 62%,rgba(242,194,102,.38),rgba(212,161,68,.1) 45%,transparent 72%),var(--bg)}
+.hero .in{display:grid;justify-items:center;gap:26px}
+.burdens{margin:4px 0 0;font:500 13px/1 Montserrat,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:#F4EEE3;padding-left:.38em}
+.burdens i{font-style:normal;margin:0 .55em;color:var(--gold)}
+.carry{margin:-8px 0 0;font:italic 500 clamp(24px,3vw,32px)/1.25 "Cormorant Garamond",Georgia,serif;color:#FFF3D6;max-width:24ch;text-wrap:balance}
+@media(max-width:420px){.burdens{font-size:11px;letter-spacing:.28em}}
+.eyebrow{display:flex;align-items:center;gap:14px;margin:0;font:500 12px/1 Montserrat,sans-serif;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);padding-left:.42em}
+.eyebrow span{display:block;width:44px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.eyebrow .w{font-weight:500;color:#F4EEE3}.eyebrow .g{font-style:normal;font-weight:600}
+.eyebrow span:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+.eyebrow b,.eyebrow i{white-space:nowrap}
+@media(max-width:420px){.eyebrow{letter-spacing:.24em;font-size:10.5px;gap:9px}.eyebrow span{width:18px}.how div{padding:22px 18px}.how p{font-size:20px}}
+.kick{color:var(--gold);font-weight:600;font-size:14px;margin:0}
+.stage{--w:min(58vw,290px);--h:calc(var(--w)*1.5);--t:calc(var(--w)*.11);perspective:1600px;width:var(--w);height:var(--h);margin:10px 0 0;position:relative}
+.book{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(4deg);transition:transform .3s ease-out;animation:land 1.6s cubic-bezier(.2,.9,.2,1) both}
+@keyframes land{from{opacity:0;transform:translateY(50px) rotateY(-55deg) rotateX(10deg)}}
+.book>div{position:absolute;backface-visibility:hidden}
+.face{inset:0;border-radius:2px 4px 4px 2px;background:url(cover.jpg) center/cover;transform:translateZ(calc(var(--t)/2))}
+.face::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(100deg,rgba(255,255,255,.14),transparent 30%,transparent 65%,rgba(0,0,0,.28)),linear-gradient(90deg,rgba(0,0,0,.5) 0,rgba(0,0,0,0) 4%)}
+.back{inset:0;background:#0f0c09;transform:rotateY(180deg) translateZ(calc(var(--t)/2))}
+.pages{top:3px;bottom:3px;width:var(--t);left:calc(50% - var(--t)/2);background:linear-gradient(90deg,#cbbd9f,#f3ead6 40%,#e6dac0),repeating-linear-gradient(0deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px);background-blend-mode:multiply;transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 3px))}
+.spine{top:0;bottom:0;width:var(--t);left:calc(50% - var(--t)/2);background:linear-gradient(90deg,#0b0907,#221b14 50%,#0b0907);transform:rotateY(-90deg) translateZ(calc(var(--w)/2))}
+.topedge{left:0;right:0;height:var(--t);top:calc(50% - var(--t)/2);background:#e9dfc8;transform:rotateX(90deg) translateZ(calc(var(--h)/2))}
+.horizon{position:absolute;left:-60%;right:-60%;bottom:-6px;height:2px;background:linear-gradient(90deg,transparent,#D4A144 25%,#FFE7B0 50%,#D4A144 75%,transparent)}
+.shadow{position:absolute;left:8%;right:-6%;bottom:-18px;height:26px;background:radial-gradient(ellipse at center,rgba(0,0,0,.75),transparent 70%);filter:blur(5px)}
+h1{font:400 clamp(38px,5.4vw,64px)/.95 "Bebas Neue",sans-serif;letter-spacing:.02em;margin:18px 0 0;max-width:20ch}
+.sub{margin-left:auto!important;margin-right:auto!important;font:italic 400 clamp(18px,2.2vw,22px)/1.4 "Playfair Display",serif;color:var(--soft);margin:0;text-wrap:balance}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border-radius:999px;font:600 12px Montserrat;letter-spacing:.24em;text-transform:uppercase;transition:transform .25s,box-shadow .25s,background .25s;text-decoration:none;border:1px solid var(--gold);background:none;color:var(--ink);cursor:pointer}
+.btn.p{background:linear-gradient(180deg,#F0C36A,#D4A144 55%,#B9862F);color:#1B1B1B;border-color:#E8B85A;box-shadow:0 8px 28px rgba(212,161,68,.28),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn:hover{transform:translateY(-2px)}.btn.p:hover{box-shadow:0 12px 34px rgba(212,161,68,.4),inset 0 1px 0 rgba(255,255,255,.35)}.btn:not(.p):hover{background:rgba(212,161,68,.1)}
+.btn:focus-visible,input:focus-visible{outline:3px solid #fff3d6;outline-offset:3px}
+.cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--soft)}
+.big{font:700 clamp(34px,6vw,68px)/1.08 "Playfair Display",serif;margin:0 auto;max-width:16ch;text-wrap:balance}
+.big em{font-style:italic;font-weight:400;color:var(--gold)}
+.s2{background:linear-gradient(#0E0B08,#2a1c0c)}
+.s3{background:linear-gradient(#2a1c0c,#6b4618 70%,#9a6a2e)}
+.tables{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:34px;max-width:760px}
+.tables span{font:400 clamp(26px,4vw,40px)/1 "Bebas Neue";letter-spacing:.04em;padding:10px 18px;border:1px solid rgba(250,244,232,.35);border-radius:999px}
+.divider .dot{display:block;width:6px;height:6px;border-radius:50%;background:#D4A144;box-shadow:0 0 10px rgba(212,161,68,.7)}
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;background:var(--bg);padding:8px 0 0}
+.divider span{display:block;width:min(30vw,260px);height:1px;background:linear-gradient(90deg,transparent,#D4A144)}
+.divider span:last-child{background:linear-gradient(90deg,#D4A144,transparent)}
+.screen:not(.hero)::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(70vw,560px);height:1px;background:linear-gradient(90deg,transparent,#D4A144 30%,#FFE3A8 50%,#D4A144 70%,transparent)}
+.screen:not(.hero)::after{content:"";position:absolute;top:-3px;left:50%;margin-left:-3.5px;width:7px;height:7px;border-radius:50%;background:#D4A144;box-shadow:0 0 12px rgba(212,161,68,.8)}
+.cite{font:600 12px/1 Montserrat;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin:22px 0 0;padding-left:.34em}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:34px;text-align:center}
+.how div{background:linear-gradient(180deg,rgba(14,11,8,.55),rgba(14,11,8,.35));border:1px solid rgba(255,231,176,.35);border-radius:18px;padding:30px 24px;box-shadow:0 20px 40px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,231,176,.15);backdrop-filter:blur(4px)}
+.how span{display:block;font:400 48px/1 "Bebas Neue";color:#FFD98C;padding-bottom:12px;margin:0 auto 4px;width:max-content;border-bottom:1px solid rgba(255,217,140,.55)}
+.how p{text-wrap:balance;margin:8px 0 0;font:700 22px/1.3 "Playfair Display",serif;color:#FFF8EA}
+.s3b{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(255,214,140,.22),transparent 70%),linear-gradient(#9a6a2e,#6b4618)}
+.s3b .kick{color:#FFF3D6;font-size:17px;letter-spacing:.02em}
+.wins{list-style:none;margin:0 auto;text-align:center;padding:0;display:grid;gap:14px}
+.wins li{text-wrap:balance;font:700 clamp(28px,4.4vw,50px)/1.12 "Playfair Display",serif;color:#FFF8EA;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.wins li:last-child{font-style:italic;font-weight:400;color:#FFE3A8}
+.s4{background:var(--cream);color:#1B1B1B}
+.s4::before{background:linear-gradient(90deg,transparent,#a87a26 30%,#D4A144 50%,#a87a26 70%,transparent)!important}
+.s4::after{background:#a87a26!important}
+.s4 .page{max-width:560px;text-align:left}
+.s4 .lbl{color:#8a6420;font-weight:600;font-size:14px;margin:0 0 14px;text-align:center}
+.s4 p{font:400 clamp(20px,2.6vw,26px)/1.55 "Playfair Display",serif;margin:0 0 18px}
+.s4 p.first::first-letter{font:700 64px/.8 "Playfair Display";float:left;margin:8px 12px 0 0;color:#a87a26}
+.more{display:none}
+.more.open{display:block}
+.more p{font:400 17px/1.7 Montserrat!important}
+.s4 .btn{border-color:#a87a26;color:#1B1B1B;margin-top:8px}
+.s5{background:radial-gradient(ellipse 70% 50% at 50% 100%,rgba(242,194,102,.3),transparent 70%),var(--bg)}
+.s5 .in{display:grid;gap:18px;justify-items:center;width:min(100%,560px)}
+form{display:flex;flex-wrap:wrap;gap:10px;width:100%}
+input{flex:1 1 220px;min-height:52px;padding:0 18px;border-radius:999px;border:1px solid rgba(212,161,68,.45);background:#17120d;color:var(--ink);font:16px Montserrat}
+.note{font-size:13px;color:var(--soft);margin:0}
+.ok{display:none;font-size:15px;color:var(--gold)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:28px max(5vw,18px);font:500 11px Montserrat;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);border-top:1px solid rgba(212,161,68,.15)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
+.reveal.in-view{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.book{animation:none;transition:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:560px){nav a.l:not(.on){display:none}}
+.title{margin:6px 0 0;font:400 clamp(64px,10vw,120px)/.9 "Bebas Neue",sans-serif;letter-spacing:.03em;background:linear-gradient(180deg,#FFF8EA 30%,#E9C98A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tsub{margin:0;font:500 12px/1 Montserrat;letter-spacing:.38em;text-transform:uppercase;color:#F4EEE3;padding-left:.38em}.tsub b{color:var(--gold);font-weight:600}
+.s4 p.eyebrow{font:500 12px/1 Montserrat,sans-serif;letter-spacing:.42em;margin:0 0 30px}
+.s4 .eyebrow .w{color:#1B1B1B}.s4 .eyebrow .g{color:#a87a26}.s4 .eyebrow span{background:linear-gradient(90deg,transparent,#a87a26)}.s4 .eyebrow span:last-child{background:linear-gradient(90deg,#a87a26,transparent)}
+.s3b .eyebrow .w{color:#FFF8EA}.s3b .eyebrow .g{color:#FFE3A8}.s3 .eyebrow .g,.s3b .eyebrow .g{color:#FFD98C}.s3 .eyebrow span,.s3b .eyebrow span{background:linear-gradient(90deg,transparent,#FFD98C)}.s3 .eyebrow span:last-child,.s3b .eyebrow span:last-child{background:linear-gradient(90deg,#FFD98C,transparent)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.06;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:#D4A144;color:#1B1B1B}
+</style>
+<!-- MailerLite Universal -->
+<script>
+(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+.push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+ml('account', '2795481');
+</script>
+<!-- End MailerLite Universal -->
+</head>
+<body>
+
+<nav><a class="logo" href="/">GO<b>:</b>OD AM</a><a class="l" href="/">First Ten</a><a class="l" href="/">Tanakh</a><a class="l on" href="#top">Man Alive</a></nav>
+
+<section class="screen hero" id="top"><div class="in">
+<p class="eyebrow"><span></span><b class="w">A new book from</b><i class="g">GO:OD AM</i><span></span></p>
+<div class="stage" id="stage"><div class="shadow"></div><div class="horizon"></div><div class="book" id="book"><div class="back"></div><div class="spine"></div><div class="topedge"></div><div class="pages"></div><div class="face" role="img" aria-label="Man Alive hardcover book"></div></div></div>
+<h1>You weren't built to carry it alone.</h1>
+<p class="burdens">Money<i>·</i>Marriage<i>·</i>Loss<i>·</i>Fear</p>
+<p class="carry">Bring it to the table, and let God carry the weight.</p>
+<div class="btns"><a class="btn p" href="#first">Read the first page</a><a class="btn" href="#updates">Get updates</a></div>
+</div></section>
+
+<section class="screen s2"><div class="reveal" style="max-width:820px">
+<p class="eyebrow" style="justify-content:center;margin-bottom:30px"><span></span><b class="w">The</b><i class="g">promise</i><span></span></p>
+<p class="big">&#8220;Come unto me, all ye that labour and are heavy laden, and <em>I will give you rest.</em>&#8221;</p>
+<p class="cite">Matthew 11:28 KJV</p>
+<p class="sub" style="margin-top:24px;color:#FFF3D6;font-size:clamp(20px,2.4vw,24px)">That promise is His. This book helps you live close enough to receive it.</p>
+</div></section>
+
+<section class="screen s3"><div class="reveal" style="max-width:900px">
+<p class="eyebrow" style="justify-content:center;margin-bottom:30px"><span></span><b class="w">How it</b><i class="g">works</i><span></span></p>
+<p class="big">One table at a time.</p>
+<div class="how">
+<div><span>1</span><p>Ten minutes with God, before the phone.</p></div>
+<div><span>2</span><p>Breakfast with your wife, phone away.</p></div>
+<div><span>3</span><p>A call your kids can count on.</p></div>
+</div>
+<p class="sub" style="color:#FFF8EA;margin-top:28px;font-size:clamp(20px,2.4vw,24px)">Small, set times with God and the people you love. That is where the weight starts to move.</p>
+</div></section>
+
+<section class="screen s3b"><div class="reveal">
+<p class="eyebrow" style="justify-content:center;margin-bottom:34px"><span></span><b class="w">Built for the man</b><i class="g">who wants to</i><span></span></p>
+<ul class="wins"><li>Walk into the day lighter.</li><li>Think clearly under pressure.</li><li>Lead his home with strength that is not his own.</li><li>Come closer to God.</li></ul>
+</div></section>
+
+<section class="screen s4" id="first"><div class="page reveal">
+<p class="eyebrow" style="justify-content:center;margin-bottom:30px"><span></span><b class="w">The first</b><i class="g">page</i><span></span></p>
+<p class="first">A kingdom is a place where a king rules. His word runs the house.</p>
+<p>In this book and in life, the King is God.</p>
+<div class="more" id="more"><p>He is the maker of all things. &#8220;In the beginning God created the heaven, and the earth.&#8221; That is Genesis 1:1. &#8220;The earth is the LORD&#8217;s, and the fulness thereof; the world, and they that dwell therein.&#8221; That is Psalm 24:1. God made all things, and all things belong to him. A kingdom man is a man who lets God&#8217;s rule run his life first, because God is the King who made him. That is the whole idea. Everything else in this book adds onto it, one piece at a time.</p>
+<p>When this book talks about God&#8217;s Word, it means the Bible. It is what God has said to us, written down so we can hear him clearly. Think of it like instructions from the maker of the house. It tells us who God is, who we are, and how life works best when it runs under his rule.</p>
+<p>This book will show you how to turn the Bible into a life you can live, so God&#8217;s teaching becomes a rule book you follow, not just words you agree with.</p>
+<p>So what does a kingdom man really mean? It does not mean a perfect man, a rich man, a loud man, or a man with all the answers. It means a man under God&#8217;s rule. He submits to God first, and because of that he can lead his wife, his children, and his community with strength that is not his own. Tony Evans first put this vision in front of me. I have also watched brotherhood take shape in VOUS Man Alive, men choosing commitment over isolation, and that spirit runs through this book too.</p>
+<p><em>The rest is in the book.</em></p></div>
+<div style="text-align:center"><button class="btn" id="mb" type="button" aria-expanded="false" aria-controls="more">Keep reading</button></div>
+</div></section>
+
+<section class="screen s5" id="updates"><div class="in reveal">
+<p class="eyebrow"><span></span><b class="w">The</b><i class="g">book</i><span></span></p>
+<h2 class="title">Man Alive</h2>
+<p class="tsub">Living as a <b>Kingdom Man</b></p>
+<p class="sub">Eight chapters. Eight rules. Every chapter gives you one verse, one story, and one table you can set this week.</p>
+<p class="big" style="font-size:clamp(26px,3.6vw,36px);margin-top:14px">Be first to <em>hold it.</em></p>
+<div class="ml-embedded" data-form="HFOu9E" style="width:100%"></div>
+<p class="note">One note when there is real news. Nothing else.</p>
+</div></section>
+
+<footer><span><b style="color:#F4EEE3;font-weight:600">GO:OD AM</b> · Hollywood, Florida</span><span style="color:var(--gold)">goodamdaily.com</span></footer>
+
+<script>
+{
+const book=document.getElementById('book'),stage=document.getElementById('stage');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tilt(x,y){const r=stage.getBoundingClientRect();const dx=(x-(r.left+r.width/2))/r.width,dy=(y-(r.top+r.height/2))/r.height;book.style.transform=`rotateY(${-28+dx*30}deg) rotateX(${4-dy*12}deg)`;}
+if(!still){addEventListener('pointermove',e=>tilt(e.clientX,e.clientY));stage.addEventListener('pointerleave',()=>book.style.transform='');}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in-view')}),{threshold:.25});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const mb=document.getElementById('mb'),more=document.getElementById('more');
+mb.addEventListener('click',()=>{const o=more.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Show less':'Keep reading';});
+const f=document.getElementById('f');if(f){f.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;document.getElementById('ok').style.display='block';});}
+}
+</script>
+</body>
+</html>
