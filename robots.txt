@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/j/
+Disallow: /thank-you
+Sitemap: https://goodamdaily.com/sitemap.xml

@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>GO:OD AM | The First Ten Morning Journals</title>
+<meta name="description" content="An undated 30-day morning journal. Ten minutes, one verse, one prayer, one step. Miss a day and pick up where you left off." />
+<meta name="theme-color" content="#0E0B08" />
+<link rel="canonical" href="https://goodamdaily.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="GO:OD AM" />
+<meta property="og:title" content="The world can wait ten minutes." />
+<meta property="og:description" content="Missed a day? You are not behind. An undated 30-day morning journal, ten minutes a morning." />
+<meta property="og:url" content="https://goodamdaily.com/" />
+<meta property="og:image" content="https://goodamdaily.com/assets/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<style>
+@font-face{font-family:"Playfair Display";font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:500;font-display:swap;src:url(assets/fonts/playfair-display-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url(assets/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:400;font-display:swap;src:url(assets/fonts/montserrat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:500;font-display:swap;src:url(assets/fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url(assets/fonts/montserrat-latin-600-normal.woff2) format("woff2")}
+:root{--night:#0E0B08;--cream:#FAF4E8;--sand:#EADCC4;--gold:#D4A144;--gold-deep:#9A6E1F;--ink:#1B1B1B;--ink-soft:#4A4336;--navy:#1F3A6E;--plat:#D9DCE1;--gutter:20px;
+  --serif:"Playfair Display",Georgia,serif;--sans:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font:600 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(100deg,#A66B2E 0%,#D1A450 35%,#F2D7A4 70%,#D1A450 100%);color:#2E1A05;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 12px 32px -10px rgba(209,164,80,.75)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+/* Holiday banner */
+.bf{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;min-height:44px;padding:calc(6px + env(safe-area-inset-top)) var(--gutter) 6px;background:linear-gradient(90deg,#16130f,#2a2119 50%,#16130f);color:#F3E7CF;font:400 13.5px/1.35 Montserrat,sans-serif;letter-spacing:.02em;text-align:center;overflow:hidden;isolation:isolate;border-bottom:1px solid rgba(212,161,68,.35)}
+.bf::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(212,161,68,.28) 50%,transparent 70%);background-size:250% 100%;animation:bfsweep 7s ease-in-out infinite}
+.bf b{font:400 16px/1 "Playfair Display",serif;color:#F7D892;letter-spacing:.01em;margin-right:4px}
+.bf .bf-star{display:inline-block;color:#D4A144;margin:0 6px;animation:bftw 3.2s ease-in-out infinite}
+.bf a{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:999px;border:1px solid rgba(212,161,68,.7);color:#F7D892;font:500 12px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;transition:background-color .25s,color .25s}
+.bf a:hover,.bf a:focus-visible{background:#D4A144;color:#16130f}
+@keyframes bfsweep{0%{background-position:120% 0}100%{background-position:-20% 0}}
+@keyframes bftw{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.bf::before,.bf .bf-star{animation:none}}
+body.has-bf .nav{top:var(--bf-h,44px)}
+@media (max-width:560px){.bf{font-size:12px;gap:10px;flex-wrap:nowrap;min-height:40px}.bf .bf-long{display:none}.bf b{font-size:14.5px}.bf a{min-height:26px;padding:0 10px;font-size:10.5px}}
+.nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) var(--gutter) 10px;color:var(--cream);transition:background-color .35s ease,color .35s ease}
+body.has-bf .nav{top:var(--bf-h,44px)}
+.nav.solid{background:rgba(250,244,232,.94);color:var(--ink);box-shadow:0 1px 0 rgba(27,27,27,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 var(--serif)}
+.brand b{color:var(--gold);font-weight:700}
+.nav-r{display:flex;align-items:center;gap:20px;font:500 14px/1 var(--sans)}
+.nav-r a:not(.btn){text-decoration:none;opacity:.85}
+.nav .btn{min-height:42px;padding:0 18px;font-size:13.5px}
+/* hero: scroll-driven sunrise */
+.dawnwrap{position:relative;height:210vh;--p:0}
+.hero{position:sticky;top:0;height:100svh;min-height:560px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:linear-gradient(180deg,#241f40 0%,#3f325a 40%,#6e4652 70%,#9a5e48 100%)}
+.warm{position:absolute;inset:0;background:linear-gradient(180deg,#1b2140 0%,#4b3a5a 34%,#c27a4f 66%,#f0b46a 84%,#f7d28d 100%);opacity:clamp(0,calc(.8 + var(--p) * 1.8),1)}
+.day{position:absolute;inset:0;background:linear-gradient(180deg,#F7E9CC 0%,#FBF1DC 45%,#FAF4E8 100%);opacity:clamp(0,calc((var(--p) - .5) * 5),1)}
+.sun{position:absolute;left:50%;bottom:16%;width:min(42vw,300px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff8e2 0%,#f9d895 34%,#eeb062 62%,rgba(238,176,98,0) 72%);transform:translate(-50%,calc(40% - var(--p) * 75%));opacity:calc(1 - clamp(0,(var(--p) - .7) * 2.5,.55))}
+.halo{position:absolute;left:50%;bottom:0;width:130vw;height:80vh;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 75%,rgba(247,210,141,.55),rgba(247,210,141,0) 60%);opacity:clamp(0,calc(.85 + var(--p) * 1.4),1)}
+.ridges{position:absolute;left:0;right:0;bottom:0;height:56%;transform:translateY(calc(var(--p) * 10%))}
+.ridges svg{width:100%;height:100%}
+.r0{fill:color-mix(in oklab,#7a4f3e,#EADCC4 calc(clamp(0,(var(--p) - .45) * 2,1) * 100%))}
+.r1{fill:color-mix(in oklab,#4f3128,#DCC7A4 calc(clamp(0,(var(--p) - .45) * 2,1) * 100%))}
+.r2{fill:color-mix(in oklab,#2d1c18,#C9AE84 calc(clamp(0,(var(--p) - .45) * 2,1) * 100%))}
+.r3{fill:color-mix(in oklab,#140d0b,#FAF4E8 calc(clamp(0,(var(--p) - .5) * 2.2,1) * 100%))}
+.hero-copy{position:relative;z-index:2;padding:130px var(--gutter) 30vh;max-width:900px;color:color-mix(in oklab,#FAF4E8,#1B1B1B calc(clamp(0,(var(--p) - .58) * 10,1) * 100%))}
+.hero h1{font:500 clamp(44px,9vw,96px)/1.02 var(--serif);letter-spacing:-.015em;margin:0;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,calc(.45 - clamp(0,(var(--p) - .58) * 10,1) * .45))}
+.hero .sub{font:500 clamp(21px,3.6vw,32px)/1.3 var(--serif);color:color-mix(in oklab,#F7D28D,#9A6E1F calc(clamp(0,(var(--p) - .58) * 10,1) * 100%));margin:18px 0 34px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.hero-cta .btn-ghost{color:inherit}
+.scroll-hint{position:absolute;left:0;right:0;bottom:4vh;z-index:2;font:500 13px/1 var(--sans);letter-spacing:.08em;color:rgba(250,244,232,.75);opacity:clamp(0,calc(1 - var(--p) * 5),1)}
+@media (prefers-reduced-motion:reduce){.dawnwrap{height:auto}.hero{position:relative}}
+/* practice */
+section{padding:104px 0}
+.kicker{font:600 12.5px/1 var(--sans);letter-spacing:.24em;color:var(--gold-deep);margin:0 0 14px}
+h2{font:500 clamp(34px,5.6vw,56px)/1.08 var(--serif);margin:0 0 16px;text-wrap:balance}
+.lead{font-size:18px;color:var(--ink-soft);max-width:34em;margin:0 0 48px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink)}
+#why{padding-bottom:40px}
+.carry{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--ink);margin-top:8px}
+.carry>div{padding:26px 22px 8px 0}
+.carry>div+div{padding-left:22px;border-left:1px solid var(--sand)}
+.carry h3{font:700 26px/1.1 var(--serif);margin:0 0 8px}
+.carry p{margin:0;color:var(--ink-soft)}
+.carry-turn{margin:34px 0 0;max-width:40em;font:500 22px/1.45 var(--serif);color:var(--gold-deep)}
+@media(max-width:760px){.carry{grid-template-columns:1fr 1fr}.carry>div+div{padding-left:0;border-left:0}.carry>div:nth-child(even){padding-left:16px;border-left:1px solid var(--sand)}}
+.step{padding:30px 26px 6px 0}
+.step + .step{padding-left:26px;border-left:1px solid var(--sand)}
+.step .n{font:700 64px/1 var(--serif);background:linear-gradient(180deg,#F7D58C,#D4A144 55%,#8C6219);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{font:500 28px/1.15 var(--serif);margin:12px 0 8px}
+.step p{margin:0;color:var(--ink-soft);font-size:16px}
+.grace{margin:40px 0 0;font:500 22px/1.4 var(--serif);color:var(--gold-deep)}
+/* editions split */
+.editions{padding:40px 0 0;background:var(--cream)}
+#practice{padding-bottom:40px}
+.spacer{display:flex;align-items:center;gap:22px;max-width:1120px;margin:0 auto;padding:0 24px;background:var(--cream)}
+.spacer:before,.spacer:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold-deep) 70%)}
+.spacer:after{background:linear-gradient(270deg,transparent,var(--gold-deep) 70%)}
+.spacer img{width:44px;height:auto;opacity:.9}
+.ed-head{margin-bottom:44px}
+.split{display:flex;min-height:900px}
+.half{position:relative;flex:1;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:80px 6vw 90px;transition:flex-grow .6s cubic-bezier(.2,.7,.2,1)}
+.split:hover .half{flex-grow:.9}.split .half:hover{flex-grow:1.2}
+.half-in{position:relative;z-index:2;max-width:480px;width:100%}
+.half.ft{background:linear-gradient(180deg,#0E0B14 0%,#241a2e 38%,#6e4436 72%,#c98a52 100%);color:var(--cream)}
+.ft-glow{position:absolute;left:50%;bottom:6%;width:520px;height:520px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(247,210,141,.55) 0%,rgba(247,210,141,0) 62%);animation:breathe 7s ease-in-out infinite}
+.ft-ridges{position:absolute;left:0;right:0;bottom:0;width:100%;height:30%}
+.ft-ridges .r1{fill:#3a241d}.ft-ridges .r2{fill:#231512}.ft-ridges .r3{fill:#120b09}
+.half.sh{background:linear-gradient(180deg,#FFFFFF 0%,#F2F4F8 45%,#DCE3EE 100%);color:var(--navy)}
+.half.sh::before{content:"";position:absolute;inset:0;background-image:linear-gradient(45deg,rgba(31,58,110,.06) 1px,transparent 1px),linear-gradient(-45deg,rgba(31,58,110,.06) 1px,transparent 1px);background-size:34px 34px}
+.sh-star{position:absolute;right:-90px;top:-70px;width:420px;height:420px;opacity:.07;animation:turn 90s linear infinite}
+.half.sh::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,rgba(31,58,110,0),rgba(31,58,110,.9))}
+.pair{display:flex;justify-content:center;margin-bottom:32px;min-height:250px}
+.pair img{width:160px;border-radius:4px;box-shadow:0 26px 46px -18px rgba(0,0,0,.6);transition:transform .5s ease}
+.pair img:first-child{transform:rotate(-5deg) translateX(12px)}
+.pair img:last-child{transform:rotate(5deg) translateX(-12px) translateY(-8px)}
+.half:hover .pair img:first-child{transform:rotate(-8deg) translateX(-4px)}
+.half:hover .pair img:last-child{transform:rotate(8deg) translateX(4px) translateY(-14px)}
+.half .k{font:600 12.5px/1 var(--sans);letter-spacing:.26em}
+.ft .k{color:#F2C77A}.sh .k{color:var(--navy)}
+.half h3{font:500 clamp(32px,3.4vw,42px)/1.1 var(--serif);margin:12px 0 14px}
+.half ul{list-style:none;margin:0 0 22px;padding:0}
+.half li{padding:10px 0;font-size:16px;border-bottom:1px solid rgba(250,244,232,.16)}
+.sh li{border-bottom-color:rgba(31,58,110,.14);color:#2b3a55}
+.ft li{color:#EADCC4}
+.half li:last-child{border-bottom:none}
+.half .price{font:600 15px/1.4 var(--sans);margin:0 0 20px}
+.half .price span{font-weight:400;opacity:.8}
+.half .row{display:flex;flex-wrap:wrap;gap:12px}
+.ft .btn-ghost{color:var(--cream)}
+@keyframes breathe{50%{transform:translateX(-50%) scale(1.08);opacity:.85}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media (max-width:860px){.split{flex-direction:column;min-height:0}.half{padding:64px 22px 80px}.split:hover .half,.split .half:hover{flex-grow:1}.pair img{width:128px}.pair{min-height:200px}}
+@media (prefers-reduced-motion:reduce){.ft-glow,.sh-star{animation:none}.half{transition:none}}
+/* dusk: scroll-driven sunset */
+.dusk{position:relative;min-height:150vh;overflow:hidden;--q:0;color:color-mix(in oklab,#1B1B1B,#FAF4E8 calc(clamp(0,(var(--q) - .6) * 12,1) * 100%));display:flex;flex-direction:column}
+.dk-l{position:absolute;inset:0}
+.dk-day{background:linear-gradient(180deg,#FAF4E8 0%,#F7E3B5 60%,#F0C27A 100%)}
+.dk-gold{background:linear-gradient(180deg,#F6D38E 0%,#EFB06A 45%,#D98A5A 80%,#9C5A4E 100%);opacity:clamp(0,calc(var(--q) * 2.2 - .25),1)}
+.dk-night{background:linear-gradient(180deg,#07060c 0%,#141026 45%,#2a1b2c 80%,#3b2429 100%);opacity:clamp(0,calc((var(--q) - .58) * 3.2),1)}
+.dk-stars{opacity:clamp(0,calc((var(--q) - .68) * 3.2),1)}
+.dk-stars i{position:absolute;border-radius:50%;background:#FFF6DE;animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.35}}
+.dk-sun{position:absolute;left:50%;bottom:20%;width:min(44vw,320px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6d8 0%,#f7d28d 34%,#e9a95a 62%,rgba(233,169,90,0) 72%);transform:translate(-50%,calc(-60% + var(--q) * 120%));opacity:calc(1 - clamp(0,(var(--q) - .7) * 3,1))}
+.dk-glow{position:absolute;left:50%;bottom:0;width:140vw;height:70vh;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 85%,rgba(247,170,100,.55),rgba(247,170,100,0) 60%);opacity:calc(1 - clamp(0,(var(--q) - .55) * 2.2,1))}
+.dk-ridges{position:absolute;left:0;right:0;bottom:0;height:46%}
+.dk-ridges svg{width:100%;height:100%}
+.dk-ridges .r0{fill:color-mix(in oklab,#C9A27A,#3a2a3d calc(var(--q) * 100%))}
+.dk-ridges .r1{fill:color-mix(in oklab,#A77A58,#241a2a calc(var(--q) * 100%))}
+.dk-ridges .r2{fill:color-mix(in oklab,#6e4436,#140f18 calc(var(--q) * 100%))}
+.dk-ridges .r3{fill:#07060c}
+.dk-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.dk-copy{position:relative;z-index:2;text-align:center;padding:150px var(--gutter) 0;max-width:980px;margin:0 auto}
+.dk-copy .kicker{color:inherit;opacity:.75}
+.dk-copy h2{font:500 clamp(48px,9vw,104px)/1 var(--serif);letter-spacing:-.015em;margin:0 0 22px}
+.dk-copy .lead{margin:0 auto 34px;color:inherit;opacity:.85;max-width:30em}
+.dk-end{position:relative;z-index:2;margin-top:auto;text-align:center;padding:0 var(--gutter) 64px}
+.dk-end p{font:500 clamp(24px,4vw,40px)/1.25 var(--serif);color:#F7D28D;margin:0 0 10px}
+.dk-end .brandline{font:700 clamp(20px,2.4vw,26px)/1 var(--serif);letter-spacing:.02em;color:#FAF4E8}
+.dk-end .brandline b{color:var(--gold)}
+.amz{position:relative;z-index:2;overflow:hidden;background:radial-gradient(ellipse 70% 60% at 50% 105%,rgba(236,148,72,.55),rgba(212,161,68,.18) 45%,transparent 72%),linear-gradient(180deg,#07060c 0%,#120d14 55%,#1d1310 100%);color:#FAF4E8;text-align:center;padding:84px 22px 76px;border-top:1px solid rgba(212,161,68,.25)}
+.amz:before{content:"";position:absolute;left:50%;bottom:-160px;width:520px;height:520px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.35),transparent 65%);pointer-events:none}
+.amz h2{position:relative;margin:0 0 10px;font:500 clamp(38px,6vw,64px)/1.05 "Playfair Display",Georgia,serif;color:#F7D59A;text-shadow:0 0 40px rgba(236,148,72,.35)}
+.amz .lede{position:relative;margin:0 auto 46px;max-width:520px;color:rgba(250,244,232,.82);font-size:17px}
+.amz .books{position:relative;display:flex;justify-content:center;gap:clamp(18px,4vw,48px);flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.amz .book{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#FAF4E8;width:210px}
+.amz .book img{width:170px;height:auto;border-radius:4px;box-shadow:0 30px 50px -18px rgba(0,0,0,.85),0 0 60px rgba(236,148,72,.28);transition:transform .35s ease,box-shadow .35s ease}
+.amz .book img{transform:rotate(var(--r,0deg))}
+.amz .book:hover img{transform:rotate(0) translateY(-8px) scale(1.04);box-shadow:0 40px 60px -18px rgba(0,0,0,.9),0 0 90px rgba(236,148,72,.45)}
+.amz .book span{margin:22px 0 14px;font:500 20px/1.2 "Playfair Display",Georgia,serif}
+.amz .book b{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:#D4A144;color:#1B1B1B;font:600 15px/1 Montserrat,sans-serif;box-shadow:0 12px 26px -10px rgba(212,161,68,.8)}
+.amz .book:hover b{background:#E6B65A}
+@media (max-width:520px){.amz{padding:64px 16px 60px}.amz .book{width:150px}.amz .book img{width:130px}.amz .book span{font-size:17px}.amz .book b{padding:0 14px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.amz .book img{transition:none}}
+footer.night{position:relative;z-index:2;border-top:1px solid rgba(250,244,232,.12);background:#07060c;color:rgba(250,244,232,.7);padding:30px 0 40px;font-size:14px}
+footer.night a{color:rgba(250,244,232,.85)}
+@media (prefers-reduced-motion:reduce){.dk-stars i{animation:none}}
+footer{border-top:1px solid var(--sand);padding:34px 0 46px;font-size:14px;color:var(--ink-soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+footer a{text-decoration:none}
+@media (max-width:860px){
+  .steps,.ed-grid{grid-template-columns:1fr}
+  .step + .step{padding-left:0;border-left:0;border-top:1px solid var(--sand)}
+  .nav-r .hide-sm{display:none}
+  .pair img{width:124px}
+  .ed{padding:32px 22px 28px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+@font-face{font-family:"Montserrat";font-weight:800;font-display:swap;src:url(assets/fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:900;font-display:swap;src:url(assets/fonts/montserrat-latin-900-normal.woff2) format("woff2")}
+.hero-copy{padding-top:150px;max-width:1100px}
+.hero-books{position:relative;display:flex;justify-content:center;align-items:flex-end;height:clamp(190px,26vw,300px);margin:0 auto 34px}
+.hero-books::before{content:"";position:absolute;left:50%;top:55%;width:clamp(260px,38vw,520px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,214,140,.55),rgba(212,161,68,.18) 45%,transparent 70%);filter:blur(6px);z-index:0}
+.hb{position:relative;z-index:1;height:100%;width:auto;border-radius:3px 7px 7px 3px;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,220,150,.18)}
+.hb-l{transform:rotate(-7deg) translateX(14%);z-index:2}
+.hb-r{transform:rotate(7deg) translateX(-14%) translateY(-4%)}
+@media (prefers-reduced-motion:no-preference){.hb{animation:hbIn .9s cubic-bezier(.2,.8,.2,1) both}.hb-r{animation-delay:.12s}}
+@keyframes hbIn{from{opacity:0;translate:0 40px}to{opacity:1;translate:0 0}}
+.hero h1.hx{font:900 clamp(40px,7.4vw,104px)/.95 var(--sans);letter-spacing:-.035em;text-transform:uppercase;text-wrap:balance;margin:0}
+.hx span{display:block;white-space:nowrap}.hx .hx-g2{margin-top:0}
+.hx .hx-g{background:linear-gradient(180deg,#FFE7AE 10%,#E7B85A 55%,#C9932F);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;margin-top:.08em}
+.hero .sub{font:500 clamp(17px,2vw,22px)/1.45 var(--sans);max-width:36em;margin:22px auto 30px}
+.btn-xl{min-height:60px;padding:0 38px;font-size:15px;letter-spacing:.06em}
+.hero-alt{margin:14px 0 0;font:500 14px/1.4 var(--sans)}.hero-alt a{color:inherit;text-underline-offset:4px}
+@media(max-width:640px){.hero-copy{padding-top:118px;padding-bottom:12vh}.hero-books{height:170px;margin-bottom:24px}.hero h1.hx{font-size:clamp(34px,10.5vw,46px)}.hero .sub{font-size:16px;margin:16px auto 22px}.btn-xl{min-height:54px;padding:0 26px;font-size:14px}}
+.scroll-hint{display:none}
+@media(min-width:900px){
+.hero-copy{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(28px,4vw,64px);align-items:center;text-align:left;padding-top:120px;padding-bottom:12vh;max-width:1240px}
+.hero-books{grid-column:1;grid-row:1/span 4;height:clamp(300px,34vw,440px);margin:0}
+.hero h1.hx,.hero .sub,.hero-cta,.hero-alt{grid-column:2}
+.hero h1.hx{font-size:clamp(36px,3.9vw,62px)}
+.hero .sub{margin:20px 0 28px}
+.hero-cta{justify-content:flex-start}
+}
+@media(max-width:640px){.hero-copy{padding-top:122px;padding-bottom:6vh}.hero-books{height:128px;margin-bottom:16px}.hero h1.hx{font-size:clamp(24px,7.3vw,32px)}.hero .sub{font-size:15.5px;margin:14px auto 20px}}
+</style>
+<script src="/assets/track.js" defer></script>
+<link rel="stylesheet" href="/assets/gd-conv.css" />
+<style>.split .half.ft{flex:1.35}.split .half.sh{flex:.85}.split .half.sh .half-in{max-width:400px}.split .half.sh .pair img{max-width:120px}@media (min-width:861px){.split:hover .half.ft,.split .half.ft:hover{flex-grow:1.35}.split:hover .half.sh,.split .half.sh:hover{flex-grow:.85}}</style>
+</head>
+<body class="has-bf">
+<div class="bf" id="bf" role="region" aria-label="New year">
+  <span><b>New Year</b><span class="bf-star" aria-hidden="true">✦</span><span class="bf-long">Start the year with the first ten minutes.</span></span>
+  <a href="#editions" data-track="newyear-buy">Get the journal</a>
+</div>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="GO:OD AM home"><img src="assets/mark.webp" alt="" width="40" height="18" /><span>GO<b>:</b>OD AM</span></a>
+  <nav class="nav-r" aria-label="Main">
+    <a class="hide-sm" href="original.html">First Ten Edition</a>
+    <a class="hide-sm" href="tanakh">Tanakh Edition</a>
+    <a class="hide-sm" href="/man-alive/">Man Alive</a>
+    <a class="btn btn-gold" href="#editions" data-track="nav-editions">Choose your edition</a>
+  </nav>
+</header>
+
+<main>
+<div class="dawnwrap" id="dawn">
+<section class="hero" aria-label="Before the phone. Before the noise. Ten minutes with God.">
+  <div class="warm" aria-hidden="true"></div>
+  <div class="day" aria-hidden="true"></div>
+  <div class="halo" aria-hidden="true"></div>
+  <div class="sun" aria-hidden="true"></div>
+  <div class="ridges" aria-hidden="true"><svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice">
+    <path class="r0" d="M-80,600 L-80,151 L-60,171 L-40,189 L-20,199 L0,221 L20,234 L40,234 L60,243 L80,238 L100,236 L120,228 L140,226 L160,217 L180,212 L200,217 L220,218 L240,224 L260,235 L280,231 L300,233 L320,233 L340,228 L360,208 L380,199 L400,183 L420,170 L440,164 L460,158 L480,166 L500,168 L520,182 L540,189 L560,201 L580,218 L600,223 L620,224 L640,214 L660,213 L680,203 L700,198 L720,190 L740,188 L760,189 L780,190 L800,197 L820,202 L840,212 L860,215 L880,218 L900,215 L920,213 L940,209 L960,192 L980,182 L1000,176 L1020,177 L1040,177 L1060,189 L1080,193 L1100,209 L1120,225 L1140,238 L1160,238 L1180,240 L1200,248 L1220,235 L1240,230 L1260,222 L1280,211 L1300,198 L1320,192 L1340,199 L1360,195 L1380,204 L1400,201 L1420,207 L1440,202 L1460,197 L1480,194 L1500,179 L1520,174 L1520,600 Z"/><path class="r1" d="M-80,600 L-80,322 L-60,326 L-40,332 L-20,329 L0,330 L20,332 L40,344 L60,343 L80,340 L100,317 L120,296 L140,276 L160,237 L180,214 L200,204 L220,201 L240,212 L260,226 L280,235 L300,253 L320,261 L340,268 L360,277 L380,281 L400,295 L420,308 L440,332 L460,349 L480,362 L500,362 L520,355 L540,338 L560,305 L580,280 L600,262 L620,249 L640,247 L660,246 L680,244 L700,245 L720,232 L740,230 L760,220 L780,226 L800,227 L820,244 L840,277 L860,301 L880,315 L900,337 L920,338 L940,342 L960,337 L980,318 L1000,305 L1020,304 L1040,302 L1060,298 L1080,288 L1100,284 L1120,280 L1140,262 L1160,247 L1180,234 L1200,218 L1220,228 L1240,236 L1260,255 L1280,277 L1300,286 L1320,303 L1340,299 L1360,303 L1380,295 L1400,295 L1420,296 L1440,293 L1460,303 L1480,316 L1500,310 L1520,313 L1520,600 Z"/><path class="r2" d="M-80,600 L-80,384 L-60,381 L-40,372 L-20,358 L0,341 L20,334 L40,337 L60,342 L80,348 L100,357 L120,348 L140,352 L160,355 L180,369 L200,378 L220,397 L240,403 L260,400 L280,389 L300,367 L320,351 L340,348 L360,338 L380,342 L400,337 L420,320 L440,320 L460,314 L480,334 L500,357 L520,385 L540,402 L560,411 L580,408 L600,392 L620,391 L640,382 L660,384 L680,367 L700,350 L720,328 L740,306 L760,296 L780,299 L800,321 L820,340 L840,357 L860,376 L880,375 L900,382 L920,396 L940,408 L960,416 L980,415 L1000,395 L1020,375 L1040,349 L1060,326 L1080,310 L1100,308 L1120,320 L1140,326 L1160,329 L1180,330 L1200,344 L1220,357 L1240,381 L1260,403 L1280,422 L1300,422 L1320,406 L1340,380 L1360,368 L1380,354 L1400,352 L1420,350 L1440,342 L1460,323 L1480,313 L1500,313 L1520,320 L1520,600 Z"/><path class="r3" d="M-80,600 L-80,465 L-60,456 L-40,440 L-20,432 L0,422 L20,417 L40,407 L60,388 L80,384 L100,395 L120,416 L140,443 L160,459 L180,459 L200,455 L220,459 L240,454 L260,441 L280,419 L300,389 L320,375 L340,384 L360,400 L380,420 L400,430 L420,431 L440,451 L460,469 L480,472 L500,462 L520,442 L540,414 L560,402 L580,400 L600,404 L620,397 L640,398 L660,408 L680,433 L700,459 L720,472 L740,459 L760,445 L780,435 L800,433 L820,429 L840,417 L860,400 L880,393 L900,399 L920,420 L940,439 L960,442 L980,441 L1000,438 L1020,442 L1040,446 L1060,441 L1080,429 L1100,414 L1120,404 L1140,413 L1160,422 L1180,433 L1200,423 L1220,424 L1240,423 L1260,435 L1280,443 L1300,433 L1320,421 L1340,417 L1360,419 L1380,431 L1400,444 L1420,440 L1440,426 L1460,420 L1480,427 L1500,433 L1520,429 L1520,600 Z"/>
+  </svg></div>
+  <div class="hero-copy">
+    <div class="hero-books" aria-hidden="false">
+      <img class="hb hb-l" src="assets/cover-black-hd.webp" alt="GO:OD AM The First Ten journal, Black cover" width="1200" height="1800" fetchpriority="high" />
+      <img class="hb hb-r" src="assets/cover-cream.webp" alt="GO:OD AM The First Ten journal, White cover" width="600" height="900" fetchpriority="high" />
+    </div>
+    <h1 class="hx"><span>Before the phone.</span><span>Before the noise.</span><span class="hx-g">Ten minutes</span><span class="hx-g hx-g2">with God.</span></h1>
+    <p class="sub">The 30-day morning journal with no dates. One verse, one prayer, one step. Miss a day? Just come back.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold btn-xl" href="original.html#own" data-track="hero-buy">Get the journal · $29.99</a>
+    </div>
+    <p class="hero-alt">Free US shipping · <a href="#free" data-track="hero-start-free">or try three mornings free</a></p>
+  </div>
+  <p class="scroll-hint" aria-hidden="true">Scroll slowly. The sun is coming up.</p>
+</section>
+</div>
+
+<section class="gdfree" id="free" aria-label="Try three mornings free" data-hidebar>
+  <div class="gd-in">
+    <div>
+      <h2 data-ft="Try three mornings free." data-tk="Try three mornings free." data-ma="Read Man Alive, Chapter 1 free.">Try three mornings free.</h2>
+      <p class="gd-lede" data-ft="Start with the first three mornings, free. Read one verse, pray one prayer, take one step, and see how your mornings feel before you buy anything." data-tk="Start with the first three mornings, free. Read one verse, pray one prayer, take one step, and see how your mornings feel before you buy anything." data-ma="Read the first chapter of Man Alive free, The First Table: God. See how it speaks to your mornings, your marriage and your work before you buy anything.">Start with the first three mornings, free. Read one verse, pray one prayer, take one step, and see how your mornings feel before you buy anything.</p>
+      <ul class="gd-days" data-ed-show="ft">
+        <li><span class="dn">DAY 1</span><div><b>Your first attention</b><span class="v">Matthew 6:33</span></div></li>
+        <li><span class="dn">DAY 2</span><div><b>First fruits</b><span class="v">Proverbs 3:9</span></div></li>
+        <li><span class="dn">DAY 3</span><div><b>Be still</b><span class="v">Psalm 46:10</span></div></li>
+      </ul>
+      <ul class="gd-days" data-ed-show="tk" hidden>
+        <li><span class="dn">FIRST</span><div><b>Modeh Ani</b><span class="v">your first words to Hashem</span></div></li>
+        <li><span class="dn">DAYS</span><div><b>1 to 3</b><span class="v">the Ten Commandments</span></div></li>
+      </ul>
+      <ul class="gd-days" data-ed-show="ma" hidden>
+        <li><span class="dn">CH. 1</span><div><b>The First Table</b><span class="v">God, before everything else</span></div></li>
+        <li><span class="dn">BOOK</span><div><b>Man Alive</b><span class="v">Living as a Kingdom Man</span></div></li>
+      </ul>
+    </div>
+    <div class="gd-card">
+      <form data-gdfree="choose" novalidate>
+        <h3 data-ft="Get three free mornings" data-tk="Get three free mornings" data-ma="Read Chapter 1 free">Get three free mornings</h3>
+        <p class="gd-sub">No password. No card. No perfect words needed.</p>
+        <fieldset class="gd-eds"><legend>Choose your book</legend>
+          <label><input type="radio" name="gd-ed" value="ft" checked /> The First Ten</label>
+          <label><input type="radio" name="gd-ed" value="tk" /> Tanakh Edition</label>
+          <label><input type="radio" name="gd-ed" value="ma" /> Man Alive</label>
+        </fieldset>
+        <label for="hfName">First name <small>(optional)</small></label>
+        <input id="hfName" name="name" type="text" autocomplete="given-name" placeholder="Your first name" />
+        <label for="hfEmail">Email</label>
+        <input id="hfEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required />
+        <p class="gd-err" role="alert"></p>
+        <button class="gd-btn" type="submit" data-ft="Send me the free mornings" data-tk="Send me the free mornings" data-ma="Send me Chapter 1">Send me the free mornings</button>
+        <p class="gd-fine">Yours right away. Unsubscribe anytime.</p>
+      </form>
+      <div class="gd-done" aria-live="polite">
+        <h3 class="gd-done-title">Your mornings are ready.</h3>
+        <p>Open it tomorrow, before you open anything else.</p>
+        <a class="gd-btn gd-pdf" href="/assets/free-first-three-mornings.pdf?v=4" download data-ft="Download the free mornings (PDF)" data-tk="Download the free mornings (PDF)" data-ma="Read Chapter 1 (PDF)">Download the free mornings (PDF)</a>
+        <p class="gd-next">When you are ready for more, <a class="gd-more" href="/original#own" data-ft="/original#own" data-tk="/tanakh#own" data-ma="/man-alive/">it is right here</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" aria-label="What you are carrying">
+  <div class="wrap">
+    <h2>Most mornings start under the weight.</h2>
+    <p class="lead">The bills. The conversation you keep replaying. The empty chair. Tomorrow. Before your feet touch the floor, the list is already loud.</p>
+    <p class="carry-turn">Ten minutes with God will not make every problem disappear. It changes who carries it.</p>
+  </div>
+</section>
+<section id="again" aria-label="If you have started before">
+  <div class="wrap">
+    <h2>Most devotionals are built for perfect weeks.</h2>
+    <p class="lead">Miss a few dated pages and the book tells you that you are behind. So it goes back on the shelf, and the phone gets the morning again.</p>
+    <p class="carry-turn">The First Ten has no dates. Thirty numbered mornings, two calm pages each, one verse in full from the King James Bible. You never fall behind. You just come back.</p>
+  </div>
+</section>
+<section id="practice" aria-label="How it works">
+  <div class="wrap">
+    <h2>Ten minutes to hand God the weight.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Read</h3><p>Start with truth, not the headlines. One verse in full, and what it means for today.</p></div>
+      <div class="step"><div class="n">2</div><h3>Pray</h3><p>Hand God what you are holding. A prayer to begin, then your own words.</p></div>
+      <div class="step"><div class="n">3</div><h3>Live</h3><p>Walk into the day clearer, with one small step you take today.</p></div>
+    </div>
+  </div>
+</section>
+<div class="spacer" aria-hidden="true"><img src="assets/mark.webp" alt="" width="40" height="18" /></div>
+
+<section class="editions" id="editions" aria-label="Choose your edition">
+  <div class="ed-head wrap">
+    <h2>Start with The First Ten.</h2>
+    <p class="lead">Reading from the Tanakh? Your edition is right beside it.</p>
+  </div>
+  <div class="split">
+    <article class="half ft">
+      <div class="ft-glow" aria-hidden="true"></div>
+      <svg class="ft-ridges" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path class="r1" d="M-80,600 L-80,322 L-60,326 L-40,332 L-20,329 L0,330 L20,332 L40,344 L60,343 L80,340 L100,317 L120,296 L140,276 L160,237 L180,214 L200,204 L220,201 L240,212 L260,226 L280,235 L300,253 L320,261 L340,268 L360,277 L380,281 L400,295 L420,308 L440,332 L460,349 L480,362 L500,362 L520,355 L540,338 L560,305 L580,280 L600,262 L620,249 L640,247 L660,246 L680,244 L700,245 L720,232 L740,230 L760,220 L780,226 L800,227 L820,244 L840,277 L860,301 L880,315 L900,337 L920,338 L940,342 L960,337 L980,318 L1000,305 L1020,304 L1040,302 L1060,298 L1080,288 L1100,284 L1120,280 L1140,262 L1160,247 L1180,234 L1200,218 L1220,228 L1240,236 L1260,255 L1280,277 L1300,286 L1320,303 L1340,299 L1360,303 L1380,295 L1400,295 L1420,296 L1440,293 L1460,303 L1480,316 L1500,310 L1520,313 L1520,600 Z"/><path class="r2" d="M-80,600 L-80,384 L-60,381 L-40,372 L-20,358 L0,341 L20,334 L40,337 L60,342 L80,348 L100,357 L120,348 L140,352 L160,355 L180,369 L200,378 L220,397 L240,403 L260,400 L280,389 L300,367 L320,351 L340,348 L360,338 L380,342 L400,337 L420,320 L440,320 L460,314 L480,334 L500,357 L520,385 L540,402 L560,411 L580,408 L600,392 L620,391 L640,382 L660,384 L680,367 L700,350 L720,328 L740,306 L760,296 L780,299 L800,321 L820,340 L840,357 L860,376 L880,375 L900,382 L920,396 L940,408 L960,416 L980,415 L1000,395 L1020,375 L1040,349 L1060,326 L1080,310 L1100,308 L1120,320 L1140,326 L1160,329 L1180,330 L1200,344 L1220,357 L1240,381 L1260,403 L1280,422 L1300,422 L1320,406 L1340,380 L1360,368 L1380,354 L1400,352 L1420,350 L1440,342 L1460,323 L1480,313 L1500,313 L1520,320 L1520,600 Z"/><path class="r3" d="M-80,600 L-80,465 L-60,456 L-40,440 L-20,432 L0,422 L20,417 L40,407 L60,388 L80,384 L100,395 L120,416 L140,443 L160,459 L180,459 L200,455 L220,459 L240,454 L260,441 L280,419 L300,389 L320,375 L340,384 L360,400 L380,420 L400,430 L420,431 L440,451 L460,469 L480,472 L500,462 L520,442 L540,414 L560,402 L580,400 L600,404 L620,397 L640,398 L660,408 L680,433 L700,459 L720,472 L740,459 L760,445 L780,435 L800,433 L820,429 L840,417 L860,400 L880,393 L900,399 L920,420 L940,439 L960,442 L980,441 L1000,438 L1020,442 L1040,446 L1060,441 L1080,429 L1100,414 L1120,404 L1140,413 L1160,422 L1180,433 L1200,423 L1220,424 L1240,423 L1260,435 L1280,443 L1300,433 L1320,421 L1340,417 L1360,419 L1380,431 L1400,444 L1420,440 L1440,426 L1460,420 L1480,427 L1500,433 L1520,429 L1520,600 Z"/></svg>
+      <div class="half-in">
+        <div class="pair"><img src="assets/cover-black.webp" alt="First Ten Edition, Black cover" width="600" height="900" loading="lazy" /><img src="assets/cover-cream.webp" alt="First Ten Edition, White cover" width="600" height="900" loading="lazy" /></div>
+        <h3>The First Ten</h3>
+        <ul>
+          <li>Thirty mornings in the King James Bible</li>
+          <li>Prayer libraries for real seasons of life</li>
+          <li>Black or White, plus a His &amp; Hers pair</li>
+        </ul>
+        <p class="price">$29.99 <span>free US shipping · digital copy included</span></p>
+        <div class="row"><a class="btn btn-gold" href="original.html#own" data-track="home-buy-original">Get the First Ten Edition</a><a class="btn btn-ghost" href="original.html">Look inside</a></div>
+      </div>
+    </article>
+    <article class="half sh">
+      <svg class="sh-star" viewBox="-130 -130 260 260" aria-hidden="true"><g fill="none" stroke="#1F3A6E" stroke-width="3"><path d="M0 -118 L102.2 59 L-102.2 59 Z"/><path d="M0 118 L102.2 -59 L-102.2 -59 Z"/></g></svg>
+      <div class="half-in">
+        <div class="pair"><img src="assets/shalom-cover-blue.webp?v=4" alt="Tanakh Edition, Blue cover" width="600" height="900" loading="lazy" /><img src="assets/shalom-cover-white.webp?v=4" alt="Tanakh Edition, White cover" width="600" height="900" loading="lazy" /></div>
+        <h3>The First Ten: Tanakh</h3>
+        <ul>
+          <li>Thirty mornings in the Tanakh (JPS 1917)</li>
+          <li>The Ten Commandments and shalom bayit, peace in the home</li>
+          <li>Five Friday lessons that teach Shabbat</li>
+          <li>Blue or White, plus a Blue &amp; White pair</li>
+        </ul>
+        <p class="price">$29.99 <span>free US shipping · digital copy included</span></p>
+        <div class="row"><a class="btn btn-ghost" href="/tanakh" data-track="home-tanakh">See the Tanakh Edition</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Man Alive card -->
+<section class="mac" aria-label="Man Alive">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+<style>
+.mac{background:radial-gradient(ellipse 60% 70% at 30% 55%,rgba(242,194,102,.22),transparent 70%),#0E0B08;padding:clamp(56px,8vw,104px) max(5vw,18px);color:#F3EBDD;font-family:Montserrat,system-ui,sans-serif;position:relative}
+.mac::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(70vw,560px);height:1px;background:linear-gradient(90deg,transparent,#D4A144 30%,#FFE3A8 50%,#D4A144 70%,transparent)}
+.mac-in{max-width:880px;margin:0 auto;display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.mac-cover{width:100%;max-width:260px;justify-self:center;border-radius:3px 6px 6px 3px;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 1px rgba(212,161,68,.15);transform:perspective(1400px) rotateY(-12deg);transition:transform .6s ease}
+.mac-cover:hover{transform:perspective(1400px) rotateY(-4deg)}
+.mac-eye{display:flex;align-items:center;gap:12px;margin:0;font:500 11px/1 Montserrat,sans-serif;letter-spacing:.38em;text-transform:uppercase}
+.mac-eye b{font-weight:500;color:#F4EEE3;white-space:nowrap}.mac-eye i{font-style:normal;font-weight:600;color:#D4A144;white-space:nowrap}
+.mac-eye span{display:block;width:36px;height:1px;background:linear-gradient(90deg,transparent,#D4A144)}.mac-eye span.r{display:none;background:linear-gradient(90deg,#D4A144,transparent)}
+.mac-t{margin:14px 0 0;font:400 clamp(56px,8vw,88px)/.9 "Bebas Neue",Impact,sans-serif;letter-spacing:.03em;background:linear-gradient(180deg,#FFF8EA 30%,#E9C98A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mac-sub{margin:10px 0 0;font:500 11px/1 Montserrat,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#F4EEE3}.mac-sub b{color:#D4A144;font-weight:600}
+.mac-why{margin:26px 0 0;font:500 clamp(22px,2.6vw,28px)/1.3 "Playfair Display",Georgia,serif;color:#FFF3D6;max-width:30ch;text-wrap:balance}
+.mac-how{margin:12px 0 0;font-size:15px;line-height:1.6;color:#d9cdb6;max-width:44ch}
+.mac-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin-top:26px;padding:0 30px;border-radius:999px;background:linear-gradient(180deg,#F0C36A,#D4A144 55%,#B9862F);color:#1B1B1B;font:600 12px Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;border:1px solid #E8B85A;box-shadow:0 8px 28px rgba(212,161,68,.28),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .25s}
+.mac-btn:hover{transform:translateY(-2px)}
+.mac-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.mac-btns .mac-btn{margin-top:0}
+.mac-line{background:none;color:#F3EBDD;border:1px solid #D4A144;box-shadow:none}
+.mac-free{margin:16px 0 0;font:600 11px/1.4 Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase}.mac-free a{color:#D4A144;text-decoration:underline;text-decoration-color:rgba(212,161,68,.45);text-underline-offset:5px}
+@media(max-width:640px){.mac-free{text-align:center}.mac-btns{justify-content:center}.mac-in{grid-template-columns:1fr;text-align:center}.mac-cover{max-width:200px;transform:none}.mac-eye{justify-content:center}.mac-why,.mac-how{margin-left:auto;margin-right:auto}.mac-eye{letter-spacing:.26em}.mac-eye span.r{display:block}}
+</style>
+<div class="mac-in">
+<img class="mac-cover" src="/man-alive/cover-v2.jpg" alt="Man Alive: Living as a Kingdom Man, book cover" loading="lazy">
+<div>
+<h2 class="mac-t">Man Alive</h2>
+<p class="mac-sub">Living as a <b>Kingdom Man</b></p>
+<p class="mac-why">You weren't built to carry it alone.</p>
+<p class="mac-how">Money, marriage, loss, and fear can sit heavy on a man. This book shows you how to bring them to the table, one set time at a time, and let God carry the weight.</p>
+<div class="mac-btns"><a class="mac-btn" href="https://buy.stripe.com/fZu4gs1S21E7bWS6vQ0000f" data-track="home-ma-buy">Buy the book</a><a class="mac-btn mac-line" href="/man-alive/" data-track="home-ma-see">See the book</a></div>
+<p class="mac-free"><a href="/man-alive/#free" data-track="home-ma-free">Or read Chapter 1 free</a></p>
+</div>
+</div>
+</section>
+
+<section class="dusk" id="dusk" aria-label="Three free mornings">
+  <div class="dk-l dk-day" aria-hidden="true"></div>
+  <div class="dk-l dk-gold" aria-hidden="true"></div>
+  <div class="dk-l dk-night" aria-hidden="true"></div>
+  <div class="dk-l dk-stars" aria-hidden="true"><i style="left:30.8%;top:28.7%;width:2px;height:2px;animation-delay:1.4s"></i><i style="left:45.1%;top:34.7%;width:1px;height:1px;animation-delay:0.3s"></i><i style="left:51.1%;top:11.6%;width:2px;height:2px;animation-delay:1.4s"></i><i style="left:91.6%;top:24.9%;width:1px;height:1px;animation-delay:3.8s"></i><i style="left:9.5%;top:32.0%;width:1px;height:1px;animation-delay:3.2s"></i><i style="left:80.6%;top:20.7%;width:3px;height:3px;animation-delay:1.4s"></i><i style="left:49.7%;top:44.4%;width:1px;height:1px;animation-delay:0.3s"></i><i style="left:11.0%;top:17.0%;width:2px;height:2px;animation-delay:2.8s"></i><i style="left:8.2%;top:41.0%;width:3px;height:3px;animation-delay:1.2s"></i><i style="left:57.5%;top:38.4%;width:1px;height:1px;animation-delay:1.8s"></i><i style="left:70.8%;top:49.1%;width:3px;height:3px;animation-delay:1.4s"></i><i style="left:92.3%;top:21.5%;width:1px;height:1px;animation-delay:2.4s"></i><i style="left:49.4%;top:14.3%;width:1px;height:1px;animation-delay:1.1s"></i><i style="left:72.9%;top:23.7%;width:1px;height:1px;animation-delay:3.7s"></i><i style="left:49.7%;top:11.7%;width:2px;height:2px;animation-delay:1.6s"></i><i style="left:28.7%;top:10.1%;width:2px;height:2px;animation-delay:1.7s"></i><i style="left:54.8%;top:39.7%;width:1px;height:1px;animation-delay:3.9s"></i><i style="left:67.5%;top:22.8%;width:1px;height:1px;animation-delay:0.9s"></i><i style="left:10.0%;top:10.9%;width:1px;height:1px;animation-delay:2.6s"></i><i style="left:3.2%;top:46.2%;width:3px;height:3px;animation-delay:0.7s"></i><i style="left:29.1%;top:10.6%;width:2px;height:2px;animation-delay:2.1s"></i><i style="left:60.5%;top:19.6%;width:1px;height:1px;animation-delay:0.5s"></i><i style="left:84.5%;top:52.4%;width:3px;height:3px;animation-delay:2.6s"></i><i style="left:73.0%;top:26.7%;width:1px;height:1px;animation-delay:3.5s"></i><i style="left:93.4%;top:38.4%;width:1px;height:1px;animation-delay:2.2s"></i><i style="left:40.2%;top:23.5%;width:3px;height:3px;animation-delay:1.9s"></i><i style="left:40.4%;top:12.9%;width:1px;height:1px;animation-delay:3.9s"></i><i style="left:44.3%;top:8.7%;width:3px;height:3px;animation-delay:2.4s"></i><i style="left:11.8%;top:32.5%;width:3px;height:3px;animation-delay:2.1s"></i><i style="left:93.1%;top:34.9%;width:2px;height:2px;animation-delay:0.3s"></i><i style="left:22.0%;top:22.6%;width:1px;height:1px;animation-delay:2.5s"></i><i style="left:93.7%;top:34.3%;width:1px;height:1px;animation-delay:1.9s"></i><i style="left:13.1%;top:28.4%;width:1px;height:1px;animation-delay:3.9s"></i><i style="left:48.1%;top:19.2%;width:3px;height:3px;animation-delay:0.6s"></i><i style="left:74.0%;top:41.5%;width:1px;height:1px;animation-delay:1.9s"></i><i style="left:68.4%;top:29.8%;width:2px;height:2px;animation-delay:0.8s"></i><i style="left:93.4%;top:21.8%;width:2px;height:2px;animation-delay:2.8s"></i><i style="left:89.8%;top:42.4%;width:1px;height:1px;animation-delay:1.2s"></i><i style="left:63.7%;top:7.7%;width:3px;height:3px;animation-delay:3.4s"></i><i style="left:51.8%;top:50.2%;width:1px;height:1px;animation-delay:1.4s"></i><i style="left:23.4%;top:31.2%;width:3px;height:3px;animation-delay:2.0s"></i><i style="left:63.1%;top:34.9%;width:2px;height:2px;animation-delay:3.2s"></i><i style="left:74.8%;top:13.1%;width:3px;height:3px;animation-delay:1.0s"></i><i style="left:40.5%;top:44.8%;width:1px;height:1px;animation-delay:0.8s"></i><i style="left:49.3%;top:41.0%;width:1px;height:1px;animation-delay:4.0s"></i><i style="left:77.9%;top:27.6%;width:3px;height:3px;animation-delay:0.8s"></i><i style="left:60.1%;top:20.9%;width:3px;height:3px;animation-delay:3.2s"></i><i style="left:71.4%;top:21.2%;width:1px;height:1px;animation-delay:3.9s"></i><i style="left:9.7%;top:8.3%;width:2px;height:2px;animation-delay:1.9s"></i><i style="left:34.4%;top:28.1%;width:1px;height:1px;animation-delay:3.9s"></i><i style="left:60.6%;top:3.1%;width:3px;height:3px;animation-delay:3.6s"></i><i style="left:35.0%;top:36.4%;width:1px;height:1px;animation-delay:3.3s"></i><i style="left:13.5%;top:23.2%;width:3px;height:3px;animation-delay:2.8s"></i><i style="left:21.1%;top:49.2%;width:1px;height:1px;animation-delay:1.7s"></i><i style="left:63.0%;top:7.5%;width:3px;height:3px;animation-delay:3.8s"></i><i style="left:71.3%;top:27.1%;width:1px;height:1px;animation-delay:3.0s"></i><i style="left:10.2%;top:11.3%;width:2px;height:2px;animation-delay:4.0s"></i><i style="left:4.6%;top:33.7%;width:3px;height:3px;animation-delay:1.9s"></i><i style="left:65.0%;top:34.8%;width:2px;height:2px;animation-delay:2.4s"></i><i style="left:47.5%;top:51.7%;width:2px;height:2px;animation-delay:0.6s"></i><i style="left:54.6%;top:4.1%;width:2px;height:2px;animation-delay:3.2s"></i><i style="left:71.7%;top:8.3%;width:3px;height:3px;animation-delay:3.0s"></i><i style="left:15.4%;top:54.3%;width:2px;height:2px;animation-delay:0.8s"></i><i style="left:85.9%;top:4.5%;width:2px;height:2px;animation-delay:0.9s"></i><i style="left:50.1%;top:42.7%;width:2px;height:2px;animation-delay:1.3s"></i><i style="left:54.3%;top:46.4%;width:1px;height:1px;animation-delay:0.2s"></i><i style="left:73.0%;top:49.7%;width:1px;height:1px;animation-delay:2.6s"></i><i style="left:80.2%;top:29.9%;width:1px;height:1px;animation-delay:3.3s"></i><i style="left:86.3%;top:9.8%;width:1px;height:1px;animation-delay:0.6s"></i><i style="left:51.0%;top:48.4%;width:3px;height:3px;animation-delay:3.1s"></i></div>
+  <div class="dk-glow" aria-hidden="true"></div>
+  <div class="dk-sun" aria-hidden="true"></div>
+  <div class="dk-ridges" aria-hidden="true"><svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice"><path class="r0" d="M-80,600 L-80,151 L-60,171 L-40,189 L-20,199 L0,221 L20,234 L40,234 L60,243 L80,238 L100,236 L120,228 L140,226 L160,217 L180,212 L200,217 L220,218 L240,224 L260,235 L280,231 L300,233 L320,233 L340,228 L360,208 L380,199 L400,183 L420,170 L440,164 L460,158 L480,166 L500,168 L520,182 L540,189 L560,201 L580,218 L600,223 L620,224 L640,214 L660,213 L680,203 L700,198 L720,190 L740,188 L760,189 L780,190 L800,197 L820,202 L840,212 L860,215 L880,218 L900,215 L920,213 L940,209 L960,192 L980,182 L1000,176 L1020,177 L1040,177 L1060,189 L1080,193 L1100,209 L1120,225 L1140,238 L1160,238 L1180,240 L1200,248 L1220,235 L1240,230 L1260,222 L1280,211 L1300,198 L1320,192 L1340,199 L1360,195 L1380,204 L1400,201 L1420,207 L1440,202 L1460,197 L1480,194 L1500,179 L1520,174 L1520,600 Z"/><path class="r1" d="M-80,600 L-80,322 L-60,326 L-40,332 L-20,329 L0,330 L20,332 L40,344 L60,343 L80,340 L100,317 L120,296 L140,276 L160,237 L180,214 L200,204 L220,201 L240,212 L260,226 L280,235 L300,253 L320,261 L340,268 L360,277 L380,281 L400,295 L420,308 L440,332 L460,349 L480,362 L500,362 L520,355 L540,338 L560,305 L580,280 L600,262 L620,249 L640,247 L660,246 L680,244 L700,245 L720,232 L740,230 L760,220 L780,226 L800,227 L820,244 L840,277 L860,301 L880,315 L900,337 L920,338 L940,342 L960,337 L980,318 L1000,305 L1020,304 L1040,302 L1060,298 L1080,288 L1100,284 L1120,280 L1140,262 L1160,247 L1180,234 L1200,218 L1220,228 L1240,236 L1260,255 L1280,277 L1300,286 L1320,303 L1340,299 L1360,303 L1380,295 L1400,295 L1420,296 L1440,293 L1460,303 L1480,316 L1500,310 L1520,313 L1520,600 Z"/><path class="r2" d="M-80,600 L-80,384 L-60,381 L-40,372 L-20,358 L0,341 L20,334 L40,337 L60,342 L80,348 L100,357 L120,348 L140,352 L160,355 L180,369 L200,378 L220,397 L240,403 L260,400 L280,389 L300,367 L320,351 L340,348 L360,338 L380,342 L400,337 L420,320 L440,320 L460,314 L480,334 L500,357 L520,385 L540,402 L560,411 L580,408 L600,392 L620,391 L640,382 L660,384 L680,367 L700,350 L720,328 L740,306 L760,296 L780,299 L800,321 L820,340 L840,357 L860,376 L880,375 L900,382 L920,396 L940,408 L960,416 L980,415 L1000,395 L1020,375 L1040,349 L1060,326 L1080,310 L1100,308 L1120,320 L1140,326 L1160,329 L1180,330 L1200,344 L1220,357 L1240,381 L1260,403 L1280,422 L1300,422 L1320,406 L1340,380 L1360,368 L1380,354 L1400,352 L1420,350 L1440,342 L1460,323 L1480,313 L1500,313 L1520,320 L1520,600 Z"/><path class="r3" d="M-80,600 L-80,465 L-60,456 L-40,440 L-20,432 L0,422 L20,417 L40,407 L60,388 L80,384 L100,395 L120,416 L140,443 L160,459 L180,459 L200,455 L220,459 L240,454 L260,441 L280,419 L300,389 L320,375 L340,384 L360,400 L380,420 L400,430 L420,431 L440,451 L460,469 L480,472 L500,462 L520,442 L540,414 L560,402 L580,400 L600,404 L620,397 L640,398 L660,408 L680,433 L700,459 L720,472 L740,459 L760,445 L780,435 L800,433 L820,429 L840,417 L860,400 L880,393 L900,399 L920,420 L940,439 L960,442 L980,441 L1000,438 L1020,442 L1040,446 L1060,441 L1080,429 L1100,414 L1120,404 L1140,413 L1160,422 L1180,433 L1200,423 L1220,424 L1240,423 L1260,435 L1280,443 L1300,433 L1320,421 L1340,417 L1360,419 L1380,431 L1400,444 L1420,440 L1440,426 L1460,420 L1480,427 L1500,433 L1520,429 L1520,600 Z"/></svg></div>
+  <div class="dk-copy">
+    <h2>Start the year with the first ten minutes.</h2>
+    <div class="dk-btns"><a class="btn btn-gold" href="original.html#own" data-track="home-end-buy">Get the journal · $29.99</a></div>
+  </div>
+  <div class="dk-end">
+    <p>The world can wait ten minutes. Give God the first.</p>
+    <div class="brandline">GO<b>:</b>OD AM</div>
+  </div>
+</section>
+</main>
+
+<!-- Amazon band: Amazon carries paperback (Black / Blue) and hardcover (Cream art / White). Remove "hidden" and set hrefs once live; hide any book not live yet -->
+<section class="amz" aria-label="Also on Amazon">
+  <h2>Also on Amazon</h2>
+  <p class="lede">You can find GO:OD AM on Amazon in paperback and hardcover. Ordering here comes straight from us, with every cover and the free three mornings.</p>
+  <div class="books">
+    <a class="book" href="https://www.amazon.com/dp/B0HTBM5M38" target="_blank" rel="noopener" data-track="amazon-ft-paperback" style="--r:-5deg"><img src="assets/cover-black.webp" alt="First Ten Edition, Black cover" width="600" height="900" loading="lazy" /><span>First Ten · Paperback</span><b>Get it on Amazon</b></a>
+    <a class="book" href="https://www.amazon.com/dp/B0HTMHWCKM" target="_blank" rel="noopener" data-track="amazon-ft-hardcover" style="--r:3deg"><img src="assets/cover-cream.webp" alt="First Ten Edition, White cover" width="600" height="900" loading="lazy" /><span>First Ten · Hardcover</span><b>Get it on Amazon</b></a>
+    <a class="book" href="https://www.amazon.com/dp/B0HTMMLD97" target="_blank" rel="noopener" data-track="amazon-sh-paperback" style="--r:-3deg"><img src="assets/shalom-cover-blue.webp?v=4" alt="Tanakh Edition, Blue cover" width="600" height="900" loading="lazy" /><span>Tanakh · Paperback</span><b>Get it on Amazon</b></a>
+    <a class="book" href="https://www.amazon.com/dp/B0HTMB2DTC" target="_blank" rel="noopener" data-track="amazon-sh-hardcover" style="--r:5deg"><img src="assets/shalom-cover-white.webp?v=4" alt="Tanakh Edition, White cover" width="600" height="900" loading="lazy" /><span>Tanakh · Hardcover</span><b>Get it on Amazon</b></a>
+  </div>
+</section>
+<footer class="night">
+  <div class="wrap">
+<style>.soc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto;padding:22px max(5vw,18px) 6px;max-width:1120px}.soc a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1px solid rgba(212,161,68,.45);border-radius:999px;font:500 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:inherit;text-decoration:none;transition:background .2s,border-color .2s}.soc a:hover{background:rgba(212,161,68,.12);border-color:#D4A144}.soc a:focus-visible{outline:3px solid #D4A144;outline-offset:2px}.soc svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;color:#D4A144}.soc-h{width:100%;text-align:center;margin:0 0 4px;font:500 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.34em;text-transform:uppercase;opacity:.75}</style><div class="soc" aria-label="GO:OD AM on social"><p class="soc-h">Follow along</p><a href="https://www.skool.com/good-am-the-first-ten-4268" target="_blank" rel="noopener" data-track="social-skool"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M3.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14.6 14.2c.6-.3 1.2-.4 1.9-.4 2.1 0 3.7 1.3 4.1 3.9"/></svg><span>Skool community</span></a><a href="https://www.youtube.com/@goodamdaily" target="_blank" rel="noopener" data-track="social-yt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor" stroke="none"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/goodam.daily/" target="_blank" rel="noopener" data-track="social-ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.instagram.com/goodamdaily/" target="_blank" rel="noopener" data-track="social-igt"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><span>Instagram · Tanakh</span></a><a href="https://www.tiktok.com/@goodamdaily" target="_blank" rel="noopener" data-track="social-tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5v11.2a3.6 3.6 0 1 1-3.6-3.6M14 3.5c.4 2.6 2.2 4.4 5 4.6"/></svg><span>TikTok</span></a></div>
+    <span>GO:OD AM · Hollywood, Florida</span>
+    <nav aria-label="Footer"><a href="original.html">First Ten Edition</a><a href="tanakh">Tanakh Edition</a><a href="/man-alive/">Man Alive</a><a href="#free">Free mornings</a></nav>
+  </div>
+</footer>
+<script>
+(function(){var w=document.getElementById("dawn"),rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function dp(){var r=w.getBoundingClientRect(),span=w.offsetHeight-innerHeight,p=rm?1:Math.min(1,Math.max(0,-r.top/span));w.style.setProperty("--p",p.toFixed(3))}
+dp();addEventListener("scroll",dp,{passive:true});addEventListener("resize",dp);
+var dk=document.getElementById("dusk");function dq(){var r=dk.getBoundingClientRect(),q=rm?1:Math.min(1,Math.max(0,(innerHeight-r.top)/r.height));dk.style.setProperty("--q",q.toFixed(3))}dq();addEventListener("scroll",dq,{passive:true});addEventListener("resize",dq);
+var n=document.getElementById("nav");function f(){n.classList.toggle("solid",window.scrollY>window.innerHeight*0.45)}f();addEventListener("scroll",f,{passive:true});
+var b=document.getElementById("bf");if(b){function h(){document.documentElement.style.setProperty("--bf-h",b.offsetHeight+"px")}h();addEventListener("resize",h)}})();
+</script>
+<script src="/assets/gd-conv.js" defer></script>
+<div id="gdbar" aria-hidden="true"><img src="/assets/cover-black.webp" alt="" width="34" height="51" /><div class="t"><b>The First Ten</b><span>$29.99 · free US shipping</span></div><a class="gd-btn" href="/original#own">Get the journal</a></div>
+</body>
+</html>
