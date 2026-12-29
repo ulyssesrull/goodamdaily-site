@@ -305,6 +305,26 @@ footer a{text-decoration:none}
 .pk-urg i{flex:none;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#F7D58C;box-shadow:0 0 0 0 rgba(247,213,140,.7);animation:pkdot 1.8s ease-out infinite}
 @keyframes pkdot{to{box-shadow:0 0 0 9px rgba(247,213,140,0)}}
 @media (prefers-reduced-motion:reduce){.pk-urg i{animation:none}}
+
+/* motion-v4: micro-interactions */
+.btn,.pk-buy,.gd-btn,.mac-btn,.pk,.gb-sw button{transition:transform .45s cubic-bezier(.34,1.8,.5,1),box-shadow .3s,background .3s}
+.btn:active,.pk-buy:active,.gd-btn:active,.mac-btn:active,.gb-sw button:active{transform:scale(.94);transition-duration:.08s}
+.pk:active{transform:scale(.96);transition-duration:.08s}
+.pk[aria-checked="true"]{animation:pkpop .5s cubic-bezier(.34,1.8,.5,1)}
+@keyframes pkpop{0%{transform:scale(.96)}60%{transform:scale(1.03)}100%{transform:none}}
+.pk[aria-checked="true"] svg{animation:pkicon .6s cubic-bezier(.34,1.8,.5,1)}
+@keyframes pkicon{0%{transform:scale(.7) rotate(-8deg)}100%{transform:none}}
+.pk-out{overflow:hidden;transition:height .45s cubic-bezier(.2,.8,.2,1)}
+.pk-row{animation:pkrow .45s cubic-bezier(.2,.8,.2,1) both}
+.pk-row:nth-of-type(2){animation-delay:.06s}.pk-row:nth-of-type(3){animation-delay:.12s}.pk-row:nth-of-type(4){animation-delay:.18s}.pk-row:nth-of-type(5){animation-delay:.24s}
+@keyframes pkrow{from{opacity:0;transform:translateX(14px)}}
+.roll{display:inline-flex;overflow:hidden;height:1.25em;vertical-align:bottom}
+.roll>span{display:inline-block;animation:rollin .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rollin{from{transform:translateY(100%);opacity:0}}
+.gb-c img{transition:opacity .25s,transform .35s cubic-bezier(.34,1.6,.5,1)}
+.gb-c.swap img{opacity:0;transform:translateY(6px) scale(.92)}
+@media (hover:hover){.mag{will-change:transform}}
+@media (prefers-reduced-motion:reduce){.pk[aria-checked="true"],.pk[aria-checked="true"] svg,.pk-row,.roll>span{animation:none!important}.pk-out{transition:none}}
 /* shiny gold buttons */
 .pk-buy{background:linear-gradient(180deg,#F7D58C 0%,#E2B458 35%,#C9952F 70%,#A9781F 100%)!important;color:#1B1B1B!important;border-color:transparent!important;position:relative;overflow:hidden;isolation:isolate;box-shadow:0 0 0 1px rgba(255,236,190,.35) inset,0 8px 22px -8px rgba(212,161,68,.75);animation:pkglow 2.8s ease-in-out infinite}
 .pk-buy:after{content:"";position:absolute;inset:-20% auto -20% -60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,250,235,.75),transparent);transform:skewX(-20deg);animation:pkshine 2.8s ease-in-out infinite;z-index:0;pointer-events:none}
@@ -592,7 +612,7 @@ var b=document.getElementById("bf");if(b){function h(){document.documentElement.
 <script>
 (function(){var b=document.getElementById('gdbar');if(!b)return;var cv=b.querySelector('.gb-cv'),p=b.querySelector('.gb-p'),a=b.querySelector('.gd-btn'),bs=b.querySelectorAll('.gb-sw button');
 bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.setAttribute('aria-checked','false')});x.setAttribute('aria-checked','true');
-var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);if(!pair)cv.src=x.dataset.c;else cv.src='/assets/cover-black.webp';p.textContent=x.dataset.p;a.href=x.dataset.h;a.textContent=x.dataset.l;a.setAttribute('data-track','bar-'+x.textContent.toLowerCase());});});})();
+var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);var cw=b.querySelector('.gb-c');cw.classList.add('swap');setTimeout(function(){if(!pair)cv.src=x.dataset.c;else cv.src='/assets/cover-black.webp';cw.classList.remove('swap')},160);var m=x.dataset.p.match(/^(\$[\d.]+)(.*)$/);p.innerHTML=m?'<span class="roll"><span>'+m[1]+'</span></span>'+m[2].replace(/&/g,'&amp;').replace(/</g,'&lt;'):x.dataset.p;a.href=x.dataset.h;a.textContent=x.dataset.l;a.setAttribute('data-track','bar-'+x.textContent.toLowerCase());});});})();
 </script>
 <script>
 (function(){
@@ -624,13 +644,22 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);if(!pair)cv.src=x.
     bs.forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');
     var d=D[b.dataset.k],h='<p class="pk-h">'+esc(d.t)+'</p>';
     if(b.dataset.k!=='man'){var now=new Date(),ny=new Date(2027,0,1),dd=Math.ceil((ny-now)/864e5);
-      h+='<p class="pk-urg"><i></i>'+(dd>1?'New Year in '+dd+' days. ':dd===1?'New Year is tomorrow. ':'')+'Start tomorrow morning: your PDF copy downloads right after checkout, and the book ships free.</p>';}
+      h+='<p class="pk-urg"><i></i>'+(dd>1?'New Year in <span class="roll"><span>'+dd+'</span></span> days. ':dd===1?'New Year is tomorrow. ':'')+'Start tomorrow morning: your PDF copy downloads right after checkout, and the book ships free.</p>';}
     d.o.forEach(function(r,i){
       h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span>'+esc(r[2])+'</span></div><a class="pk-buy'+(i===0?' gold':'')+'" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
     });
-    o.innerHTML=h;o.hidden=false;o.style.animation='none';o.offsetHeight;o.style.animation='';
+    var h0=o.hidden?0:o.offsetHeight;o.innerHTML=h;o.hidden=false;
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){o.style.height='auto';var h1=o.offsetHeight;o.style.height=h0+'px';o.offsetHeight;o.style.height=h1+'px';setTimeout(function(){o.style.height='auto'},480);}
   })});
 })();
+</script>
+<script>
+(function(){if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+document.querySelectorAll('.hero .btn, .pk-buy, .mac-btn').forEach(function(){});
+document.addEventListener('mousemove',function(e){var t=e.target.closest&&e.target.closest('.hero .btn,.mac-btn,.ed-buy .btn');
+document.querySelectorAll('.mag-on').forEach(function(x){if(x!==t){x.style.transform='';x.classList.remove('mag-on')}});
+if(!t)return;var r=t.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/r.width,dy=(e.clientY-r.top-r.height/2)/r.height;
+t.classList.add('mag-on');t.style.transform='translate('+(dx*8).toFixed(1)+'px,'+(dy*6).toFixed(1)+'px)';});})();
 </script>
 </body>
 </html>
