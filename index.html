@@ -306,6 +306,33 @@ footer a{text-decoration:none}
 @keyframes pkdot{to{box-shadow:0 0 0 9px rgba(247,213,140,0)}}
 @media (prefers-reduced-motion:reduce){.pk-urg i{animation:none}}
 
+
+/* picker v5: bold dark gold */
+.pick{background:radial-gradient(90% 60% at 50% 0%,rgba(212,161,68,.28),transparent 70%),linear-gradient(180deg,#1A130B 0%,#110C07 100%)!important;color:var(--cream);padding-top:clamp(70px,9vw,110px);padding-bottom:clamp(70px,9vw,110px)}
+.pk-hd{font:900 clamp(34px,7vw,64px)/.98 var(--sans)!important;text-transform:uppercase;letter-spacing:-.01em;color:#FFF7E6;margin:0}
+.pk-hd .g{background:linear-gradient(180deg,#FFE7A8,#E2B458 45%,#B07A22);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pick .lead{color:rgba(250,244,232,.78)!important;margin-top:14px}
+.pk{background:rgba(255,247,230,.05)!important;border:1.5px solid rgba(212,161,68,.45)!important;border-radius:20px!important;padding:20px 18px 18px!important;box-shadow:inset 0 1px 0 rgba(255,236,190,.08)}
+.pk svg{width:52px!important;height:52px!important;padding:10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE7A8,#D4A144 60%,#9A6A1A);stroke:#1B1208!important;stroke-width:2.6!important}
+.pk b{font:900 16px/1.15 var(--sans)!important;text-transform:uppercase;letter-spacing:.02em;color:#FFF7E6!important}
+.pk span{color:rgba(250,244,232,.7)!important;font-size:13.5px!important}
+.pk[aria-checked="true"]{background:linear-gradient(160deg,#FFE7A8 0%,#E8BC62 45%,#C28E2C 100%)!important;border-color:#FFE7A8!important;box-shadow:0 18px 40px -16px rgba(226,180,88,.8)!important;position:relative}
+.pk[aria-checked="true"] b{color:#1B1208!important}.pk[aria-checked="true"] span{color:rgba(27,18,8,.75)!important}
+.pk[aria-checked="true"] svg{background:#1B1208;stroke:#F7D58C!important}
+.pk[aria-checked="true"]:after{content:"✓";position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:50%;background:#1B1208;color:#F7D58C;font:900 13px/24px var(--sans);text-align:center}
+.pk-out{background:none!important;padding:0!important;margin-top:26px!important;border-radius:0!important}
+.pk-h{font:900 clamp(20px,4.6vw,28px)/1.1 var(--sans)!important;text-transform:uppercase;color:#FFF7E6!important;margin:0 0 12px!important}
+.pk-urg{background:rgba(212,161,68,.12);border:1px solid rgba(247,213,140,.4);border-radius:14px;padding:12px 14px;margin:0 0 14px!important}
+.pk-row{display:grid!important;grid-template-columns:auto 1fr;grid-template-areas:"cv tx" "bt bt";gap:12px 16px!important;align-items:center;padding:16px!important;margin:0 0 12px;border:1.5px solid rgba(212,161,68,.35)!important;border-radius:20px;background:linear-gradient(180deg,rgba(255,247,230,.07),rgba(255,247,230,.02))}
+.pk-cv{grid-area:cv;width:74px!important;height:96px!important}
+.pk-cv img{width:62px!important;left:6px!important;box-shadow:0 12px 24px rgba(0,0,0,.6)!important}
+.pk-cv.two{width:86px!important}.pk-cv.two img{width:54px!important}.pk-cv.two img:first-child{left:0!important}.pk-cv.two img:last-child{left:30px!important}
+.pk-tx{grid-area:tx}
+.pk-tx b{font:800 17px/1.2 var(--sans)!important;color:#FFF7E6!important}
+.pk-pr{display:block!important;margin-top:4px!important;font:900 30px/1 var(--sans)!important;letter-spacing:-.01em;background:linear-gradient(180deg,#FFE7A8,#E2B458 55%,#B07A22);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.pk-nt{display:block!important;margin-top:6px!important;font:600 13px/1.35 var(--sans)!important;color:rgba(250,244,232,.72)!important}
+.pk-buy{grid-area:bt;justify-content:center;width:100%;min-height:52px!important;font:900 15px/1 var(--sans)!important;text-transform:uppercase;letter-spacing:.06em;border-radius:16px!important}
+@media(min-width:861px){.pk-rows{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.pk-row{margin:0}}
 /* motion-v4: micro-interactions */
 .btn,.pk-buy,.gd-btn,.mac-btn,.pk,.gb-sw button{transition:transform .45s cubic-bezier(.34,1.8,.5,1),box-shadow .3s,background .3s}
 .btn:active,.pk-buy:active,.gd-btn:active,.mac-btn:active,.gb-sw button:active{transform:scale(.94);transition-duration:.08s}
@@ -473,8 +500,8 @@ footer a{text-decoration:none}
 
 <section class="pick" id="pick" aria-label="Find the right journal" data-hidebar>
   <div class="wrap">
-    <h2>Who is it for?</h2>
-    <p class="lead">Tap one and we will show you the right journal.</p>
+    <h2 class="pk-hd"><span>Who is</span> <span class="g">it for?</span></h2>
+    <p class="lead">Tap one. We will show you the right journal and the price.</p>
     <div class="pk-grid" role="radiogroup" aria-label="Who is it for">
       <button type="button" class="pk" role="radio" aria-checked="false" data-k="me"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="30" r="9"/><path d="M24 8v6M10 16l4 4M38 16l-4 4M4 38h40"/></svg><b>Just me</b><span>A fresh start for my mornings</span></button>
       <button type="button" class="pk" role="radio" aria-checked="false" data-k="two"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="31" cy="16" r="6"/><path d="M6 40c0-7 5-12 11-12s11 5 11 12M20 40c0-7 5-12 11-12s11 5 11 12"/></svg><b>Me and my spouse</b><span>Start the year side by side</span></button>
@@ -633,10 +660,10 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);var cw=b.querySele
 (function(){
   var S='https://buy.stripe.com/',BK='assets/cover-black.webp',WH='assets/cover-cream.webp',MA='/man-alive/cover-v2.jpg';
   var D={
-   me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99 for two · save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
-   two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','One Black, one White · $49.99, save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99 · free US shipping','','/original#own','Choose a cover']]},
-   gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99 for two · save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[['assets/cover-black.webp'],'Digital edition','$9.99 · yours right after checkout','',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
-   man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99 · free US shipping','',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Man Alive + The First Ten','Both books · $44.99 plus shipping','',S+'4gM4gs7cmaaDgd8dYi0000g','Get both']]}
+   me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99','Free US shipping',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99','Free US shipping',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99','For two · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
+   two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','$49.99','One Black, one White · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99','Free US shipping','/original#own','Choose a cover']]},
+   gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99','Free US shipping',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99','Free US shipping',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99','For two · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[[BK],'Digital edition','$9.99','Yours right after checkout',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
+   man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99','Free US shipping',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Man Alive + The First Ten','$44.99','Both books · plus shipping',S+'4gM4gs7cmaaDgd8dYi0000g','Get both']]}
   };
   var bs=document.querySelectorAll('.pk'),o=document.querySelector('.pk-out');if(!o)return;
   function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -644,11 +671,11 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);var cw=b.querySele
     bs.forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');
     var d=D[b.dataset.k],h='<p class="pk-h">'+esc(d.t)+'</p>';
     if(b.dataset.k!=='man'){var now=new Date(),ny=new Date(2027,0,1),dd=Math.ceil((ny-now)/864e5);
-      h+='<p class="pk-urg"><i></i>'+(dd>1?'New Year in <span class="roll"><span>'+dd+'</span></span> days. ':dd===1?'New Year is tomorrow. ':'')+'Start tomorrow morning: your PDF copy downloads right after checkout, and the book ships free.</p>';}
+      h+='<p class="pk-urg"><i></i><span>'+(dd>1?'New Year in <span class="roll"><span>'+dd+'</span></span> days. ':dd===1?'New Year is tomorrow. ':'')+'Start tomorrow morning: your PDF copy downloads right after checkout, and the book ships free.</span></p>';}
     d.o.forEach(function(r,i){
-      h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span>'+esc(r[2])+'</span></div><a class="pk-buy'+(i===0?' gold':'')+'" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
+      h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span class="pk-pr">'+esc(r[2])+'</span><span class="pk-nt">'+esc(r[3])+'</span></div><a class="pk-buy" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
     });
-    var h0=o.hidden?0:o.offsetHeight;o.innerHTML=h;o.hidden=false;
+    h=h.replace('<div class="pk-row"','<div class="pk-rows"><div class="pk-row"')+'</div>';var h0=o.hidden?0:o.offsetHeight;o.innerHTML=h;o.hidden=false;
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches){o.style.height='auto';var h1=o.offsetHeight;o.style.height=h0+'px';o.offsetHeight;o.style.height=h1+'px';setTimeout(function(){o.style.height='auto'},480);}
   })});
 })();
