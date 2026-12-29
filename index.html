@@ -333,6 +333,11 @@ footer a{text-decoration:none}
 .pk-nt{display:block!important;margin-top:6px!important;font:600 13px/1.35 var(--sans)!important;color:rgba(250,244,232,.72)!important}
 .pk-buy{grid-area:bt;justify-content:center;width:100%;min-height:52px!important;font:900 15px/1 var(--sans)!important;text-transform:uppercase;letter-spacing:.06em;border-radius:16px!important}
 @media(min-width:861px){.pk-rows{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.pk-row{margin:0}}
+.pk-safe{list-style:none;margin:6px 0 0;padding:16px 18px;border-radius:18px;background:rgba(255,247,230,.04);border:1px dashed rgba(212,161,68,.4);display:grid;gap:10px}
+.pk-safe li{position:relative;padding-left:26px;font:500 14px/1.45 var(--sans);color:rgba(250,244,232,.82)}
+.pk-safe li:before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE7A8,#D4A144 60%,#9A6A1A)}
+.pk-safe b{color:#FFF7E6;font-weight:800}.pk-safe a{color:#F7D58C;font-weight:700}
+@media(min-width:861px){.pk-safe{grid-template-columns:repeat(3,1fr)}}
 /* motion-v4: micro-interactions */
 .btn,.pk-buy,.gd-btn,.mac-btn,.pk,.gb-sw button{transition:transform .45s cubic-bezier(.34,1.8,.5,1),box-shadow .3s,background .3s}
 .btn:active,.pk-buy:active,.gd-btn:active,.mac-btn:active,.gb-sw button:active{transform:scale(.94);transition-duration:.08s}
@@ -675,7 +680,8 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);var cw=b.querySele
     d.o.forEach(function(r,i){
       h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span class="pk-pr">'+esc(r[2])+'</span><span class="pk-nt">'+esc(r[3])+'</span></div><a class="pk-buy" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
     });
-    h=h.replace('<div class="pk-row"','<div class="pk-rows"><div class="pk-row"')+'</div>';var h0=o.hidden?0:o.offsetHeight;o.innerHTML=h;o.hidden=false;
+    h=h.replace('<div class="pk-row"','<div class="pk-rows"><div class="pk-row"')+'</div>';
+    if(b.dataset.k!=='man')h+='<ul class="pk-safe"><li><b>Not sure yet?</b> <a href="#free" data-track="pick-tryfree">Try three mornings free</a>, no card needed.</li><li><b>Miss a day?</b> No dates in the book. You just come back.</li><li><b>Start right away.</b> Your PDF copy downloads after checkout.</li></ul>';var h0=o.hidden?0:o.offsetHeight;o.innerHTML=h;o.hidden=false;
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches){o.style.height='auto';var h1=o.offsetHeight;o.style.height=h0+'px';o.offsetHeight;o.style.height=h1+'px';setTimeout(function(){o.style.height='auto'},480);}
   })});
 })();
