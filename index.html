@@ -301,6 +301,10 @@ footer a{text-decoration:none}
 @media(max-width:860px){.pk-grid{grid-template-columns:1fr 1fr;gap:10px}.pk{padding:16px 14px}.pk svg{width:36px;height:36px}.pk b{font-size:15px}.pk-out{flex-direction:row;align-items:flex-start;padding:18px;gap:16px}.pk-out img{width:72px}}
 @media (prefers-reduced-motion:reduce){.mq-t{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.mq-t>*:nth-child(n+12){display:none}.pk-out{animation:none}}
 
+.pk-urg{display:flex;gap:9px;align-items:flex-start;margin:-2px 0 12px;font:600 13.5px/1.4 var(--sans);color:#F7D58C}
+.pk-urg i{flex:none;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#F7D58C;box-shadow:0 0 0 0 rgba(247,213,140,.7);animation:pkdot 1.8s ease-out infinite}
+@keyframes pkdot{to{box-shadow:0 0 0 9px rgba(247,213,140,0)}}
+@media (prefers-reduced-motion:reduce){.pk-urg i{animation:none}}
 /* shiny gold buttons */
 .pk-buy{background:linear-gradient(180deg,#F7D58C 0%,#E2B458 35%,#C9952F 70%,#A9781F 100%)!important;color:#1B1B1B!important;border-color:transparent!important;position:relative;overflow:hidden;isolation:isolate;box-shadow:0 0 0 1px rgba(255,236,190,.35) inset,0 8px 22px -8px rgba(212,161,68,.75);animation:pkglow 2.8s ease-in-out infinite}
 .pk-buy:after{content:"";position:absolute;inset:-20% auto -20% -60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,250,235,.75),transparent);transform:skewX(-20deg);animation:pkshine 2.8s ease-in-out infinite;z-index:0;pointer-events:none}
@@ -609,9 +613,9 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);if(!pair)cv.src=x.
 (function(){
   var S='https://buy.stripe.com/',BK='assets/cover-black.webp',WH='assets/cover-cream.webp',MA='/man-alive/cover-v2.jpg';
   var D={
-   me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99 for two · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
-   two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','One Black, one White · $49.99 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99 · free US shipping','','/original#own','Choose a cover']]},
-   gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99 for two · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[['assets/cover-black.webp'],'Digital edition','$9.99 · yours right after checkout','',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
+   me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99 for two · save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
+   two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','One Black, one White · $49.99, save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99 · free US shipping','','/original#own','Choose a cover']]},
+   gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99 for two · save $10 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[['assets/cover-black.webp'],'Digital edition','$9.99 · yours right after checkout','',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
    man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99 · free US shipping','',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Man Alive + The First Ten','Both books · $44.99 plus shipping','',S+'4gM4gs7cmaaDgd8dYi0000g','Get both']]}
   };
   var bs=document.querySelectorAll('.pk'),o=document.querySelector('.pk-out');if(!o)return;
@@ -619,6 +623,8 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);if(!pair)cv.src=x.
   bs.forEach(function(b){b.addEventListener('click',function(){
     bs.forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');
     var d=D[b.dataset.k],h='<p class="pk-h">'+esc(d.t)+'</p>';
+    if(b.dataset.k!=='man'){var now=new Date(),ny=new Date(2027,0,1),dd=Math.ceil((ny-now)/864e5);
+      h+='<p class="pk-urg"><i></i>'+(dd>1?'New Year in '+dd+' days. ':dd===1?'New Year is tomorrow. ':'')+'Start tomorrow morning: your PDF copy downloads right after checkout, and the book ships free.</p>';}
     d.o.forEach(function(r,i){
       h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span>'+esc(r[2])+'</span></div><a class="pk-buy'+(i===0?' gold':'')+'" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
     });
