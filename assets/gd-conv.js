@@ -1,7 +1,7 @@
 /* GO:OD AM conversion helpers.
    1) Free three mornings form: any <form data-gdfree> posts to the MailerLite form for the
       chosen edition, then shows that edition's PDF. First name is optional.
-   2) Mobile buy bar: #gdbar slides up on phones after the hero, and steps aside whenever a
+   2) Mobile buy bar: #gdbar slides up on phones when the reader scrolls back up (hidden while scrolling down), and steps aside whenever a
       [data-hidebar] block (free form, price cards) is on screen so it never covers them. */
 (function(){
   "use strict";
@@ -72,8 +72,13 @@
       Array.prototype.forEach.call(blockers, function(b, i){ b.__gdid = i; io.observe(b); });
     }
     function blocked(){ for (var k in visible) if (visible[k]) return true; return false; }
+    var lastY = window.scrollY, upward = false;
     function update(){
-      var show = window.scrollY > Math.min(520, window.innerHeight * 0.7) && !blocked();
+      var y = window.scrollY, dy = y - lastY;
+      if (dy > 6) upward = false; else if (dy < -6) upward = true;
+      lastY = y;
+      /* Out of the way while reading down; back the moment they scroll up to look for it. */
+      var show = upward && y > Math.min(520, window.innerHeight * 0.7) && !blocked();
       bar.classList.toggle("on", show);
       bar.setAttribute("aria-hidden", show ? "false" : "true");
     }

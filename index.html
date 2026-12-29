@@ -267,6 +267,17 @@ footer a{text-decoration:none}
 @media (prefers-reduced-motion:reduce){.w-stack li,.w-loud,.w-turn,.ag-page img,.ag-cal b{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.ag-cal span.x:after{transform:scaleX(1)!important}.pr-step{opacity:1}.pr-step img{transform:none}}
 .split.solo{min-height:0}.split.solo .half.ft{flex:1 1 100%;padding:72px 6vw 110px}
 
+.pk-out{display:block!important;padding:18px 18px 8px}
+.pk-out[hidden]{display:none!important}
+.pk-h{margin:0 0 10px;font:500 22px/1.2 var(--serif);color:var(--cream)}
+.pk-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid rgba(250,244,232,.12)}
+.pk-cv{flex:none;width:62px;height:66px;position:relative}
+.pk-cv img{position:absolute;left:8px;top:0;width:44px;height:auto;border-radius:3px;box-shadow:0 8px 18px rgba(0,0,0,.5)}
+.pk-cv.two{width:76px}.pk-cv.two img{width:40px}.pk-cv.two img:first-child{left:2px;transform:rotate(-6deg)}.pk-cv.two img:last-child{left:30px;transform:rotate(6deg)}
+.pk-tx{flex:1;min-width:0}.pk-tx b{display:block;font:700 15.5px/1.25 var(--sans);color:var(--cream)}.pk-tx span{display:block;font-size:13px;line-height:1.35;color:rgba(250,244,232,.72);margin-top:3px}
+.pk-buy{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid #D4A144;color:#F7D58C;font:700 13.5px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.pk-buy.gold{background:linear-gradient(180deg,#F0C36A,#D4A144 55%,#B9862F);color:#1B1B1B;border-color:transparent}
+@media(max-width:420px){.pk-buy{padding:0 13px;font-size:13px}.pk-cv{width:54px}.pk-cv img{width:38px;left:6px}.pk-cv.two{width:66px}.pk-cv.two img{width:34px}.pk-cv.two img:last-child{left:26px}}
 /* mobile-v3 */
 .mq{background:#14100B;border-block:1px solid rgba(212,161,68,.35);overflow:hidden;padding:14px 0}
 .mq-t{display:flex;width:max-content;align-items:center;gap:22px;animation:mq 26s linear infinite}
@@ -432,10 +443,7 @@ footer a{text-decoration:none}
       <button type="button" class="pk" role="radio" aria-checked="false" data-k="gift"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="18" width="34" height="23" rx="2"/><path d="M5 12h38v6H5zM24 12v29M24 12c-3-7-12-7-10 0M24 12c3-7 12-7 10 0"/></svg><b>A gift</b><span>Someone who could use a new start</span></button>
       <button type="button" class="pk" role="radio" aria-checked="false" data-k="man"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32M12 34l3-10h18l3 10M24 8v10M17 13h14"/></svg><b>A man in my life</b><span>Faith for the weight he carries</span></button>
     </div>
-    <div class="pk-out" aria-live="polite" hidden>
-      <img alt="" width="600" height="900" />
-      <div><b class="pk-t"></b><p class="pk-d"></p><a class="btn btn-gold pk-go" href="#"></a></div>
-    </div>
+    <div class="pk-out" aria-live="polite" hidden></div>
   </div>
 </section>
 <section class="editions" id="editions" aria-label="Choose your edition" data-hidebar>
@@ -551,7 +559,23 @@ var n=document.getElementById("nav");function f(){n.classList.toggle("solid",win
 var b=document.getElementById("bf");if(b){function h(){document.documentElement.style.setProperty("--bf-h",b.offsetHeight+"px")}h();addEventListener("resize",h)}})();
 </script>
 <script src="/assets/gd-conv.js" defer></script>
-<div id="gdbar" aria-hidden="true"><img src="/assets/cover-black.webp" alt="" width="34" height="51" /><div class="t"><b>The First Ten</b><span>$29.99 · free US shipping</span></div><a class="gd-btn" href="/original#own">Get the journal</a></div>
+<div id="gdbar" class="gdbar2" aria-hidden="true"><span class="gb-c"><img class="gb-cv" src="/assets/cover-black.webp" alt="" width="34" height="51" /><img class="gb-cv2" src="/assets/cover-cream.webp" alt="" width="34" height="51" /></span><div class="gb-m"><div class="t"><b>The First Ten</b><span class="gb-p">$29.99 · free US shipping</span></div><div class="gb-sw" role="radiogroup" aria-label="Cover"><button type="button" role="radio" aria-checked="true" data-c="/assets/cover-black.webp" data-p="$29.99 · free US shipping" data-h="https://buy.stripe.com/bJe6oA8gq0A31ie4nI00001" data-l="Get Black">Black</button><button type="button" role="radio" aria-checked="false" data-c="/assets/cover-cream.webp" data-p="$29.99 · free US shipping" data-h="https://buy.stripe.com/dRmdR2dAKgz15yug6q00002" data-l="Get White">White</button><button type="button" role="radio" aria-checked="false" data-c="pair" data-p="$49.99 for two · free shipping" data-h="https://buy.stripe.com/8x2aEQfISciLaSO2fA00003" data-l="Get both">Both</button></div></div><a class="gd-btn" data-stripe href="https://buy.stripe.com/bJe6oA8gq0A31ie4nI00001" data-track="bar-buy">Get Black</a></div>
+<style>
+#gdbar.gdbar2{align-items:center}
+.gdbar2 .gb-m{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
+.gb-sw{display:flex;gap:6px}
+.gb-sw button{all:unset;cursor:pointer;font:600 12px/1 Montserrat,system-ui,sans-serif;padding:7px 10px;border-radius:999px;border:1px solid rgba(212,161,68,.5);color:#EADCC4}
+.gb-sw button[aria-checked="true"]{background:#D4A144;color:#1B1B1B;border-color:#D4A144}
+.gb-sw button:focus-visible{outline:2px solid #F7D58C;outline-offset:2px}
+.gdbar2 .gb-cv{width:40px!important}
+.gb-c{position:relative;flex:none;width:40px;transition:width .25s}.gb-cv2{display:none;position:absolute;left:22px;top:0;width:40px!important;height:auto;border-radius:3px;transform:rotate(6deg)}.gdbar2.pair .gb-c{width:64px}.gdbar2.pair .gb-cv{transform:rotate(-6deg)}.gdbar2.pair .gb-cv2{display:block}
+#gdbar.gdbar2 a.gd-btn{padding:10px 14px;font-size:14px}
+</style>
+<script>
+(function(){var b=document.getElementById('gdbar');if(!b)return;var cv=b.querySelector('.gb-cv'),p=b.querySelector('.gb-p'),a=b.querySelector('.gd-btn'),bs=b.querySelectorAll('.gb-sw button');
+bs.forEach(function(x){x.addEventListener('click',function(){bs.forEach(function(y){y.setAttribute('aria-checked','false')});x.setAttribute('aria-checked','true');
+var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);if(!pair)cv.src=x.dataset.c;else cv.src='/assets/cover-black.webp';p.textContent=x.dataset.p;a.href=x.dataset.h;a.textContent=x.dataset.l;a.setAttribute('data-track','bar-'+x.textContent.toLowerCase());});});})();
+</script>
 <script>
 (function(){
   var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -569,16 +593,22 @@ var b=document.getElementById("bf");if(b){function h(){document.documentElement.
 </script>
 <script>
 (function(){
-  var D={me:['assets/cover-black.webp','The First Ten','Thirty mornings in the King James Bible, Black or White cover. $29.99, free US shipping.','/original#own','Get the journal · $29.99'],
-  two:['assets/cover-cream.webp','His & Hers pair','Two journals, one for each of you, so you can start together. $49.99, free US shipping.','/couples','See the pair · $49.99'],
-  gift:['assets/cover-black.webp','Give The First Ten','A gift that gives someone the first ten minutes of every morning. Paperback or instant digital.','/gift','See gift options'],
-  man:['/man-alive/cover-v2.jpg','Man Alive','For the man carrying money, marriage, loss or fear. Or give both books together for $44.99 plus shipping.','/man-alive/','See Man Alive']};
+  var S='https://buy.stripe.com/',BK='assets/cover-black.webp',WH='assets/cover-cream.webp',MA='/man-alive/cover-v2.jpg';
+  var D={
+   me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99 for two · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
+   two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','One Black, one White · $49.99 · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99 · free US shipping','','/original#own','Choose a cover']]},
+   gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99 · free US shipping','',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99 · free US shipping','',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99 for two · free US shipping','',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[['assets/cover-black.webp'],'Digital edition','$9.99 · yours right after checkout','',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
+   man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99 · free US shipping','',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Man Alive + The First Ten','Both books · $44.99 plus shipping','',S+'4gM4gs7cmaaDgd8dYi0000g','Get both']]}
+  };
   var bs=document.querySelectorAll('.pk'),o=document.querySelector('.pk-out');if(!o)return;
+  function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
   bs.forEach(function(b){b.addEventListener('click',function(){
     bs.forEach(function(x){x.setAttribute('aria-checked','false')});b.setAttribute('aria-checked','true');
-    var d=D[b.dataset.k];o.hidden=false;o.style.animation='none';o.offsetHeight;o.style.animation='';
-    o.querySelector('img').src=d[0];o.querySelector('.pk-t').textContent=d[1];o.querySelector('.pk-d').textContent=d[2];
-    var a=o.querySelector('.pk-go');a.href=d[3];a.textContent=d[4];a.setAttribute('data-track','pick-'+b.dataset.k);
+    var d=D[b.dataset.k],h='<p class="pk-h">'+esc(d.t)+'</p>';
+    d.o.forEach(function(r,i){
+      h+='<div class="pk-row"><div class="pk-cv'+(r[0].length>1?' two':'')+'">'+r[0].map(function(c){return '<img src="'+c+'" alt="" width="60" height="90" />'}).join('')+'</div><div class="pk-tx"><b>'+esc(r[1])+'</b><span>'+esc(r[2])+'</span></div><a class="pk-buy'+(i===0?' gold':'')+'" '+(r[4].indexOf(S)===0?'data-stripe ':'')+'href="'+r[4]+'" data-track="pick-'+b.dataset.k+'-'+i+'">'+esc(r[5])+'</a></div>';
+    });
+    o.innerHTML=h;o.hidden=false;o.style.animation='none';o.offsetHeight;o.style.animation='';
   })});
 })();
 </script>
