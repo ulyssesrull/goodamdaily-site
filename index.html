@@ -265,7 +265,7 @@ footer a{text-decoration:none}
 .pr-step.on img{transform:none}
 @media(max-width:860px){.ag-grid{grid-template-columns:1fr;gap:40px}.ag-page{max-width:420px;margin:0 auto}.pr-steps{grid-template-columns:1fr;gap:44px}.weight{padding:90px 0}}
 @media (prefers-reduced-motion:reduce){.w-stack li,.w-loud,.w-turn,.ag-page img,.ag-cal b{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}.ag-cal span.x:after{transform:scaleX(1)!important}.pr-step{opacity:1}.pr-step img{transform:none}}
-.split.solo .half.ft{flex:1 1 100%}
+.split.solo{min-height:0}.split.solo .half.ft{flex:1 1 100%;padding:72px 6vw 110px}
 </style>
 <script src="/assets/track.js" defer></script>
 <link rel="stylesheet" href="/assets/gd-conv.css" />
@@ -443,6 +443,15 @@ footer a{text-decoration:none}
 .mac-line{background:none;color:#F3EBDD;border:1px solid #D4A144;box-shadow:none}
 .mac-free{margin:16px 0 0;font:600 11px/1.4 Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase}.mac-free a{color:#D4A144;text-decoration:underline;text-decoration-color:rgba(212,161,68,.45);text-underline-offset:5px}
 @media(max-width:640px){.mac-free{text-align:center}.mac-btns{justify-content:center}.mac-in{grid-template-columns:1fr;text-align:center}.mac-cover{max-width:200px;transform:none}.mac-eye{justify-content:center}.mac-why,.mac-how{margin-left:auto;margin-right:auto}.mac-eye{letter-spacing:.26em}.mac-eye span.r{display:block}}
+.mac{padding:clamp(48px,6vw,80px) max(5vw,18px)!important}
+.mac-in{max-width:820px!important;grid-template-columns:minmax(0,190px) minmax(0,1fr)!important}
+.mac-cover{max-width:190px!important}
+.mac-t{font-size:clamp(48px,6vw,68px)!important}
+.mac-both{display:flex;align-items:center;gap:10px;margin:22px 0 0;padding:12px 16px;border:1px solid rgba(212,161,68,.35);border-radius:14px;background:rgba(212,161,68,.07);max-width:420px}
+.mac-both img{width:34px;height:auto;border-radius:2px;box-shadow:0 6px 14px rgba(0,0,0,.5)}
+.mac-both img+img{margin-left:-14px;transform:rotate(6deg)}
+.mac-both p{margin:0 0 0 8px;font-size:13.5px;line-height:1.4;color:#d9cdb6}.mac-both b{display:block;color:#FFF3D6;font-weight:600}
+@media(max-width:640px){.mac-in{grid-template-columns:1fr!important}.mac-cover{max-width:160px!important}.mac-both{margin-left:auto;margin-right:auto;text-align:left}}
 </style>
 <div class="mac-in">
 <img class="mac-cover" src="/man-alive/cover-v2.jpg" alt="Man Alive: Living as a Kingdom Man, book cover" loading="lazy">
@@ -451,7 +460,8 @@ footer a{text-decoration:none}
 <p class="mac-sub">Living as a <b>Kingdom Man</b></p>
 <p class="mac-why">You weren't built to carry it alone.</p>
 <p class="mac-how">Money, marriage, loss, and fear can sit heavy on a man. This book shows you how to bring them to the table, one set time at a time, and let God carry the weight.</p>
-<div class="mac-btns"><a class="mac-btn" href="https://buy.stripe.com/fZu4gs1S21E7bWS6vQ0000f" data-track="home-ma-buy">Buy the book</a><a class="mac-btn mac-line" href="/man-alive/" data-track="home-ma-see">See the book</a></div>
+<div class="mac-both"><img src="assets/cover-black.webp" alt="" width="600" height="900" loading="lazy" /><img src="/man-alive/cover-v2.jpg" alt="" loading="lazy" /><p><b>Both books together</b>The First Ten and Man Alive, $44.99 plus shipping.</p></div>
+<div class="mac-btns"><a class="mac-btn" href="https://buy.stripe.com/4gM4gs7cmaaDgd8dYi0000g" data-track="home-ma-bundle">Get both · $44.99</a><a class="mac-btn mac-line" href="/man-alive/" data-track="home-ma-see">See Man Alive</a></div>
 <p class="mac-free"><a href="/man-alive/#free" data-track="home-ma-free">Or read Chapter 1 free</a></p>
 </div>
 </div>
