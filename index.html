@@ -539,6 +539,57 @@ footer a{text-decoration:none}
   </div>
 </section>
 
+<style>
+/* premium-v6: set ladder + bonus stack */
+.sets{background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(212,161,68,.16),transparent 70%),#0E0B08;color:#FAF4E8;padding:clamp(56px,8vw,96px) max(5vw,18px)}
+.sets-in{max-width:1080px;margin:0 auto}
+.sets h2{margin:0;text-align:center;font:900 clamp(34px,5.4vw,58px)/1 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.sets h2 em{font-style:normal;background:linear-gradient(180deg,#FFE7A8,#D4A144 60%,#B9862F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sets .sub{margin:14px auto 0;text-align:center;max-width:46ch;color:rgba(250,244,232,.78);font:500 16px/1.55 Montserrat,sans-serif}
+.set-grid{display:grid;gap:16px;margin-top:38px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.set{position:relative;display:flex;flex-direction:column;border-radius:22px;padding:22px 18px 18px;background:linear-gradient(180deg,rgba(255,247,230,.06),rgba(255,247,230,.02));border:1px solid rgba(212,161,68,.28);transition:transform .3s,border-color .3s}
+.set:hover{transform:translateY(-4px);border-color:rgba(212,161,68,.6)}
+.set.best{background:linear-gradient(180deg,rgba(212,161,68,.2),rgba(212,161,68,.05));border:1.5px solid #D4A144;box-shadow:0 18px 50px rgba(212,161,68,.18)}
+.set .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:6px 12px;border-radius:999px;background:linear-gradient(180deg,#FFE7A8,#D4A144);color:#1B1B1B;font:800 10.5px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.set .cv{height:150px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:16px}
+.set .cv img{height:130px;width:auto;border-radius:2px 4px 4px 2px;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.set .cv img+img{margin-left:-34px;transform:rotate(7deg) translateY(4px)}
+.set .cv img+img+img{margin-left:-34px;transform:rotate(13deg) translateY(10px)}
+.set h3{margin:0;font:800 19px/1.2 Montserrat,sans-serif}
+.set .what{margin:6px 0 0;font:500 13.5px/1.45 Montserrat,sans-serif;color:rgba(250,244,232,.72);min-height:3em}
+.set .pr{margin:14px 0 0;font:900 34px/1 Montserrat,sans-serif;color:#F7D58C}
+.set .sv{margin:6px 0 0;font:600 12.5px/1.4 Montserrat,sans-serif;color:rgba(250,244,232,.66)}
+.set .sv b{color:#FFE7A8}
+.set .go{margin-top:auto;padding-top:16px}
+.set .go a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;text-decoration:none;font:800 13px/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#1B1B1B;background:linear-gradient(110deg,#B9862F 0%,#F0C36A 35%,#FFF1C9 50%,#F0C36A 65%,#B9862F 100%);background-size:220% 100%;animation:pkshine 3.2s linear infinite}
+.bonus{margin:42px auto 0;max-width:880px;border-radius:24px;padding:24px clamp(18px,3vw,32px);border:1px dashed rgba(212,161,68,.5);background:rgba(255,247,230,.03)}
+.bonus h3{margin:0 0 16px;text-align:center;font:800 13px/1.3 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#F7D58C}
+.bonus ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}
+.bonus li{display:flex;gap:12px;align-items:flex-start;font:500 14.5px/1.45 Montserrat,sans-serif;color:rgba(250,244,232,.85)}
+.bonus li i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font:900 13px/1 Montserrat,sans-serif;color:#1B1B1B;background:radial-gradient(circle at 35% 30%,#FFE7A8,#D4A144 60%,#9A6A1A)}
+.bonus li b{display:block;color:#FFF7E6;font-weight:800}
+.bonus .wp{display:flex;justify-content:center;gap:8px;margin:20px 0 0}
+.bonus .wp img{width:54px;border-radius:8px;box-shadow:0 8px 18px rgba(0,0,0,.5)}
+@media(max-width:960px){.set-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}}
+@media(max-width:560px){.set-grid{grid-template-columns:1fr}.set{flex-direction:row;flex-wrap:wrap;gap:0 14px;padding:20px 16px 16px}.set .cv{height:auto;width:100px;margin:0;justify-content:center;align-items:center}.set .cv img{height:92px}.set .cv img+img,.set .cv img+img+img{margin-left:-44px}.set .info{flex:1;min-width:0}.set .what{min-height:0}.set .pr{font-size:28px;margin-top:10px}.set .go{width:100%}.bonus ul{grid-template-columns:1fr}}
+</style>
+<section class="sets" id="sets" aria-label="Choose your set" data-hidebar>
+ <div class="sets-in">
+  <h2>Choose your <em>set.</em></h2>
+  <p class="sub">Every paperback is printed to order, ships free in the US, and comes with everything below.</p>
+  <div class="set-grid"><article class="set "><div class="cv"><img src="assets/cover-black.webp" alt="" loading="lazy" /></div><div class="info"><h3>The First Ten</h3><p class="what">One journal. Black or White cover.</p><p class="pr">$29.99</p><p class="sv">Free US shipping</p></div><div class="go"><a href="original.html#own" data-track="set-single">Choose a cover</a></div></article><article class="set "><div class="cv"><img src="assets/cover-black.webp" alt="" loading="lazy" /><img src="assets/cover-cream.webp" alt="" loading="lazy" /></div><div class="info"><h3>His &amp; Hers</h3><p class="what">One Black, one White. Mornings side by side.</p><p class="pr">$49.99</p><p class="sv"><b>Save $10</b> vs two singles · free shipping</p></div><div class="go"><a href="https://buy.stripe.com/8x2aEQfISciLaSO2fA00003" data-track="set-pair">Get the pair</a></div></article><article class="set "><div class="cv"><img src="assets/cover-black.webp" alt="" loading="lazy" /><img src="/man-alive/cover-v2.jpg" alt="" loading="lazy" /></div><div class="info"><h3>Kingdom Man Set</h3><p class="what">Man Alive plus The First Ten.</p><p class="pr">$49.99</p><p class="sv"><b>Save $4.99</b> vs separately · free shipping</p></div><div class="go"><a href="#STRIPE-KINGDOM-SET" data-track="set-kingdom">Get the set</a></div></article><article class="set best"><span class="tag">Best value</span><div class="cv"><img src="assets/cover-black.webp" alt="" loading="lazy" /><img src="assets/cover-cream.webp" alt="" loading="lazy" /><img src="/man-alive/cover-v2.jpg" alt="" loading="lazy" /></div><div class="info"><h3>The Full Table</h3><p class="what">Both covers of The First Ten plus Man Alive.</p><p class="pr">$69.99</p><p class="sv"><b>Save $14.98</b> vs separately · free shipping</p></div><div class="go"><a href="#STRIPE-FULL-TABLE" data-track="set-full">Get the full table</a></div></article></div>
+  <div class="bonus">
+   <h3>Included free with every paperback</h3>
+   <ul>
+    <li><i>1</i><span><b>Your PDF copy, right away</b>Download it on the thank-you page and start tomorrow morning. Sold on its own for $9.99.</span></li>
+    <li><i>2</i><span><b>4 morning lock-screen wallpapers</b>A verse waiting for you before you open anything else.</span></li>
+    <li><i>3</i><span><b>The GO:OD AM community</b>A free place to start alongside others who give God the first ten.</span></li>
+    <li><i>4</i><span><b>30 Mornings Together</b>A grace-first start in the community. Miss a day? You just come back.</span></li>
+   </ul>
+   <div class="wp"><img src="assets/bonus/wallpaper-1.jpg" alt="" loading="lazy" /><img src="assets/bonus/wallpaper-2.jpg" alt="" loading="lazy" /><img src="assets/bonus/wallpaper-3.jpg" alt="" loading="lazy" /><img src="assets/bonus/wallpaper-4.jpg" alt="" loading="lazy" /></div>
+  </div>
+ </div>
+</section>
 <!-- Man Alive card -->
 <section class="mac" aria-label="Man Alive">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
@@ -578,8 +629,8 @@ footer a{text-decoration:none}
 <p class="mac-sub">Living as a <b>Kingdom Man</b></p>
 <p class="mac-why">You weren't built to carry it alone.</p>
 <p class="mac-how">Money, marriage, loss, and fear can sit heavy on a man. This book shows you how to bring them to the table, one set time at a time, and let God carry the weight.</p>
-<div class="mac-both"><img src="assets/cover-black.webp" alt="" width="600" height="900" loading="lazy" /><img src="/man-alive/cover-v2.jpg" alt="" loading="lazy" /><p><b>Both books together</b>The First Ten and Man Alive, $44.99 plus shipping.</p></div>
-<div class="mac-btns"><a class="mac-btn" href="https://buy.stripe.com/4gM4gs7cmaaDgd8dYi0000g" data-track="home-ma-bundle">Get both · $44.99</a><a class="mac-btn mac-line" href="/man-alive/" data-track="home-ma-see">See Man Alive</a></div>
+<div class="mac-both"><img src="assets/cover-black.webp" alt="" width="600" height="900" loading="lazy" /><img src="/man-alive/cover-v2.jpg" alt="" loading="lazy" /><p><b>The Kingdom Man Set</b>The First Ten and Man Alive, $49.99 with free shipping.</p></div>
+<div class="mac-btns"><a class="mac-btn" href="#STRIPE-KINGDOM-SET" data-track="home-ma-bundle">Get the set · $49.99</a><a class="mac-btn mac-line" href="/man-alive/" data-track="home-ma-see">See Man Alive</a></div>
 <p class="mac-free"><a href="/man-alive/#free" data-track="home-ma-free">Or read Chapter 1 free</a></p>
 </div>
 </div>
@@ -668,7 +719,7 @@ var pair=x.dataset.c==='pair';b.classList.toggle('pair',pair);var cw=b.querySele
    me:{t:'Pick your cover',o:[[[BK],'Black cover','$29.99','Free US shipping',S+'bJe6oA8gq0A31ie4nI00001','Get Black'],[[WH],'White cover','$29.99','Free US shipping',S+'dRmdR2dAKgz15yug6q00002','Get White'],[[BK,WH],'Both covers, His & Hers','$49.99','For two · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Get both']]},
    two:{t:'One for each of you',o:[[[BK,WH],'His & Hers pair','$49.99','One Black, one White · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Get the pair'],[[BK],'Just one journal','$29.99','Free US shipping','/original#own','Choose a cover']]},
    gift:{t:'Choose the gift',o:[[[BK],'Black cover','$29.99','Free US shipping',S+'bJe6oA8gq0A31ie4nI00001','Give Black'],[[WH],'White cover','$29.99','Free US shipping',S+'dRmdR2dAKgz15yug6q00002','Give White'],[[BK,WH],'His & Hers pair','$49.99','For two · save $10 · free shipping',S+'8x2aEQfISciLaSO2fA00003','Give the pair'],[[BK],'Digital edition','$9.99','Yours right after checkout',S+'eVq5kw0NY3MfaSO8DY00000','Give digital']]},
-   man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99','Free US shipping',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Man Alive + The First Ten','$44.99','Both books · plus shipping',S+'4gM4gs7cmaaDgd8dYi0000g','Get both']]}
+   man:{t:'For the man in your life',o:[[[MA],'Man Alive','$24.99','Free US shipping',S+'fZu4gs1S21E7bWS6vQ0000f','Get Man Alive'],[[MA,BK],'Kingdom Man Set: Man Alive + The First Ten','$49.99','Both books · save $4.99 · free shipping','#STRIPE-KINGDOM-SET','Get the set']]}
   };
   var bs=document.querySelectorAll('.pk'),o=document.querySelector('.pk-out');if(!o)return;
   function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}

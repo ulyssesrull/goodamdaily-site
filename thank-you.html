@@ -39,12 +39,14 @@ a{color:#F7D59A}
   <p class="lead" id="lead">Your order is in. Your first morning is ready now.</p>
   <a class="btn" href="assets/j/e9826fac4d63/GO-OD-AM-The-First-Ten.pdf?v=4" download data-track="download-full">Download your journal (PDF)</a>
   <p class="small" id="note">All thirty mornings. You can type right into the pages on a phone, tablet, or computer.</p>
+  <a class="btn ghost" href="assets/bonus/GO-OD-AM-Morning-Wallpapers.zip" download data-track="download-wallpapers">Download your 4 morning wallpapers</a>
+  <p class="small">Set one as your lock screen tonight, so a verse is the first thing you see.</p>
   <div class="next">
     <h2>Begin tomorrow</h2>
     <ol>
       <li>Save the PDF somewhere you will see it first thing, or keep it beside your bed.</li>
       <li>Tomorrow, before your phone, open to Day One. Ten minutes: read, pray, live.</li>
-      <li>Join the free <a href="https://www.skool.com/good-am-the-first-ten-4268">GO:OD AM community</a> and start alongside others.</li>
+      <li>Join the free <a href="https://www.skool.com/good-am-the-first-ten-4268">GO:OD AM community</a> for 30 Mornings Together. Miss a day? You just come back.</li>
       <li>Follow <a href="https://www.instagram.com/goodam.daily/">@goodam.daily</a> for a verse each morning.</li>
     </ol>
   </div>
@@ -55,11 +57,11 @@ a{color:#F7D59A}
 (function(){
   var ed=(new URLSearchParams(location.search).get("ed")||"").toLowerCase();
   var lead=document.getElementById("lead"), note=document.getElementById("note");
-  var paper={black:"Your Black paperback",cream:"Your White paperback",pair:"Your His and Hers pair",bundle:"Your First Ten and Man Alive paperbacks"};
-  var val={black:29.99,cream:29.99,pair:49.99,bundle:44.99}[ed]||9.99;
+  var paper={black:"Your Black paperback",cream:"Your White paperback",pair:"Your His and Hers pair",bundle:"Your First Ten and Man Alive paperbacks",full:"Your Full Table set"};
+  var val={black:29.99,cream:29.99,pair:49.99,bundle:49.99,full:69.99}[ed]||9.99;
   window.addEventListener("load",function(){if(window.gaTrack)gaTrack("Purchase",{currency:"USD",value:val})});
   if(paper[ed]){
-    lead.textContent=paper[ed]+(ed==="bundle"?" are":" is")+" printed to order and mailed to you. Your digital edition is ready now, so you can begin tomorrow.";
+    lead.textContent=paper[ed]+((ed==="bundle")?" are":" is")+" printed to order and mailed to you. Your digital edition is ready now, so you can begin tomorrow.";
   }
 })();
 </script>
