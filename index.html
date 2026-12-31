@@ -503,19 +503,6 @@ footer a{text-decoration:none}
 </section>
 <div class="spacer" aria-hidden="true"><img src="assets/mark.webp" alt="" width="40" height="18" /></div>
 
-<section class="pick" id="pick" aria-label="Find the right journal" data-hidebar>
-  <div class="wrap">
-    <h2 class="pk-hd"><span>Who is</span> <span class="g">it for?</span></h2>
-    <p class="lead">Tap one. We will show you the right journal and the price.</p>
-    <div class="pk-grid" role="radiogroup" aria-label="Who is it for">
-      <button type="button" class="pk" role="radio" aria-checked="false" data-k="me"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="30" r="9"/><path d="M24 8v6M10 16l4 4M38 16l-4 4M4 38h40"/></svg><b>Just me</b><span>A fresh start for my mornings</span></button>
-      <button type="button" class="pk" role="radio" aria-checked="false" data-k="two"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="31" cy="16" r="6"/><path d="M6 40c0-7 5-12 11-12s11 5 11 12M20 40c0-7 5-12 11-12s11 5 11 12"/></svg><b>Me and my spouse</b><span>Start the year side by side</span></button>
-      <button type="button" class="pk" role="radio" aria-checked="false" data-k="gift"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="18" width="34" height="23" rx="2"/><path d="M5 12h38v6H5zM24 12v29M24 12c-3-7-12-7-10 0M24 12c3-7 12-7 10 0"/></svg><b>A gift</b><span>Someone who could use a new start</span></button>
-      <button type="button" class="pk" role="radio" aria-checked="false" data-k="man"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34h32M12 34l3-10h18l3 10M24 8v10M17 13h14"/></svg><b>A man in my life</b><span>Faith for the weight he carries</span></button>
-    </div>
-    <div class="pk-out" aria-live="polite" hidden></div>
-  </div>
-</section>
 <section class="editions" id="editions" aria-label="Choose your edition" data-hidebar>
   <div class="split solo">
     <article class="half ft">
@@ -536,6 +523,12 @@ footer a{text-decoration:none}
         </div>
         <p class="price"><span class="lp-p">$29.99</span> <span class="lp-n">free US shipping · digital copy included</span></p>
         <div class="row"><a class="btn btn-gold lp-buy" data-stripe href="https://buy.stripe.com/bJe6oA8gq0A31ie4nI00001" data-track="home-buy-black">Get Black · $29.99</a><a class="btn btn-ghost" href="original.html">Look inside</a></div>
+        <ul class="ed-safe">
+          <li><b>Start tonight.</b> Your PDF copy downloads right after checkout.</li>
+          <li><b>Miss a day?</b> No dates in the book. You just come back.</li>
+          <li><b>Not sure yet?</b> <a href="#free" data-track="ed-tryfree">Try three mornings free</a>, no card needed.</li>
+        </ul>
+        <p class="ed-alt">Prefer digital? <a data-stripe href="https://buy.stripe.com/eVq5kw0NY3MfaSO8DY00000" data-track="ed-digital">Get the PDF for $9.99</a></p>
       </div>
     </article>
   </div>
@@ -708,6 +701,11 @@ t.classList.add('mag-on');t.style.transform='translate('+(dx*8).toFixed(1)+'px,'
 .pair.lp[data-show=white] .lp-b{opacity:.35;filter:grayscale(.4);transform:rotate(-7deg) translateX(30px) scale(.88)}
 .pair.lp[data-show=white] .lp-w{transform:rotate(3deg) translateX(-18px) scale(1.06);z-index:2;position:relative}
 .editions{padding:0!important;background:#15120D!important}.ed-h{font:600 clamp(30px,8vw,44px)/1.08 var(--serif);color:#F4EAD6;margin:0 0 26px}
+.half-in .ed-safe{list-style:none;margin:28px 0 0!important;padding:18px 18px 6px!important;border:1px dashed rgba(242,215,164,.45);border-radius:18px;max-width:460px}
+.half-in .ed-safe li{position:relative;padding:0 0 0 28px!important;border:0!important;margin:0 0 12px;font-size:14.5px;line-height:1.45;color:rgba(244,234,214,.85)}
+.half-in .ed-safe li:before{content:"";position:absolute;left:4px!important;top:5px;width:12px;height:12px;border-radius:50%;background:linear-gradient(180deg,#F2D7A4,#C9952F)}
+.ed-safe b{color:#F4EAD6}.ed-safe a,.ed-alt a{color:#F2D7A4;text-underline-offset:3px}
+.ed-alt{margin:16px 0 0;font-size:14px;color:rgba(244,234,214,.75)}
 .price .lp-p{display:block;font:700 34px/1.1 var(--serif,Georgia,serif);opacity:1;color:#F2D7A4;margin-bottom:4px}
 @media (prefers-reduced-motion:reduce){.pair.lp img,.lp-sw button{transition:none}}
 </style>
